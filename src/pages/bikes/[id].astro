@@ -44,8 +44,8 @@ const title = `${c.year} ${name(c)}: Price, Seat Height and Specs`;
   <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
   </div>
   <Reads bikes={[c]} />
-</Base>
 <script>
 // Pairs with a written comparison open that page. The rest open the tool with both bikes chosen.
 document.querySelector('.against')?.addEventListener('submit', (e) => { const p = (e.target as HTMLFormElement).querySelector('select')!.selectedOptions[0].dataset.page; if (p) { e.preventDefault(); location.href = p; } });
 </script>
+</Base>

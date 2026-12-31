@@ -42,10 +42,10 @@ const photoNote = two.filter((c) => c.photoYear && c.photoYear !== c.year).map((
   {recalls.every(Boolean) && <section class="block" id="recalls"><h2>Recalls</h2><div class="picks">{two.map((c, i) => <div class="card"><h3>{c.year} {name(c)}</h3><p>NHTSA lists {many(recalls[i]!.length)}.{recalls[i]!.length > 0 && ` The latest is from ${day(recalls[i]![0].date)}: ${recalls[i]![0].what}.`}</p>{recalls[i]!.length > 0 && <p><a href={`/bikes/${c.id}/#recalls`}>See {recalls[i]!.length > 1 ? `all ${recalls[i]!.length}` : 'the recall'}</a></p>}</div>)}</div><p class="checked">Checked on {CHECKED}.</p></section>}
   </div>
   <Reads bikes={two} />
-</Base>
 <script>
 // Marks the part of the page being read.
 const links = [...document.querySelectorAll<HTMLAnchorElement>('.chips a')], parts = links.map((a) => document.querySelector<HTMLElement>(a.hash)!);
 const mark = () => { const at = parts.findLastIndex((x) => x.getBoundingClientRect().top < 180); links.forEach((a, i) => { if (i === at) { if (!a.hasAttribute('aria-current')) { a.setAttribute('aria-current', 'true'); const n = a.parentElement!; n.scrollTo({ left: a.offsetLeft - 16 }); } } else a.removeAttribute('aria-current'); }); };
 addEventListener('scroll', mark, { passive: true }); mark();
 </script>
+</Base>
