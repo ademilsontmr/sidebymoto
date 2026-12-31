@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
+import PickBike from '../../components/PickBike.astro';
+import Photo from '../../components/Photo.astro';
+import MakeLogo from '../../components/MakeLogo.astro';
+import BikeCard from '../../components/BikeCard.astro';
+import PairCard from '../../components/PairCard.astro';
+import Recalls from '../../components/Recalls.astro';
+import Table from '../../components/Table.astro';
+import { recallsOf } from '../../lib/recalls.ts';
+import { bikes, byId, GROUPS, makeSlug, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
+import { name, powerNote, usd, type Bike } from '../../lib/specs.ts';
+import { bikeSchema } from '../../lib/schema.ts';
+export const getStaticPaths = () => bikes.map((c) => ({ params: { id: c.id }, props: { c } }));
+const { c } = Astro.props;
+const t = typeOf(c), close = (x: Bike, y: Bike) => Math.abs(x.msrp! - c.msrp!) - Math.abs(y.msrp! - c.msrp!);
+const mine = pairs.filter((p) => p.a === c.id || p.b === c.id);
+const rivals = bikes.filter((x) => x.group === c.group && x !== c && !mine.some((p) => p.a === x.id || p.b === x.id)).sort(close).slice(0, 8);
+const near = [...mine.map((p) => byId(p.a === c.id ? p.b : p.a)), ...rivals];
+const family = bikes.filter((x) => x.make === c.make && x !== c).sort((x, y) => +(x.group !== c.group) - +(y.group !== c.group) || close(x, y)).slice(0, 3);
+const page = (r: Bike) => { const p = pairs.find((x) => [x.a, x.b].includes(c.id) && [x.a, x.b].includes(r.id)); return p && `/compare/${slug(p)}/`; };
+const has = [c.seatHeight && `has a ${c.seatHeight.toFixed(1)}-inch seat`, c.weight && `weighs ${c.weight} lb${c.weightKind === 'no fuel' ? ' without fuel' : ''}`].filter(Boolean).join(' and ');
+const line = `The ${c.year} ${name(c)} starts at ${usd(c.msrp!)}${has ? `, ${has}` : ''}.`;
+const about = [' See photos, engine, brakes, tires and rivals.', ' See photos, specs and rivals.', ''].map((x) => line + x).find((x) => x.length <= 155) ?? line;
+const tiles: [string, string][] = [['Starting MSRP', usd(c.msrp!)], ['Seat height', c.seatHeight ? `${c.seatHeight.toFixed(1)} in` : 'Not listed'], ['Weight', c.weight ? `${c.weight} lb` : 'Not listed'], c.hp ? ['Horsepower', `${c.hp} hp`] : c.torque ? ['Torque', `${c.torque} lb-ft`] : ['Engine', `${c.cc}cc`]];
+const labels: Record<string, string> = { price: 'Price', specs: 'Specs', power: 'Horsepower' };
+const title = `${c.year} ${name(c)}: Price, Seat Height and Specs`;
+---
+<Base title={title.length > 60 ? `${c.year} ${name(c)}: Price and Specs` : title} description={about} image={c.photo} share={c.id} schema={[bikeSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebymoto.com/bikes/${c.id}/#bike` } }} crumbs={[[t.name, t.path], [name(c), `/bikes/${c.id}/`]]}>
+  <div class="wrap">
+  <div class="bike-top"><figure><Photo bike={c} eager /><a class="by" href={`/${makeSlug(c.make)}/`} aria-label={`All ${c.make} motorcycles`} title={`All ${c.make} motorcycles`}><MakeLogo make={c.make} /></a><figcaption>{c.photo ? `Photo: ${c.make}.${c.photoYear && c.photoYear !== c.year ? ` ${c.photoYear} model shown.` : ''} Color and version can differ.` : 'We have no photo of this motorcycle yet.'}</figcaption></figure>
+  <div><h1 set:html={unbroken(`${c.year} ${name(c)}`)} /><p class="lead">{line}</p><Share title={`${c.year} ${name(c)}`} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {c.model} with</label><select id="rival" name="b" data-pick={`Compare the ${c.model} with`} data-keep={c.id}><optgroup label="Closest rivals">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = bikes.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickBike /></div></div>
+  {c.notes.length > 0 && <section class="block"><div class="short"><h2>Worth knowing</h2><ul>{c.notes.map((n: string) => <li>{n}</li>)}</ul></div></section>}
+  {mine.length > 0 && <section class="block"><h2>{c.model} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  <section class="block"><h2>Specs</h2><Table bikes={[c]} />{powerNote([c]) && <p class="credit">{powerNote([c])}</p>}</section>
+  {rivals.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="grid rail">{rivals.slice(0, 6).map((r) => <PairCard two={[c, r]} />)}</div></section>}
+  {family.length > 0 && <section class="block"><div class="sec-h"><h2>More {c.make} motorcycles</h2><a href={`/${makeSlug(c.make)}/`}>All {c.make}</a></div><div class="bikes same-make">{family.map((x) => <BikeCard c={x} />)}</div></section>}
+  {recallsOf(c.id) && <section class="block" id="recalls"><h2>{c.model} recalls</h2><Recalls bike={c} /></section>}
+  <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
+  </div>
+</Base>
+<script>
+// Pairs with a written comparison open that page. The rest open the tool with both bikes chosen.
+document.querySelector('.against')?.addEventListener('submit', (e) => { const p = (e.target as HTMLFormElement).querySelector('select')!.selectedOptions[0].dataset.page; if (p) { e.preventDefault(); location.href = p; } });
+</script>

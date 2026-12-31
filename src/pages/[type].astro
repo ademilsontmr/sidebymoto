@@ -1,0 +1,9 @@
+---
+// The page of a type, /cruisers/, or of a brand, /honda/.
+import TypePage from '../components/TypePage.astro';
+import MakePage from '../components/MakePage.astro';
+import { MAKES, TYPES } from '../lib/data.ts';
+export const getStaticPaths = () => [...TYPES.map((t) => ({ params: { type: t.path.slice(1, -1) }, props: { t } })), ...MAKES.map((m) => ({ params: { type: m.path.slice(1, -1) }, props: { m } }))];
+const { t, m } = Astro.props as any;
+---
+{t ? <TypePage t={t} /> : <MakePage m={m} />}

@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import BikeGrid from '../../components/BikeGrid.astro';
+import { bikes, GROUPS } from '../../lib/data.ts';
+import { listSchema } from '../../lib/schema.ts';
+import { name } from '../../lib/specs.ts';
+import { wordsOf } from '../../lib/words.ts';
+const words = Object.fromEntries(bikes.map((c) => [c.id, wordsOf(c)]));
+const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
+---
+<Base title={`${bikes.length} New Motorcycles: Prices, Photos and Specs`} description={`Photos, starting prices, seat heights and weights of ${bikes.length} new motorcycles sold in the United States, by type.`} page={{ '@type': 'CollectionPage', mainEntity: listSchema('All bikes', GROUPS.flatMap((g) => bikes.filter((c) => c.group === g)).map((c) => [name(c), `/bikes/${c.id}/`])) }} crumbs={[['All bikes', '/bikes/']]}>
+  <div class="wrap"><h1 style="margin-top:1rem">All the motorcycles we compare</h1><p class="lead">{bikes.length} models, with the starting price of the version we compare.</p>
+  <div class="find"><label for="find">Find a bike</label><input type="search" id="find" data-words={JSON.stringify(words)} placeholder="Try Yamaha, Rebel or adventure" autocomplete="off" spellcheck="false"><p id="none" role="status"></p></div>
+  <nav class="jump" aria-label="On this page">{GROUPS.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}</nav>
+  {GROUPS.map((g) => <section class="block" id={anchor(g)}><h2>{g}</h2><BikeGrid bikes={bikes.filter((c) => c.group === g)} /></section>)}
+  <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
+</Base>
+<script>
+import { match } from '../../lib/words.ts';
+const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!;
+const run = () => {
+  const q = box.value.trim(); let n = 0;
+  document.querySelectorAll<HTMLElement>('.bikes').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.bikecard').forEach((c) => { const ok = match(words[c.dataset.id!], q) >= 0; c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
+  jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'bike' : 'bikes'} found` : 'No bike matches. Try a brand or a shorter name.';
+};
+box.addEventListener('input', run); addEventListener('pageshow', run);
+</script>

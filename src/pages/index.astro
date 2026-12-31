@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import Picker from '../components/Picker.astro';
+import Icon from '../components/Icon.astro';
+import Makes from '../components/Makes.astro';
+import Photo from '../components/Photo.astro';
+import PairCard from '../components/PairCard.astro';
+import { bikes, byId, HERO, pairs, slug, TYPES } from '../lib/data.ts';
+import { name, photoHtml, usd, type Bike } from '../lib/specs.ts';
+const top = (l: Bike[], f: (c: Bike) => number | null, low = true) => l.filter((c) => f(c) != null).sort((a, b) => (low ? f(a)! - f(b)! : f(b)! - f(a)!)).slice(0, 5);
+const lists: [string, Bike[], (c: Bike) => string][] = [
+  ['Lowest starting price', top(bikes, (c) => c.msrp), (c) => usd(c.msrp!)],
+  ['Lowest seats', top(bikes, (c) => c.seatHeight), (c) => `${c.seatHeight!.toFixed(1)} in`],
+  ['Lightest', top(bikes, (c) => (c.weightKind === 'no fuel' ? null : c.weight)), (c) => `${c.weight} lb`],
+];
+// The bikes that take turns on the type cards: the first of each brand.
+const faces = TYPES.map((t) => { const l = bikes.filter((c) => c.group === t.group && c.photo); return l.filter((c, i) => l.findIndex((x) => x.make === c.make) === i).slice(0, 10).map((c) => ({ id: c.id, make: c.make, html: photoHtml(c) })); });
+const show = pairs.slice(0, 9);
+---
+<Base title="Compare Motorcycles Side by Side: Price, Seat and Weight" description={`Compare ${bikes.length} new motorcycles side by side. See price, seat height, weight, power, fuel tank and ABS for up to four bikes at once.`} image={HERO[0]?.[0].photo}>
+  <section class="hero"><div class="wrap"><h1>Compare motorcycles <b>side by side</b></h1><p class="lead">See how two bikes differ on price, seat height, weight and power.</p><Picker sets={HERO} /><div class="quick">{show.slice(0, 6).map((p) => <a class="chip" href={`/compare/${slug(p)}/`}>{byId(p.a).model} vs {byId(p.b).model}</a>)}</div></div></section>
+  <section class="sec"><div class="wrap"><div class="sec-h"><h2>Browse by type</h2><a class="wide" href="/bikes/">All bikes</a></div><div class="types">{TYPES.map((t) => <a href={t.path}><span class="turn"></span>{t.name}</a>)}<a class="all" href="/bikes/"><span class="ph"><Icon name="list" /></span>All bikes</a></div><script is:inline define:vars={{ faces }}>
+// Each visit shows other bikes, never the ones of the visit before, and no brand twice when there is a choice. It runs before the cards are drawn.
+{
+  const back = performance.getEntriesByType('navigation')[0]?.type === 'back_forward', used = [], now = [];
+  let last = []; try { last = JSON.parse(localStorage.getItem('types')) ?? []; } catch {}
+  faces.map((l, k) => [l, k]).filter(([l]) => l.length).sort((a, b) => a[0].length - b[0].length).forEach(([l, k]) => {
+    const other = l.filter((c) => c.id !== last[k]), free = other.filter((c) => !used.includes(c.make)), from = free.length ? free : other.length ? other : l;
+    const c = (back && l.find((x) => x.id === last[k])) || from[Math.floor(Math.random() * from.length)];
+    used.push(c.make); now[k] = c.id; document.querySelectorAll('.types .turn')[k].innerHTML = c.html;
+  });
+  try { localStorage.setItem('types', JSON.stringify(now)); } catch {}
+}
+</script><Makes /></div></section>
+  {show.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>Popular comparisons</h2><a href="/compare/#ready">See all</a></div><div class="grid rail">{show.map((p) => <PairCard p={p} />)}</div></div></section>}
+  <section class="sec"><div class="wrap"><div class="sec-h"><h2>The numbers at a glance</h2></div><div class="tops">{lists.map(([h, l, f]) => <div class="card"><h3>{h}</h3><ol>{l.map((c) => <li><a href={`/bikes/${c.id}/`}><Photo bike={c} />{name(c)}<b>{f(c)}</b></a></li>)}</ol></div>)}</div><p class="credit">Among the {bikes.length} motorcycles on this site, in the version we compare. Photos: manufacturers.</p></div></section>
+</Base>

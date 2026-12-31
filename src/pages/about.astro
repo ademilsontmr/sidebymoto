@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { bikes } from '../lib/data.ts';
+---
+<Base title="About SideByMoto: Independent Motorcycle Comparisons" description="SideByMoto is an independent motorcycle comparison site for US riders. We do not sell bikes or take leads." page={{ '@type': 'AboutPage' }} crumbs={[['About', '/about/']]}>
+  <div class="wrap prose">
+  <h1 style="margin-top:1rem">About SideByMoto</h1>
+  <p class="lead">A plain way to see how two bikes differ before you visit a dealer.</p>
+  <p>SideByMoto covers {bikes.length} new motorcycles sold in the United States. Each comparison puts the same specs in the same order, shades the better number and says which rider each bike suits.</p>
+  <p>We have not ridden these bikes, and our comparisons do not pretend otherwise. They rest on published specs. For how a bike feels on the road, take a test ride or read a road test.</p>
+  <p>We do not sell bikes, and we do not collect your details for dealers. See <a href="/methodology/">where the data comes from</a>.</p>
+  <p>Found a mistake? <a href="/contact/">Write to us</a>.</p>
+  </div>
+</Base>

@@ -1,0 +1,4714 @@
+{
+ "honda-cb650r": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "MSRP $8,699 Destination Charge 600"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "MSRP $8,699 Destination Charge 600"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Seat Height (in/mm) 31.9 / 810.3"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Wet Weight (lbs/kg) 456 / 207"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Fuel Capacity (gal/l) 4.1 / 15.5"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Wheelbase (in/mm) 57 / 1447.8"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Ground Clearance (in/mm) 5.8 / 147.3"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Front Travel (in/mm) 4.7 / 119.4"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Rear Travel (in/mm) 5.1 / 129.5"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Displacement (cc/ci) 649 / 39.6"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Cylinders 4"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/street/cb650r/specifications-and-price.html",
+   "Max. Power Output (kW @ rpm) 70kW / 12,000rpm"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/street/cb650r/specifications-and-price.html",
+   "Max. Torque (Nm @ rpm) 63Nm / 9,500rpm"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cb650r",
+   "Front Dual four-piston, radial-mount Nissin hydraulic calipers w/ 310mm floating discs; ABS"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Front Tire (Full Spec) Metzeler Roadtec 01: 120/70ZR 17 (58W)"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Rear Tire (Full Spec) Metzeler Roadtec 01: 180/55ZR 17 (73W)"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb650r/e-clutch/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ],
+  "tractionControl": [
+   "https://www.webbikeworld.com/honda-cb650r/",
+   "Honda Selectable Torque Control (traction control) and ABS are standard"
+  ],
+  "display": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cb650r",
+   "5-inch full colour TFT screen"
+  ]
+ },
+ "honda-cbr500r": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "MSRP $6,399 Destination Charge 600"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "MSRP $6,399 Destination Charge 600"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Seat Height (in/mm) 31.1 / 790"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Wet Weight (lbs/kg) 421 / 191"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Fuel Capacity (gal/l) 4.5 / 17"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Wheelbase (in/mm) 55.5 / 1409.7"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Ground Clearance (in/mm) 5.1 / 129.5"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Front Travel (in/mm) 4.7 / 119.4"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Rear Travel (in/mm) 4.7 / 119.4"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Displacement (cc/ci) 471 / 28.7"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/super-sport/cbr500r/specifications-and-price.html",
+   "Max. Power Output (kW @ rpm) 35 kw (47hp) at 8,500 rpm"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/super-sport/cbr500r/specifications-and-price.html",
+   "Max. Torque (Nm @ rpm) 43 Nm at 6,500 rpm"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cbr500r",
+   "Front Dual two-piston hydraulic calipers w/ 296mm petal-style discs; ABS"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Front Tire (Full Spec) Michelin® Road 5: 120/70 R17 58W"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Rear Tire (Full Spec) Michelin® Road 5: 160/60 R17 69W"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr500r/abs/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ],
+  "tractionControl": [
+   "https://www.webbikeworld.com/honda-cbr500r/",
+   "Rider aids Traction control, TFT display"
+  ],
+  "display": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cbr500r",
+   "five-inch full-color TFT screen"
+  ]
+ },
+ "honda-nx500": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "MSRP $6,899 Destination Charge 600"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "MSRP $6,899 Destination Charge 600"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Seat Height (in/mm) 32.8 / 833"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Wet Weight (lbs/kg) 432 / 196"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Fuel Capacity (gal/l) 4.7 / 17.8"
+  ],
+  "wheelbase": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-nx500",
+   "Wheelbase 56.8 inches"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Ground Clearance (in/mm) 7.1 / 180.3"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Front Travel (in/mm) 5.9 / 150"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Rear Travel (in/mm) 5.3 / 134.6"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Displacement (cc/ci) 471 / 28.7"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/nx500/specifications-and-price.html",
+   "Max. Power Output (kW @ rpm) 35 kw (47hp) at 8,500 rpm"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/nx500/specifications-and-price.html",
+   "Max. Torque (Nm @ rpm) 43 Nm at 6,500 rpm"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-nx500",
+   "Front Dual axial-mounted Nissin two-piston hydraulic calipers w/ 296mm petal-style discs; ABS"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Front Tire (Full Spec) Dunlop® Trailmax: 110/80-19 59H"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Rear Tire (Full Spec) Dunlop® Trailmax: 160/60-17 69H"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/nx500/abs/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ],
+  "tractionControl": [
+   "https://www.webbikeworld.com/honda-nx500/",
+   "Rider aids Traction control, TFT display"
+  ],
+  "display": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-nx500",
+   "5-inch TFT screen"
+  ]
+ },
+ "honda-cb1000-hornet-sp": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "MSRP $10,999 Destination Charge 775"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "MSRP $10,999 Destination Charge 775"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Seat Height (in/mm) 31.9 / 810"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Wet Weight (lbs/kg) 465 / 211"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Fuel Capacity (gal/l) 4.5 / 17"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Wheelbase (in/mm) 57.3 / 1455"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Ground Clearance (in/mm) 5.3 / 135"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Front Travel (in/mm) 5.1 / 129.5"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Rear Travel (in/mm) 5.5 / 139.7"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Displacement (cc/ci) 1000 / 61"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Cylinders 4"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/street/cb1000-hornet/specifications-and-price.html",
+   "Max. Power Output 115.6 kw at 11,000 rpm"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/street/cb1000-hornet/specifications-and-price.html",
+   "Max. Torque 107 Nm at 9,000 rpm"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cb1000-hornet-sp",
+   "Front Dual Brembo Stylema radial-mount four-piston hydraulic calipers w/ 310mm floating discs; ABS"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Front Tire (Full Spec) Bridgestone® S22: 120/70-17 (58W)"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Rear Tire (Full Spec) Bridgestone® S22: 180/55-17 (73W)"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ],
+  "cruise": [
+   "https://www.honda.co.uk/motorcycles/range/street/cb1000-hornet/specifications-and-price.html",
+   "Cruise Control (CC) No"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cb1000-hornet-sp",
+   "Honda Selectable Torque Control (HSTC) A great system"
+  ],
+  "quickshifter": [
+   "https://www.webbikeworld.com/honda-cb1000-hornet/",
+   "6-speed, up/down quickshifter"
+  ],
+  "display": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cb1000-hornet-sp",
+   "5-inch full-color TFT screen"
+  ]
+ },
+ "honda-rebel-500": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "MSRP $6,799 Destination Charge 600"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "MSRP $6,799 Destination Charge 600"
+  ],
+  "seatHeight": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-rebel-500",
+   "Seat Height 27.2 inches"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Wet Weight (lbs/kg) 414 / 188"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Fuel Capacity (gal/l) 3 / 11.2"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Wheelbase (in/mm) 58.7 / 1491"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Ground Clearance (in/mm) 5.4 / 137.2"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Front Travel (in/mm) 5.5 / 139.7"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Rear Travel (in/mm) 3.7 / 94"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Displacement (cc/ci) 471 / 28.7"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/street/cmx500-rebel/specifications-and-price.html",
+   "Max. Power Output (kW @ rpm) 34 @ 8,500"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/street/cmx500-rebel/specifications-and-price.html",
+   "Max. Torque (Nm @ rpm) 43.3 @ 6,000"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-rebel-500",
+   "Front Brake Single 296.0mm disc; ABS"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Front Tire (Full Spec) Dunlop® 130/90-16 67H"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Rear Tire (Full Spec) Dunlop® 150/80-16 71H"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ],
+  "display": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-rebel-500",
+   "The LCD meter with gear-position indicator"
+  ]
+ },
+ "honda-rebel-1100": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "MSRP $9,699 Destination Charge 775"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "MSRP $9,699 Destination Charge 775"
+  ],
+  "seatHeight": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-rebel-1100",
+   "Seat Height 27.9 inches"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Wet Weight (lbs/kg) 497 / 225"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Fuel Capacity (gal/l) 3.6 / 13.6"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Wheelbase (in/mm) 59.8 / 1519"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Ground Clearance (in/mm) 4.7 / 119.4"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Front Travel (in/mm) 5.5 / 139.7"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Rear Travel (in/mm) 3.7 / 94"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Displacement (cc/ci) 1084 / 66.1"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/street/cmx1100-rebel/specifications.html",
+   "Max. Power Output (kW @ rpm) 65 kW at 7,250 rpm"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/street/cmx1100-rebel/specifications.html",
+   "Max. Torque (Nm @ rpm) 98 Nm at 4,750 rpm"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-rebel-1100",
+   "Front Brake Single 330.0mm disc with radial-mount four-piston caliper; ABS"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Front Tire (Full Spec) Dunlop® 130/70-18"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Rear Tire (Full Spec) Dunlop® 180/65-16"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-1100/base/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-rebel-1100",
+   "one year included, unlimited-mileage limited warranty"
+  ],
+  "tractionControl": [
+   "https://www.webbikeworld.com/honda-rebel-1100/",
+   "traction control with wheelie control), cruise control and ABS, all standard"
+  ],
+  "cruise": [
+   "https://www.webbikeworld.com/honda-rebel-1100/",
+   "traction control with wheelie control), cruise control and ABS, all standard"
+  ],
+  "display": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-rebel-1100",
+   "five-inch TFT display is also standard"
+  ]
+ },
+ "honda-cbr600rr": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "MSRP $11,499 Destination Charge 600"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "MSRP $11,499 Destination Charge 600"
+  ],
+  "seatHeight": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cbr600rr",
+   "Seat Height 32.4 in."
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Wet Weight (lbs/kg) 419 / 190"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Fuel Capacity (gal/l) 4.8 / 18.2"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Wheelbase (in/mm) 53.9 / 1369.1"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Ground Clearance (in/mm) 5.3 / 134.6"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Front Travel (in/mm) 4.7 / 119.4"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Rear Travel (in/mm) 5.1 / 129.5"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Displacement (cc/ci) 599 / 36.6"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Cylinders 4"
+  ],
+  "hp": [
+   "https://www.webbikeworld.com/honda-cbr600rr/",
+   "Honda claims 113 hp at 13,500 rpm and 48.7 lb-ft for the US bike"
+  ],
+  "torque": [
+   "https://www.webbikeworld.com/honda-cbr600rr/",
+   "Honda claims 113 hp at 13,500 rpm and 48.7 lb-ft for the US bike"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cbr600rr",
+   "full-floating 310mm discs Rear Single"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Front Tire (Full Spec) Dunlop® 120/70 ZR17 58W"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Rear Tire (Full Spec) Dunlop® 180/55 ZR17 73W"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ],
+  "abs": [
+   "https://www.webbikeworld.com/honda-cbr600rr/",
+   "The 2026 model is $11,499, or $12,499 with ABS"
+  ],
+  "tractionControl": [
+   "https://www.webbikeworld.com/honda-cbr600rr/",
+   "It has no ride-by-wire, traction control or quickshifter"
+  ],
+  "quickshifter": [
+   "https://www.webbikeworld.com/honda-cbr600rr/",
+   "It has no ride-by-wire, traction control or quickshifter"
+  ]
+ },
+ "honda-xl750-transalp": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "MSRP $10,199 Destination Charge 600"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "MSRP $10,199 Destination Charge 600"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Seat Height (in/mm) 33.7 / 856"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Wet Weight (lbs/kg) 468 / 212"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Fuel Capacity (gal/l) 4.4 / 16.7"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Wheelbase (in/mm) 61.5 / 1562"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Ground Clearance (in/mm) 7.7 / 196"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Front Travel (in/mm) 7.9 / 200.7"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Rear Travel (in/mm) 7.5 / 190.5"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Displacement (cc/ci) 755 / 46.1"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/xl750_transalp/specifications-and-price.html",
+   "Max. Power Output (kW @ rpm) 67.5 kW at 9,500 rpm"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/xl750_transalp/specifications-and-price.html",
+   "Max. Torque (Nm @ rpm) 75 Nm at 7.250 rpm"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-xl750-transalp-eclutch",
+   "two-piston brake caliper, 310 mm floating double disc"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Front Tire (Full Spec) Metzeler Karoo Street: 90/90 - 21 54H"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Rear Tire (Full Spec) Metzeler Karoo Street: 150/70 -18 70H"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/transalp/e-clutch/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-xl750-transalp-eclutch",
+   "HSTC 3 Level + OFF"
+  ],
+  "display": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-xl750-transalp-eclutch",
+   "5-inch TFT Panel"
+  ]
+ },
+ "honda-africa-twin": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "MSRP $15,199 Destination Charge 775"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "MSRP $15,199 Destination Charge 775"
+  ],
+  "seatHeight": [
+   "https://www.advpulse.com/adv-news/honda-releases-us-specs-and-pricing-for-revamped-2024-africa-twin/",
+   "34.3 in. / 33.5 in."
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Wet Weight (lbs/kg) 510 / 231.3"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Fuel Capacity (gal/l) 5 / 18.8"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Wheelbase (in/mm) 62 / 1575"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Ground Clearance (in/mm) 9.8 / 250"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Front Travel (in/mm) 9.1 / 231"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Rear Travel (in/mm) 8.7 / 221"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Displacement (cc/ci) 1083 / 66.1"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/crf1100l-africa-twin/specifications-and-price.html",
+   "Max. Power Output (kW @ rpm) 75.0kW/7500min"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/crf1100l-africa-twin/specifications-and-price.html",
+   "Max. Torque (Nm @ rpm) 112Nm/5,500rpm"
+  ],
+  "frontBrake": [
+   "https://www.advpulse.com/adv-news/honda-releases-us-specs-and-pricing-for-revamped-2024-africa-twin/",
+   "(2) four-piston hydraulic calipers w/ 310mm discs; ABS"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Front Tire (Full Spec) Bridgestone® Battlax Adventure A41: 90/90 - 21"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Rear Tire (Full Spec) Bridgestone® Battlax Adventure A41: 150/70 R18"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ],
+  "tractionControl": [
+   "https://www.webbikeworld.com/honda-africa-twin/",
+   "six-axis IMU that runs cornering ABS, torque control, wheelie control"
+  ],
+  "cruise": [
+   "https://www.motorcycle.com/specs/honda/on-off-road/2026/africa-twin/base/detail.html",
+   "Cruise Control Standard"
+  ],
+  "display": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/crf1100l-africa-twin/specifications-and-price.html",
+   "6.5inch TFT Touch Panel"
+  ],
+  "quickshifter": [
+   "https://www.honda.co.uk/motorcycles/range/adventure/crf1100l-africa-twin/specifications-and-price.html",
+   "Quickshifter Optional Accessory"
+  ]
+ },
+ "honda-gold-wing": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "MSRP $25,700 Destination Charge 775"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "MSRP $25,700 Destination Charge 775"
+  ],
+  "seatHeight": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-honda-gold-wing",
+   "Seat Height 29.3 inches"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Wet Weight (lbs/kg) 806 / 366"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Fuel Capacity (gal/l) 5.5 / 21"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Wheelbase (in/mm) 66.9 / 1695"
+  ],
+  "groundClearance": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Ground Clearance (in/mm) 5.1 / 129.5"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Front Travel (in/mm) 4.3 / 109.2"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Rear Travel (in/mm) 4.1 / 104.1"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Displacement (cc/ci) 1833 / 111.8"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Cylinders 6"
+  ],
+  "hp": [
+   "https://www.honda.co.uk/motorcycles/range/touring/gl1800-gold-wing/specifications-and-price.html",
+   "Max. Power Output (kW @ rpm) 93 kW at 5,500 rpm"
+  ],
+  "torque": [
+   "https://www.honda.co.uk/motorcycles/range/touring/gl1800-gold-wing/specifications-and-price.html",
+   "Max. Torque (Nm @ rpm) 170 Nm at 4,500 rpm"
+  ],
+  "frontBrake": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-honda-gold-wing",
+   "Front Dual radially mounted six-piston Nissin hydraulic calipers w/ 320mm discs"
+  ],
+  "frontTire": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Front Tire (Full Spec) Dunlop® 130/70-18 (63H)"
+  ],
+  "rearTire": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Rear Tire (Full Spec) Dunlop® 200/55-16 (77H)"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/honda/touring/2027/gold-wing/base/detail.html",
+   "Warranty (Months/Condition) 36 / Limited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-honda-gold-wing",
+   "Honda Selectable Torque Control calculates the slip ratio of the rear wheel"
+  ],
+  "cruise": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-honda-gold-wing",
+   "Cruise Control Ideally calibrated through the throttle-by-wire system"
+  ],
+  "display": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-honda-gold-wing",
+   "seven-inch full-color thin film transistor (TFT) liquid-crystal display"
+  ]
+ },
+ "suzuki-gsx-8r": {
+  "msrp": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "$9,199 Base MSRP + $750.00 Dest. Charge"
+  ],
+  "destination": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "$9,199 Base MSRP + $750.00 Dest. Charge"
+  ],
+  "fuelCapacity": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Fuel Tank Capacity 14.0 L (3.7 US gal)"
+  ],
+  "wheelbase": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Wheelbase 1465 mm (57.7 in.)"
+  ],
+  "groundClearance": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Ground Clearance 145 mm (5.7 in.)"
+  ],
+  "seatHeight": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Seat Height 810 mm (31.9 in.)"
+  ],
+  "weight": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Curb Weight 205 kg (452 lb.)"
+  ],
+  "cc": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Engine 776cc, 4-stroke, liquid-cooled, DOHC parallel twin"
+  ],
+  "cylinders": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Engine 776cc, 4-stroke, liquid-cooled, DOHC parallel twin"
+  ],
+  "frontTire": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Tires Front 120/70ZR17M/C (58W)"
+  ],
+  "rearTire": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Tires Rear 180/55ZR17M/C (73W)"
+  ],
+  "frontBrake": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "dual 310mm front brake rotors"
+  ],
+  "abs": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Brakes Front NISSIN, Radial-mount 4-piston calipers, twin disc, ABS-equipped"
+  ],
+  "warranty": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "Warranty 12-month unlimited mileage limited warranty"
+  ],
+  "hp": [
+   "https://www.webbikeworld.com/suzuki-gsx-8r-vs-yamaha-r7/",
+   "a claimed 82 hp and 57 lb-ft"
+  ],
+  "torque": [
+   "https://www.motorcycle.com/manufacturer/suzuki/2023-suzuki-gsx-8s-review-first-ride.html",
+   "82 horsepower at 8,500 rpm, with 57.5 pound-feet of torque topping out at 6,800 rpm"
+  ],
+  "tractionControl": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "four-mode Advanced Traction Control System"
+  ],
+  "quickshifter": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "standard-equipment Bi-directional Quick Shift System"
+  ],
+  "display": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "full-color, five-inch TFT LCD screen"
+  ],
+  "frontTravel": [
+   "https://suzukicycles.com/street/2027/gsx-8r",
+   "5.1 inches (130 mm) of smooth travel"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/suzuki/sport/2027/gsx/8r/detail.html",
+   "Rear Travel (in/mm) 5.1 / 130"
+  ]
+ },
+ "suzuki-gsx-8s": {
+  "msrp": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "$8,749 Base MSRP + $750.00 Dest. Charge"
+  ],
+  "destination": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "$8,749 Base MSRP + $750.00 Dest. Charge"
+  ],
+  "fuelCapacity": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Fuel Tank Capacity 14.0 L (3.7 US gal)"
+  ],
+  "wheelbase": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Wheelbase 1465 mm (57.7 in.)"
+  ],
+  "groundClearance": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Ground Clearance 145 mm (5.7 in.)"
+  ],
+  "seatHeight": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Seat Height 810 mm (31.9 in.)"
+  ],
+  "weight": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Curb Weight 202 kg (445 lb.)"
+  ],
+  "cc": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Engine 776cc, 4-stroke, liquid-cooled, DOHC parallel-twin"
+  ],
+  "cylinders": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Engine 776cc, 4-stroke, liquid-cooled, DOHC parallel-twin"
+  ],
+  "frontTire": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Tires Front 120/70ZR17M/C (58W)"
+  ],
+  "rearTire": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Tires Rear 180/55ZR17M/C (73W)"
+  ],
+  "frontBrake": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Dual front brakes with 310mm diameter discs"
+  ],
+  "abs": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Brakes Front NISSIN, Radial-mount 4-piston calipers, twin disc, ABS-equipped"
+  ],
+  "warranty": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "Warranty 12-month unlimited mileage limited warranty"
+  ],
+  "hp": [
+   "https://www.webbikeworld.com/suzuki-gsx-8s/",
+   "Power 82 hp Torque 57 lb-ft"
+  ],
+  "torque": [
+   "https://www.motorcycle.com/manufacturer/suzuki/2023-suzuki-gsx-8s-review-first-ride.html",
+   "82 horsepower at 8,500 rpm, with 57.5 pound-feet of torque topping out at 6,800 rpm"
+  ],
+  "tractionControl": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "four-mode Advanced Traction Control System"
+  ],
+  "quickshifter": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "standard-equipment Bi-directional Quick Shift system"
+  ],
+  "display": [
+   "https://suzukicycles.com/street/2027/gsx-8s",
+   "full-color, 5-inch TFT LCD screen"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/suzuki/standard/2027/gsx/8s/detail.html",
+   "Front Travel (in/mm) 5.1 / 130"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/manufacturer/suzuki/2023-suzuki-gsx-8s-review-first-ride.html",
+   "both offer 5.1 inches of travel"
+  ]
+ },
+ "suzuki-hayabusa": {
+  "msrp": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "$19,699 Base MSRP + $750.00 Dest. Charge"
+  ],
+  "destination": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "$19,699 Base MSRP + $750.00 Dest. Charge"
+  ],
+  "fuelCapacity": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Fuel Tank Capacity 20.0 L (5.3 US gal)"
+  ],
+  "wheelbase": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Wheelbase 1480 mm (58.3 in.)"
+  ],
+  "groundClearance": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Ground Clearance 125 mm (4.9 in.)"
+  ],
+  "seatHeight": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Seat Height 800 mm (31.5 in.)"
+  ],
+  "weight": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Curb Weight 264 kg (582 lb.)"
+  ],
+  "cc": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Engine 1340cc, 4-stroke, liquid-cooled, 4-cylinder, DOHC"
+  ],
+  "cylinders": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Engine 1340cc, 4-stroke, liquid-cooled, 4-cylinder, DOHC"
+  ],
+  "frontTire": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Tires Front 120/70ZR17M/C (58W)"
+  ],
+  "rearTire": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Tires Rear 190/50ZR17M/C (73W)"
+  ],
+  "frontBrake": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "a pair of 320mm diameter stainless-steel full-floating discs"
+  ],
+  "abs": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Brakes Front Brembo Stylema, 4-piston, twin disc, ABS-equipped"
+  ],
+  "warranty": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Warranty 12-month limited warranty"
+  ],
+  "hp": [
+   "https://ultimatemotorcycling.com/2026/12/05/2022-suzuki-hayabusa-buyers-guide/",
+   "Maximum power: 188 horsepower @ 9700 rpm"
+  ],
+  "torque": [
+   "https://ultimatemotorcycling.com/2026/12/05/2022-suzuki-hayabusa-buyers-guide/",
+   "Maximum torque: 111 ft-lbs @ 7000 rpm"
+  ],
+  "tractionControl": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Motion Track Traction Control System (TC)"
+  ],
+  "quickshifter": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "dual mode Bi-directional Quick Shift System (QS)"
+  ],
+  "cruise": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "Smart Cruise Control permits the rider to shift up or down"
+  ],
+  "display": [
+   "https://suzukicycles.com/sportbike/2027/hayabusa",
+   "large analog tachometer and speedometer with a TFT LCD panel"
+  ]
+ },
+ "suzuki-v-strom-800": {
+  "msrp": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "$10,349 Base MSRP + $800.00 Dest. Charge"
+  ],
+  "destination": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "$10,349 Base MSRP + $800.00 Dest. Charge"
+  ],
+  "fuelCapacity": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Fuel Tank Capacity 20.0 L (5.3 US gal)"
+  ],
+  "wheelbase": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Wheelbase 1,515 mm (59.6 in.)"
+  ],
+  "groundClearance": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Ground Clearance 185 mm (7.3 in.)"
+  ],
+  "seatHeight": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Seat Height 825 mm (32.5 in.)"
+  ],
+  "weight": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Curb Weight 223 kg (492 lb.)"
+  ],
+  "cc": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Engine 776cc, 4-stroke, liquid-cooled, DOHC parallel-twin"
+  ],
+  "cylinders": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Engine 776cc, 4-stroke, liquid-cooled, DOHC parallel-twin"
+  ],
+  "frontTire": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Tires Front 110/80R19M/C (59V)"
+  ],
+  "rearTire": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Tires Rear 150/70R17 M/C (69V)"
+  ],
+  "frontBrake": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Brakes Front Nissin, 4-piston calipers, dual 310mm discs"
+  ],
+  "abs": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Brakes Front Nissin, 4-piston calipers, dual 310mm discs, adjustable ABS-equipped"
+  ],
+  "warranty": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "Warranty 12-month unlimited mileage limited warranty"
+  ],
+  "hp": [
+   "https://www.webbikeworld.com/suzuki-v-strom-800de/",
+   "Suzuki V-Strom 800 $10,349 (2027) · 776cc · 83 hp"
+  ],
+  "torque": [
+   "https://www.motorcyclenews.com/bike-reviews/suzuki/v-strom-800re/2024/",
+   "Max torque 57.5 ft-lb"
+  ],
+  "tractionControl": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "multi-mode Traction Control"
+  ],
+  "quickshifter": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "standard-equipment Bi-directional Quick Shift system"
+  ],
+  "display": [
+   "https://suzukicycles.com/adventure/2027/v-strom-800",
+   "full-color, 5-inch, TFT LCD screen"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/suzuki/standard/2027/v-strom/800/detail.html",
+   "Front Travel (in/mm) 5.9 / 150"
+  ],
+  "rearTravel": [
+   "https://www.motorcyclenews.com/bike-reviews/suzuki/v-strom-800re/2024/",
+   "70mm reduction in wheel travel at either end"
+  ]
+ },
+ "kawasaki-ninja-500": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Base MSRP $5,899"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Destination Charge $650"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Displacement 451cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Engine 4-stroke, Parallel Twin, DOHC, liquid-cooled"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Maximum Horsepower 51.0 hp¹ @ 10,000 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Maximum Torque 31.7 lb-ft @ 7,500 rpm"
+  ],
+  "transmission": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Transmission 6-speed"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Seat Height 30.9 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Curb Weight 377.1 lb* (ABS), 372.6 lb* (non-ABS) 50-State Model; 374.9 lb* (ABS), 370.4 lb* (non-ABS) 49-State Model"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Fuel Capacity 3.7 gal"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Wheelbase 54.1 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Ground Clearance 5.7 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Front Suspension / Wheel Travel 41mm hydraulic telescopic fork/4.7 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Rear Suspension / Wheel Travel Horizontal back-link with adjustable spring preload/5.1 in"
+  ],
+  "frontTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Front Tire 110/70-17"
+  ],
+  "rearTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Rear Tire 150/60-17"
+  ],
+  "frontBrake": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Front Brakes Single 310mm semi-floating disc with 2-piston caliper (and ABS)"
+  ],
+  "abs": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
+   "Electronic Rider Aids Economical Riding Indicator, Anti-lock Brake System (ABS only)"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/kawasaki/sport/2027/ninja-500/abs/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ]
+ },
+ "kawasaki-ninja-650": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Base MSRP $8,099"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Destination Charge $685"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Displacement 649cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Engine 4-stroke, Parallel Twin, DOHC, liquid-cooled"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Maximum Horsepower 67.0 hp¹ @ 8,000 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Maximum Torque 48.5 lb-ft @ 6,700 rpm"
+  ],
+  "transmission": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Transmission 6-speed"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Seat Height 30.9 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Curb Weight 427.8 lb* 50-State Model; 425.6 lb* 49-State Model"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Fuel Capacity 4.0 gal"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Wheelbase 54.9 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Ground Clearance 4.9 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Front Suspension / Wheel Travel 37mm inverted Showa Separate Function Big Piston Fork (SFF-BP)/4.9 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Rear Suspension / Wheel Travel Horizontal back-link with adjustable spring preload/5.1 in"
+  ],
+  "frontTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Front Tire 120/70 x 17"
+  ],
+  "rearTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Rear Tire 160/60 x 17"
+  ],
+  "frontBrake": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Front Brakes Dual semi-floating 300mm discs with radial-mounted 4-piston calipers and ABS"
+  ],
+  "abs": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
+   "Electronic Rider Aids Economical Riding Indicator, Kawasaki TRaction Control (KTRC), Anti-lock Brake System (ABS), Kawasaki Quick Shifter (KQS) available as an accessory"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/kawasaki/sport/2027/ninja-650/abs/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ]
+ },
+ "kawasaki-ninja-zx-6r": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Base MSRP $11,599 Non-ABS"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Destination Charge $685"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Displacement 636cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Engine 4-stroke, in-line 4-cylinder, DOHC, 16-valve, liquid-cooled"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Maximum Horsepower 127.0 hp¹ @ 13,000 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Maximum Torque 52.1 lb-ft @ 10,800 rpm"
+  ],
+  "transmission": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Transmission 6-speed, return shift"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Seat Height 32.7 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Curb Weight 436.6 lb* (ABS), 432.2 lb* (non-ABS) 50-State Model; 434.4 lb* (ABS), 430.0 lb* (non-ABS) 49-State Model"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Fuel Capacity 4.5 gal"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Wheelbase 55.1 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Ground Clearance 5.1 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Front Suspension / Wheel Travel 41mm inverted fork Showa Separate Function Big Piston Fork (SFF-BP) with rebound and compression damping and spring preload adjustability, and top-out springs/4.7 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Rear Suspension / Wheel Travel Bottom-link Uni-Trak ® with single shock, stepless compression damping adjustment, stepless adjustable rebound damping, fully adjustable spring preload/5.9 in"
+  ],
+  "frontTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Front Tire 120/70 ZR17"
+  ],
+  "rearTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Rear Tire 180/55 ZR17"
+  ],
+  "frontBrake": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Front Brakes Dual semi-floating 310mm discs with dual radial-mounted, monobloc, opposed 4-piston caliper, Kawasaki Intelligent anti-lock Brake System (KIBS) (ABS only)"
+  ],
+  "abs": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
+   "Electronic Rider Aids Kawasaki Traction Control (KTRC), Power Modes (Full/Low), Kawasaki Intelligent anti-lock Brake System (KIBS) (ABS only), Kawasaki Quick Shifter (KQS) (upshift only)"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/kawasaki/sport/2027/ninja-zx-6r/base/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ]
+ },
+ "kawasaki-z500": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Base MSRP $5,799"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Destination Charge $650"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Displacement 451cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Engine 4-stroke, Parallel Twin, DOHC, liquid-cooled"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Maximum Horsepower 51.0 hp¹ @ 10,000 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Maximum Torque 31.7 lb-ft @ 7,500 rpm"
+  ],
+  "transmission": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Transmission 6-speed"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Seat Height 30.9 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Curb Weight 368.2 lb* 50-State Model; 366.0 lb* 49-State Model"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Fuel Capacity 3.7 gal"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Wheelbase 54.1 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Ground Clearance 5.7 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Front Suspension / Wheel Travel 41mm hydraulic telescopic fork/4.7 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Rear Suspension / Wheel Travel Horizontal back-link with adjustable spring preload/5.1 in"
+  ],
+  "frontTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Front Tire 110/70-17"
+  ],
+  "rearTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Rear Tire 150/60-17"
+  ],
+  "frontBrake": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Front Brakes Single 310mm semi-floating disc with 2-piston caliper and ABS"
+  ],
+  "abs": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
+   "Electronic Rider Aids Economical Riding Indicator, Anti-lock Brake System (ABS)"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/kawasaki/standard/2027/z500/abs/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ]
+ },
+ "kawasaki-z900": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Base MSRP $10,199"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Destination Charge $840"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Displacement 948cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Engine 4-stroke, in-line 4-cylinder, DOHC, 16-valve, liquid-cooled"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Maximum Horsepower 123.0 hp¹ @ 9,500 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Maximum Torque 73.1 lb-ft @ 7,700 rpm"
+  ],
+  "transmission": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Transmission 6-speed, return shift"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Seat Height 31.9 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Curb Weight 469.7 lb* 50-State Model; 467.5 lb* 49-State Model"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Fuel Capacity 4.5 gal"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Wheelbase 57.1 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Ground Clearance 5.7 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Front Suspension / Wheel Travel 41mm inverted telescopic fork with rebound damping and spring preload adjustability/4.7 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Rear Suspension / Wheel Travel Horizontal back-link, gas-charged rear shock with rebound damping and spring preload adjustability/5.5 in"
+  ],
+  "frontTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Front Tire 120/70-17"
+  ],
+  "rearTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Rear Tire 180/55-17"
+  ],
+  "frontBrake": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Front Brakes Dual 300mm semi-floating discs with radial-mount 4-piston calipers and ABS"
+  ],
+  "abs": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
+   "Electronic Rider Aids Economical Riding Indicator, Electronic Cruise Control, Kawasaki TRaction Control (KTRC), Anti-lock Brake System (ABS), Power Modes, Kawasaki Cornering Management Function (KCMF), Kawasaki Quick Shifter (KQS), IMU-Enhanced Chassis Orientation Awareness"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/kawasaki/standard/2027/z900/abs/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ]
+ },
+ "kawasaki-vulcan-s": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Base MSRP $8,099"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Destination Charge $685"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Displacement 649cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Engine 4-stroke, 2-cylinder, DOHC, liquid-cooled"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Maximum Horsepower 60 hp¹ @ 7,500 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Maximum Torque 46.5 lb-ft @ 6,600 rpm"
+  ],
+  "transmission": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Transmission 6-speed with positive neutral finder"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Seat Height 27.8 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Curb Weight 498.3 lb* (ABS), 491.7 lb* (non-ABS)"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Fuel Capacity 3.7 gal"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Wheelbase 62.0 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Ground Clearance 5.1 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Front Suspension / Wheel Travel 41mm telescopic fork/5.1 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Rear Suspension / Wheel Travel Lay-down offset rear shock with linkage and adjustable preload/3.2 in"
+  ],
+  "frontTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Front Tire 120/70-18"
+  ],
+  "rearTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Rear Tire 160/60-17"
+  ],
+  "frontBrake": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Front Brakes Single 300mm disc with 2-piston caliper and ABS"
+  ],
+  "abs": [
+   "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
+   "Electronic Rider Aids Economical Riding Indicator, Anti-lock Brake System (ABS)"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/kawasaki/cruiser/2027/vulcan-s/abs/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ]
+ },
+ "kawasaki-versys-650": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Base MSRP $10,599"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Destination Charge $685"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Displacement 649cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Engine 4-stroke, 2-cylinder, DOHC, 8 valves, liquid-cooled"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Maximum Horsepower 66.0 hp¹ @ 8,500 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Maximum Torque 45.0 lb-ft @ 7,000 rpm"
+  ],
+  "transmission": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Transmission 6-speed with positive neutral finder"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Seat Height 33.3 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Curb Weight 482.9 lb* (+ approx. 20 lb* w/ saddlebags & hand guards)"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Fuel Capacity 5.5 gal"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Wheelbase 55.7 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Ground Clearance 6.7 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Front Suspension / Wheel Travel 41mm telescopic fork with stepless adjustable rebound and spring preload/5.9 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Rear Suspension / Wheel Travel Single offset laydown shock with remote adjustable spring preload/5.7 in"
+  ],
+  "frontTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Front Tire 120/70 ZR-17"
+  ],
+  "rearTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Rear Tire 160/60 ZR-17"
+  ],
+  "frontBrake": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Front Brakes Dual 300mm petal-style discs with 2-piston calipers and ABS"
+  ],
+  "abs": [
+   "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
+   "Electronic Rider Aids Kawasaki TRaction Control (KTRC), Anti-lock Brake System (ABS), Economical Riding Indicator"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/kawasaki/on-off-road/2027/versys-650/lt-abs/detail.html",
+   "Warranty (Months/Condition) 24 / Limited"
+  ]
+ },
+ "kawasaki-klr650": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Base MSRP $6,999 Non-ABS"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Destination Charge $685"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Displacement 652cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Engine 4-stroke, single cylinder, DOHC"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Maximum Horsepower 40 hp¹ @ 6,000 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Maximum Torque 39.1 lb-ft @ 4,500 rpm"
+  ],
+  "transmission": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Transmission 5-speed, return shift with wet multi-disc manual clutch"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Seat Height 34.3 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Curb Weight 460.6 lb* (ABS), 456.2 lb* (non-ABS)"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Fuel Capacity 6.1 gal"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Wheelbase 60.6 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Ground Clearance 8.3 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Front Suspension / Wheel Travel 41mm telescopic fork/7.9 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Rear Suspension / Wheel Travel Uni-Trak ® single shock with adjustable rebound damping and adjustable spring preload/8.0 in"
+  ],
+  "frontTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Front Tire 90/90-21"
+  ],
+  "rearTire": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Rear Tire 130/80-17"
+  ],
+  "frontBrake": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Front Brakes Single 300mm disc with 2-piston caliper (and ABS)"
+  ],
+  "abs": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
+   "Electronic Rider Aids Anti-lock Brake System (ABS only)"
+  ],
+  "cooling": [
+   "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650",
+   "FUEL-INJECTED LIQUID-COOLED SINGLE-CYLINDER ENGINE"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/kawasaki/on-off-road/2027/klr-650/base/detail.html",
+   "Warranty (Months/Condition) 12 / Limited"
+  ]
+ },
+ "yamaha-yzf-r3": {
+  "msrp": [
+   "https://yamahamotorsports.com/models/yzf-r3",
+   "Prices Starting At $5,499 MSRP*"
+  ],
+  "destination": [
+   "https://yamahamotorsports.com/models/yzf-r3",
+   "Destination Charge: $650, Total Base Price: $6,149*"
+  ],
+  "cc": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Engine Type 321cc liquid-cooled, 4-stroke, DOHC inline twin-cylinder; 4-valves per cylinder"
+  ],
+  "cylinders": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Engine Type 321cc liquid-cooled, 4-stroke, DOHC inline twin-cylinder; 4-valves per cylinder"
+  ],
+  "transmission": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Transmission 6-speed; multiplate wet clutch; with Assist & Slipper clutch"
+  ],
+  "seatHeight": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Seat Height 30.7 in"
+  ],
+  "weight": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Wet Weight*** 373 lb"
+  ],
+  "fuelCapacity": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Fuel Capacity 3.7 gal"
+  ],
+  "wheelbase": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Wheelbase 54.3 in"
+  ],
+  "groundClearance": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Max. Ground Clearance 6.3 in"
+  ],
+  "frontTravel": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Suspension/Front Inverted telescopic fork; 5.1-in travel"
+  ],
+  "rearTravel": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Suspension/Rear Monocross single shock, adjustable preload; 4.9- in travel"
+  ],
+  "frontTire": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Tires/Front 110/70-17 Dunlop® Sportmax GPR-300F"
+  ],
+  "rearTire": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Tires/Rear 140/70-17 Dunlop® Sportmax GPR-300R"
+  ],
+  "frontBrake": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Brakes/Front 298mm hydraulic disc with ABS"
+  ],
+  "abs": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Brakes/Front 298mm hydraulic disc with ABS"
+  ],
+  "warranty": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Warranty 1 Year (Limited Factory Warranty)"
+  ],
+  "mpg": [
+   "https://yamahamotorsports.com/models/yzf-r3/specs",
+   "Fuel Economy** 56 MPG"
+  ],
+  "hp": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r3/",
+   "Maximum power 30.9 kW (42.0PS) @ 10,750 rpm"
+  ],
+  "torque": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r3/",
+   "Maximum torque 29.5N・m(3,0kg-m) @ 9,000 rpm"
+  ]
+ },
+ "yamaha-yzf-r7": {
+  "msrp": [
+   "https://yamahamotorsports.com/models/yzf-r7",
+   "Prices Starting At $9,399 MSRP*"
+  ],
+  "destination": [
+   "https://yamahamotorsports.com/models/yzf-r7",
+   "Destination Charge: $675, Total Base Price: $10,074*"
+  ],
+  "cc": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Engine Type 689cc liquid-cooled, 4-stroke, DOHC inline twin-cylinder; 4-valves per cylinder"
+  ],
+  "cylinders": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Engine Type 689cc liquid-cooled, 4-stroke, DOHC inline twin-cylinder; 4-valves per cylinder"
+  ],
+  "transmission": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Transmission 6-speed; multiplate wet clutch; with Assist & Slipper clutch"
+  ],
+  "seatHeight": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Seat Height 32.7 in"
+  ],
+  "weight": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Wet Weight*** 417 lb"
+  ],
+  "fuelCapacity": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Fuel Capacity 3.7 gal"
+  ],
+  "wheelbase": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Wheelbase 54.9 in"
+  ],
+  "groundClearance": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Max. Ground Clearance 5.3 in"
+  ],
+  "frontTravel": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Suspension/Front Telescopic fork; 4.7-in travel, adjustable for preload, rebound and compression"
+  ],
+  "rearTravel": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Suspension/Rear Linked-type Monocross shock, adjustable preload and rebound; 4.8-in travel"
+  ],
+  "frontTire": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Tires/Front 120/70ZR17 Bridgestone® BATTLAX HYPERSPORT S23F"
+  ],
+  "rearTire": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Tires/Rear 180/55ZR17 Bridgestone® BATTLAX HYPERSPORT S23R"
+  ],
+  "frontBrake": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Brakes/Front Dual 298mm hydraulic disc; Brake Control System and ABS"
+  ],
+  "abs": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Brakes/Front Dual 298mm hydraulic disc; Brake Control System and ABS"
+  ],
+  "warranty": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Warranty 1 Year (Limited Factory Warranty)"
+  ],
+  "mpg": [
+   "https://yamahamotorsports.com/models/yzf-r7/specs",
+   "Fuel Economy** 59 MPG"
+  ],
+  "hp": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r7-2026/",
+   "Maximum power 54.0 kW (73.4 PS) @ 8,750 rpm"
+  ],
+  "torque": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r7-2026/",
+   "Maximum torque 68.0 Nm (6.9 kg-m) @ 6,500 rpm"
+  ]
+ },
+ "yamaha-yzf-r9": {
+  "msrp": [
+   "https://yamahamotorsports.com/models/yzf-r9",
+   "Prices Starting At $12,499 MSRP*"
+  ],
+  "destination": [
+   "https://yamahamotorsports.com/models/yzf-r9",
+   "Destination Charge: $700, Total Base Price: $13,199*"
+  ],
+  "cc": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Engine Type 890cc liquid-cooled, DOHC, inline 3-cylinder; 4 valves per cylinder"
+  ],
+  "cylinders": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Engine Type 890cc liquid-cooled, DOHC, inline 3-cylinder; 4 valves per cylinder"
+  ],
+  "transmission": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Transmission 6-speed; multiplate wet clutch; with Assist & Slipper clutch"
+  ],
+  "seatHeight": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Seat Height 32.7 in"
+  ],
+  "weight": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Wet Weight*** 430 lb"
+  ],
+  "fuelCapacity": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Fuel Capacity 3.7 gal"
+  ],
+  "wheelbase": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Wheelbase 55.9 in"
+  ],
+  "groundClearance": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Max. Ground Clearance 5.5 in"
+  ],
+  "frontTravel": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Suspension/Front 43mm KYB® inverted fork, adjustable preload, high/low speed compression and rebound; 4.7-in travel"
+  ],
+  "rearTravel": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Suspension/Rear KYB® single shock, adjustable preload, high/low speed compression and rebound damping; 4.6-in travel"
+  ],
+  "frontTire": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Tires/Front 120/70ZR17 Bridgestone® BATTLAX HYPERSPORT S22F"
+  ],
+  "rearTire": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Tires/Rear 180/55ZR17 Bridgestone® BATTLAX HYPERSPORT S22R"
+  ],
+  "frontBrake": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Brakes/Front Dual 320mm hydraulic discs with ABS"
+  ],
+  "abs": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Brakes/Front Dual 320mm hydraulic discs with ABS"
+  ],
+  "warranty": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Warranty 1 Year (Limited Factory Warranty)"
+  ],
+  "mpg": [
+   "https://yamahamotorsports.com/models/yzf-r9/specs",
+   "Fuel Economy** 48 MPG"
+  ],
+  "hp": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r9/",
+   "Maximum power 87.5kW (119.0PS) @ 10.000rpm"
+  ],
+  "torque": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r9/",
+   "Maximum torque 93.0N・m(9.5kgf・m)/7000rpm"
+  ]
+ },
+ "yamaha-mt-07": {
+  "msrp": [
+   "https://yamahamotorsports.com/models/mt-07",
+   "Prices Starting At $7,999 MSRP*"
+  ],
+  "destination": [
+   "https://yamahamotorsports.com/models/mt-07",
+   "Destination Charge: $675, Total Base Price: $8,674*"
+  ],
+  "cc": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Engine Type 689cc liquid-cooled, 4-stroke, DOHC inline twin-cylinder; 4-valves per cylinder"
+  ],
+  "cylinders": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Engine Type 689cc liquid-cooled, 4-stroke, DOHC inline twin-cylinder; 4-valves per cylinder"
+  ],
+  "transmission": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Transmission 6-speed; multiplate wet clutch; with Assist & Slipper clutch"
+  ],
+  "seatHeight": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Seat Height 31.7 in"
+  ],
+  "weight": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Wet Weight*** 403 lb"
+  ],
+  "fuelCapacity": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Fuel Capacity 3.7 gal"
+  ],
+  "wheelbase": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Wheelbase 54.9 in"
+  ],
+  "groundClearance": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Max. Ground Clearance 5.9 in"
+  ],
+  "frontTravel": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Suspension/Front 41mm KYB® inverted fork; 5.1-in travel"
+  ],
+  "rearTravel": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Suspension/Rear KYB® single shock, adjustable preload and rebound damping; 5.1-in travel"
+  ],
+  "frontTire": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Tires/Front 120/70ZR17 Dunlop® Sportmax Q5A"
+  ],
+  "rearTire": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Tires/Rear 180/55ZR17 Dunlop® Sportmax Q5A"
+  ],
+  "frontBrake": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Brakes/Front Dual 298mm hydraulic disc; ABS"
+  ],
+  "abs": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Brakes/Front Dual 298mm hydraulic disc; ABS"
+  ],
+  "warranty": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Warranty 1 Year (Limited Factory Warranty)"
+  ],
+  "mpg": [
+   "https://yamahamotorsports.com/models/mt-07/specs",
+   "Fuel Economy** 57 mpg"
+  ],
+  "hp": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-07/",
+   "Maximum power 54.0 kW (73.4 PS) @ 8,750 rpm"
+  ],
+  "torque": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-07/",
+   "Maximum torque 68.0 Nm (6.9 kgf-m) @ 6,500 rpm"
+  ],
+  "cruise": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-yamaha-mt07",
+   "Cruise Control only available on the MT-07 Y-AMT."
+  ],
+  "quickshifter": [
+   "https://www.motorcycle.com/bikes/manufacturer/yamaha/2025-yamaha-mt-07-review-44648701",
+   "it's missing a feature becoming more common within the category: a standard bi-directional quickshifter — the optional accessory"
+  ],
+  "notes": [
+   "https://www.cyclenews.com/2026/11/article/yamaha-announces-2027-street-motorcycle-pricing-and-availability/",
+   "a $600 price reduction from the 2026 MT-07"
+  ]
+ },
+ "yamaha-mt-09": {
+  "msrp": [
+   "https://yamahamotorsports.com/models/mt-09",
+   "Prices Starting At $10,899 MSRP*"
+  ],
+  "destination": [
+   "https://yamahamotorsports.com/models/mt-09",
+   "Destination Charge: $700, Total Base Price: $11,599*"
+  ],
+  "cc": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Engine Type 890cc liquid-cooled, DOHC, inline 3-cylinder; 4 valves per cylinder"
+  ],
+  "cylinders": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Engine Type 890cc liquid-cooled, DOHC, inline 3-cylinder; 4 valves per cylinder"
+  ],
+  "transmission": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Transmission 6-speed; multiplate wet clutch; with Assist & Slipper clutch"
+  ],
+  "seatHeight": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Seat Height 32.5 in"
+  ],
+  "weight": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Wet Weight*** 425 lb"
+  ],
+  "fuelCapacity": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Fuel Capacity 3.7 gal"
+  ],
+  "wheelbase": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Wheelbase 56.3 in"
+  ],
+  "groundClearance": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Max. Ground Clearance 5.5 in"
+  ],
+  "frontTravel": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Suspension/Front 41mm inverted fork, adjustable preload, compression and rebound; 5.1-in travel"
+  ],
+  "rearTravel": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Suspension/Rear Single shock, adjustable preload and rebound damping; 4.6-in travel"
+  ],
+  "frontTire": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Tires/Front 120/70ZR17 Bridgestone® Battlax Hypersport S23"
+  ],
+  "rearTire": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Tires/Rear 180/55ZR17 Bridgestone® Battlax Hypersport S23"
+  ],
+  "frontBrake": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Brakes/Front Dual 298mm hydraulic disc; ABS"
+  ],
+  "abs": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Brakes/Front Dual 298mm hydraulic disc; ABS"
+  ],
+  "warranty": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Warranty 1 Year (Limited Factory Warranty)"
+  ],
+  "mpg": [
+   "https://yamahamotorsports.com/models/mt-09/specs",
+   "Fuel Economy** 48 MPG"
+  ],
+  "hp": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-09/",
+   "Maximum power 87.5 kW (119.0 PS) @ 10.000 rpm"
+  ],
+  "torque": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-09/",
+   "Maximum torque 93.0 Nm (9.5 kgf-m) @ 7.000 rpm"
+  ]
+ },
+ "yamaha-tenere-700": {
+  "msrp": [
+   "https://yamahamotorsports.com/models/tenere-700",
+   "Prices Starting At $10,199 MSRP*"
+  ],
+  "destination": [
+   "https://yamahamotorsports.com/models/tenere-700",
+   "Destination Charge: $675, Total Base Price: $10,874*"
+  ],
+  "cc": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Engine Type 689cc liquid-cooled, 4-stroke, DOHC inline twin-cylinder; 4-valves per cylinder"
+  ],
+  "cylinders": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Engine Type 689cc liquid-cooled, 4-stroke, DOHC inline twin-cylinder; 4-valves per cylinder"
+  ],
+  "transmission": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Transmission 6-speed; wet multiplate clutch"
+  ],
+  "seatHeight": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Seat Height 34.4 in"
+  ],
+  "weight": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Wet Weight*** 459 lb"
+  ],
+  "fuelCapacity": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Fuel Capacity 4.2 gal"
+  ],
+  "wheelbase": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Wheelbase 62.8 in"
+  ],
+  "groundClearance": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Max. Ground Clearance 9.4 in"
+  ],
+  "frontTravel": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Suspension/Front 43mm inverted fork, fully-adjustable; 8.3-in travel"
+  ],
+  "rearTravel": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Suspension/Rear Single shock, adjustable preload (w / remote adjuster) and rebound damping; 7.9-in travel"
+  ],
+  "frontTire": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Tires/Front 90/90R21 Pirelli® Scorpion® Rally STR"
+  ],
+  "rearTire": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Tires/Rear 150/70R18 Pirelli® Scorpion® Rally STR"
+  ],
+  "frontBrake": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Brakes/Front Dual 282mm hydraulic disc; selectable ABS"
+  ],
+  "abs": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Brakes/Front Dual 282mm hydraulic disc; selectable ABS"
+  ],
+  "warranty": [
+   "https://yamahamotorsports.com/models/tenere-700/specs",
+   "Warranty 1 Year (Limited Factory Warranty)"
+  ],
+  "hp": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700/",
+   "Maximum power 54,0 kW (73,4 PS) @ 9.000 rpm"
+  ],
+  "torque": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700/",
+   "Maximum torque 68,0 Nm @ 6.500 rpm"
+  ],
+  "cruise": [
+   "https://advpulse.com/adv-news/yamaha-tenere-700-world-raid-america",
+   "for the first time the 2026 World Raid introduces cruise control to the T7 family"
+  ],
+  "notes": [
+   "https://www.cyclenews.com/2026/11/article/yamaha-announces-2027-street-motorcycle-pricing-and-availability/",
+   "an $800 price reduction from the 2026 Ténéré 700"
+  ]
+ },
+ "yamaha-tracer-9": {
+  "msrp": [
+   "https://yamahamotorsports.com/models/tracer-9",
+   "Prices Starting At $12,599 MSRP*"
+  ],
+  "destination": [
+   "https://yamahamotorsports.com/models/tracer-9",
+   "Destination Charge: $700, Total Base Price: $13,299*"
+  ],
+  "cc": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Engine Type 890cc liquid-cooled, DOHC, inline 3-cylinder; 4 valves per cylinder"
+  ],
+  "cylinders": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Engine Type 890cc liquid-cooled, DOHC, inline 3-cylinder; 4 valves per cylinder"
+  ],
+  "transmission": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Transmission 6-speed; multiplate wet clutch; with Assist & Slipper clutch"
+  ],
+  "seatHeight": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Seat Height 33.3 in or 33.9 in"
+  ],
+  "weight": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Wet Weight*** 483 lb"
+  ],
+  "fuelCapacity": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Fuel Capacity 5.0 gal"
+  ],
+  "wheelbase": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Wheelbase 59.1 in"
+  ],
+  "groundClearance": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Max. Ground Clearance 5.3 in"
+  ],
+  "frontTravel": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Suspension/Front KYB® 41mm inverted fork; 5.1-in travel"
+  ],
+  "rearTravel": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Suspension/Rear KYB® single shock; 5.2-in travel"
+  ],
+  "frontTire": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Tires/Front 120/70ZR17 Bridgestone® Battlax Sport Touring T32"
+  ],
+  "rearTire": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Tires/Rear 180/55ZR17 Bridgestone® Battlax Sport Touring T32"
+  ],
+  "frontBrake": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Brakes/Front Dual 298mm hydraulic disc; ABS"
+  ],
+  "abs": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Brakes/Front Dual 298mm hydraulic disc; ABS"
+  ],
+  "warranty": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Warranty 1 Year (Limited Factory Warranty)"
+  ],
+  "mpg": [
+   "https://yamahamotorsports.com/models/tracer-9/specs",
+   "Fuel Economy** 48 mpg"
+  ],
+  "hp": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9/",
+   "Maximum power 87.5 kW (119 PS) @ 10,000 rpm"
+  ],
+  "torque": [
+   "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9/",
+   "Maximum torque 93 Nm (9.5 kg-m) @ 7,000 rpm"
+  ],
+  "cruise": [
+   "https://www.slashgear.com/2345814/2026-yamaha-tracer-9-review/",
+   "Cruise control is a standard feature on the Tracer 9"
+  ],
+  "quickshifter": [
+   "https://www.slashgear.com/2345814/2026-yamaha-tracer-9-review/",
+   "the current Tracer 9 doesn't offer a quickshifter as standard equipment. It's only available as an accessory"
+  ]
+ },
+ "yamaha-bolt-r-spec": {
+  "msrp": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "BOLT R-SPEC PRICES START AT $8,999* (MSRP)"
+  ],
+  "destination": [
+   "https://yamahamotorsports.com/models/bolt-r-spec",
+   "Destination Charge: $625"
+  ],
+  "cc": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Engine Type 58-cubic-inch (942cc) air-cooled SOHC V-twin; 4 valves"
+  ],
+  "cylinders": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Engine Type 58-cubic-inch (942cc) air-cooled SOHC V-twin; 4 valves"
+  ],
+  "transmission": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Transmission 5-speed; multiplate wet clutch"
+  ],
+  "seatHeight": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Seat Height 27.2 in"
+  ],
+  "weight": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Wet Weight*** 542 lb"
+  ],
+  "fuelCapacity": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Fuel Capacity 3.4 gal"
+  ],
+  "wheelbase": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Wheelbase 61.8 in"
+  ],
+  "groundClearance": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Max. Ground Clearance 5.1 in"
+  ],
+  "frontTravel": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Suspension/Front Telescopic fork, 4.7-in travel"
+  ],
+  "rearTravel": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Suspension/Rear Dual piggyback shocks, 2.8-in travel"
+  ],
+  "frontTire": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Tires/Front 100/90-19 Bridgestone® EXEDRA G721 F"
+  ],
+  "rearTire": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Tires/Rear 150/80-16 Bridgestone® EXEDRA G722 R"
+  ],
+  "frontBrake": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Brakes/Front Hydraulic single disc, 298mm"
+  ],
+  "abs": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Brakes/Front Hydraulic single disc, 298mm"
+  ],
+  "warranty": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Warranty 1 Year (Limited Factory Warranty)"
+  ],
+  "mpg": [
+   "https://yamahamotorsports.com/models/bolt-r-spec/specs",
+   "Fuel Economy** 51 mpg"
+  ]
+ },
+ "harley-davidson-nightster": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Starting MSRP $9,999"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "plus a destination charge of $730"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Horsepower 91 HP / 68 kW @ 7500 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Fuel Economy + 52 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Weight, In Running Order 481 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Engine Torque + 72 ft-lb"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Fuel Capacity 3.1 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Wheelbase 60.8 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Ground Clearance 4.3 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Tires, Front Specification 100/90-19 57H"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "Tires, Rear Specification 150/80B16 77H"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/nightster.html",
+   "4\" Analog Instrument with Segmented LCD"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Displacement (cc/ci) 975"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Seat Height (in/mm) 27.8"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Front Travel (in/mm) 4.5 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Rear Travel (in/mm) 3 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Front Brake Diameter (in/mm) 12.6 / 320"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2027/sportster/nightster/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-harley-davidson-nightster",
+   "Traction Control System (TCS) Included"
+  ]
+ },
+ "harley-davidson-sportster-s": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Starting MSRP $15,999"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "plus a destination charge of $730"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Horsepower 121 HP / 90 kW @ 7500 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Fuel Economy + 49 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Weight, In Running Order 502 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Engine Torque + 93 ft-lbs"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Fuel Capacity 3.1 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Wheelbase 59.8 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Ground Clearance 3.5 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Tires, Front Specification 160/70R17 73V"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Tires, Rear Specification 180/70R16 77V"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Screen Size 4 in. Type Color TFT"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Displacement (cc/ci) 1252"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Seat Height (in/mm) 30.1"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Front Travel (in/mm) 3.6 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Rear Travel (in/mm) 3.2 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Front Brake Diameter (in/mm) 12.6 / 320"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/standard/2026/sportster/s/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "Rider Safety Enhancements, such as Cornering ABS and Traction Control"
+  ],
+  "cruise": [
+   "https://www.harley-davidson.com/us/en/motorcycles/2026/sportster-s.html",
+   "cruise control as standard"
+  ]
+ },
+ "harley-davidson-street-bob": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Starting MSRP $14,999"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "plus a destination charge of $895"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Horsepower 98 HP / 73 kW @ 4600 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Fuel Economy + 47 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Weight, In Running Order 646 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Engine Torque + 120 ft-lb"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Fuel Capacity 3.5 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Wheelbase 64.2 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Ground Clearance 4.9 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Tires, Front Specification 100/90B19,57H,BW"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "Tires, Rear Specification 150/80B16,77H,BW"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "4-inch analog speedometer with digital gear, odometer, fuel level, ride modes"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Displacement (cc/ci) 1923"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Seat Height (in/mm) 26.8"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Front Travel (in/mm) 5.1 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Rear Travel (in/mm) 3.4 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Front Brake Diameter (in/mm) 11.8 / 300"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/street-bob/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-harley-davidson-streetbob",
+   "Traction Control System (TCS) Included"
+  ],
+  "cruise": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-bob.html",
+   "traction control, ABS, TPMS, cruise control"
+  ]
+ },
+ "harley-davidson-low-rider-s": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Starting MSRP $18,999"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "plus a destination charge of $895"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Horsepower 114 HP / 85 kW @ 5000 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Fuel Economy + 47 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Weight, In Running Order 670 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Engine Torque + 128 ft-lb"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Fuel Capacity 5 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Wheelbase 63.6 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Ground Clearance 5.7 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Tires, Front Specification 110/90B19,62H,BW"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "Tires, Rear Specification 180/70B16,77H,BW"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "4-inch analog speedometer with digital gear, odometer, fuel level, ride modes"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Displacement (cc/ci) 1923"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Seat Height (in/mm) 28.1"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Front Travel (in/mm) 5.1 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Rear Travel (in/mm) 4.4 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Front Brake Diameter (in/mm) 11.8 / 300"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/low-rider-s/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-harley-davidson-lowrider-s",
+   "Traction Control System (TCS) Included"
+  ],
+  "cruise": [
+   "https://www.harley-davidson.com/us/en/motorcycles/low-rider-s.html",
+   "traction control, ABS, TPMS, cruise control"
+  ]
+ },
+ "harley-davidson-fat-boy": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Starting MSRP $21,999"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "plus a destination charge of $895"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Horsepower 103 HP / 77 kW @ 4800 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Fuel Economy + 47 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Weight, In Running Order 694 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Engine Torque + 126 ft-lb"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Fuel Capacity 5 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Wheelbase 65 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Ground Clearance 4.9 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Tires, Front Specification 160/60R18,70V,BW"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "Tires, Rear Specification 240/40R18,79V,BW"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "5-inch analog speedometer with digital gear, odometer, fuel level, ride modes"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Displacement (cc/ci) 1923"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Seat Height (in/mm) 26.6"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Front Travel (in/mm) 5.1 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Rear Travel (in/mm) 3.4 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Front Brake Diameter (in/mm) 11.8 / 300"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/fat-boy/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-harley-davidson-fatboy",
+   "Traction Control System (TCS) Included"
+  ],
+  "cruise": [
+   "https://www.harley-davidson.com/us/en/motorcycles/fat-boy.html",
+   "traction control, ABS, TPMS, cruise control"
+  ]
+ },
+ "harley-davidson-heritage-classic": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Starting MSRP $20,149"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "plus a destination charge of $895"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Horsepower 98 HP / 73 kW @ 4600 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Fuel Economy + 47 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Weight, In Running Order 719 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Engine Torque + 120 ft-lb"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Fuel Capacity 5 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Wheelbase 64.2 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Ground Clearance 4.7 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Tires, Front Specification 130/90B16,73H,BW"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "Tires, Rear Specification 150/80B16,77H,BW"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "5-inch analog speedometer with digital gear, odometer, fuel level, ride modes"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Displacement (cc/ci) 1923"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Seat Height (in/mm) 27.2"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Front Travel (in/mm) 5.1 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Rear Travel (in/mm) 4.4 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Front Brake Diameter (in/mm) 11.8 / 300"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/cruiser/2027/softail/heritage-classic/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-harley-davidson-heritage-classic",
+   "Traction Control System (TCS) Included"
+  ],
+  "cruise": [
+   "https://www.harley-davidson.com/us/en/motorcycles/heritage-classic.html",
+   "traction control, ABS, TPMS, cruise control"
+  ]
+ },
+ "harley-davidson-street-glide": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Starting MSRP $24,999"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "plus a destination charge of $895"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Horsepower 105 HP / 78 kW @ 4600 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Fuel Economy + 44 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Weight, In Running Order 811 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Engine Torque + 130 ft-lb"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Fuel Capacity 6 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Wheelbase 64 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Ground Clearance 5.5 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Tires, Front Specification 130/60B19 M/C 61H"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Tires, Rear Specification 180/55B18 M/C 80H"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "Screen Size 12.3 in Type Full Color TFT"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Displacement (cc/ci) 1923"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Seat Height (in/mm) 28.1"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Front Travel (in/mm) 4.6 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Rear Travel (in/mm) 3 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Front Brake Diameter (in/mm) 12.6 / 320"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-harley-davidson-street-glide",
+   "Traction Control System (TCS) Included"
+  ],
+  "cruise": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/street-glide/base/detail.html",
+   "Cruise Control Standard"
+  ],
+  "cooling": [
+   "https://www.harley-davidson.com/us/en/motorcycles/street-glide.html",
+   "liquid-cooled Milwaukee-Eight® 117"
+  ]
+ },
+ "harley-davidson-road-glide": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Starting MSRP $25,999"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "plus a destination charge of $895"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Horsepower 105 HP / 78 kW @ 4600 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Fuel Economy + 44 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Weight, In Running Order 838 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Engine Torque + 130 ft-lb"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Fuel Capacity 6 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Wheelbase 64 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Ground Clearance 5.7 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Tires, Front Specification 130/60B19 M/C 61H"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Tires, Rear Specification 180/55B18 M/C 80H"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "Screen Size 12.3 in Type Full Color TFT"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Displacement (cc/ci) 1923"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Seat Height (in/mm) 28.3"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Front Travel (in/mm) 4.6 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Rear Travel (in/mm) 3 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Front Brake Diameter (in/mm) 12.6 / 320"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-harley-davidson-road-glide",
+   "Traction Control System (TCS) Included"
+  ],
+  "cruise": [
+   "https://www.motorcycle.com/specs/harley-davidson/touring/2027/road-glide/base/detail.html",
+   "Cruise Control Standard"
+  ],
+  "cooling": [
+   "https://www.harley-davidson.com/us/en/motorcycles/road-glide.html",
+   "liquid-cooled Milwaukee-Eight® 117"
+  ]
+ },
+ "harley-davidson-pan-america-1250": {
+  "msrp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Starting MSRP $19,999"
+  ],
+  "destination": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "plus a destination charge of $730"
+  ],
+  "hp": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Horsepower 150 HP / 112 kW @ 8750 rpm"
+  ],
+  "mpg": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Fuel Economy + 46 mpg"
+  ],
+  "weight": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Weight, In Running Order 578 lb."
+  ],
+  "torque": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Engine Torque + 91 ft-lb"
+  ],
+  "fuelCapacity": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Fuel Capacity 5.6 gal."
+  ],
+  "wheelbase": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Wheelbase 62.4 in."
+  ],
+  "groundClearance": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Ground Clearance 6.9 in."
+  ],
+  "frontTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Tires, Front Specification 120/70R19 60V"
+  ],
+  "rearTire": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Tires, Rear Specification 170/60R17 72V"
+  ],
+  "display": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Screen Size 6.8 in Type Color TFT w/ Touch"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Displacement (cc/ci) 1252"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Cylinders 2"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Primary Drive (Rear Wheel) Chain"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Seat Height (in/mm) 33.4"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Front Travel (in/mm) 7.5 /"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Rear Travel (in/mm) 7.5 /"
+  ],
+  "frontBrake": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Front Brake Diameter (in/mm) 12.6 / 320"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Warranty (Months/Condition) 24 / Limited Basic Warranty (Miles) Unlimited"
+  ],
+  "tractionControl": [
+   "https://www.harley-davidson.com/us/en/motorcycles/pan-america-1250-special.html",
+   "Traction Control System (TCS)"
+  ],
+  "cruise": [
+   "https://www.motorcycle.com/specs/harley-davidson/on-off-road/2027/pan-america/1250-special/detail.html",
+   "Cruise Control Standard"
+  ]
+ },
+ "indian-scout-bobber": {
+  "msrp": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Starting at $12,999* US MSRP"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/indian/cruiser/2027/scout-bobber/base/detail.html",
+   "Destination Charge 775"
+  ],
+  "cc": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Displacement: 76 cu in (1250 cc)"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/indian/cruiser/2027/scout-bobber/base/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Horsepower: 105 hp"
+  ],
+  "torque": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Peak Torque: 82 ft-lbs"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/indian/cruiser/2027/scout-bobber/base/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/indian/cruiser/2027/scout-bobber/base/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Seat Height (Unladen): 26.2 in (665 mm)"
+  ],
+  "weight": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Weight (Dry Weight / Running Order): 522 lbs (237 kg) / 542 lbs (246 kg)"
+  ],
+  "fuelCapacity": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Fuel Capacity: 3.4 Gallons (13.0 L)"
+  ],
+  "wheelbase": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Wheelbase: 61.5 in (1562 mm)"
+  ],
+  "groundClearance": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Ground Clearance: 4.3 in (109 mm)"
+  ],
+  "frontTravel": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Front Travel: 4.7 in (120 mm)"
+  ],
+  "rearTravel": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Rear Travel: 2.0 in (51 mm)"
+  ],
+  "frontTire": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Front Tires: Pirelli® MT60RS 130/90B16 67H"
+  ],
+  "rearTire": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Rear Tires: Pirelli® MT60RS 150/80B16 77H"
+  ],
+  "frontBrake": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Front Brakes: Single / 298 mm Semi-Floating Rotor / 2 Piston Caliper"
+  ],
+  "abs": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Standard Equipment: ABS, Traction Control"
+  ],
+  "tractionControl": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Standard Equipment: ABS, Traction Control"
+  ],
+  "cruise": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Scout Bobber Limited carries the same premium technology package as Super Scout and 101 Scout. The 4-inch RIDE COMMAND display, cruise control, traction control, ride modes, keyless ignition, and USB charging all come together in one package."
+  ],
+  "display": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Gauges: 4\" Analog Gauge with Speedometer, Indicator Lamps, and Multi-Function Display"
+  ],
+  "warranty": [
+   "https://www.indianmotorcycle.com/en-us/scout-motorcycles/scout-bobber/",
+   "Factory Warranty: 2 Years, Unlimited Miles"
+  ]
+ },
+ "indian-chief": {
+  "msrp": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Starting at $14,999* US MSRP"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/indian/cruiser/2026/chief/base/detail.html",
+   "Destination Charge 725"
+  ],
+  "cc": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Displacement: 111 cu-in (1811 cc)"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/indian/cruiser/2026/chief/base/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Horsepower: 80 hp"
+  ],
+  "torque": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Peak Torque: 108 ft-lbs"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/indian/cruiser/2026/chief/base/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/indian/cruiser/2026/chief/base/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Seat Height: 26.0 in (662 mm)"
+  ],
+  "weight": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Weight (Dry Weight / Running Order): 647 lbs (294 kg) / 670 lbs (304 kg)"
+  ],
+  "fuelCapacity": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Fuel Capacity: 4.0 Gallons (15.1 L)"
+  ],
+  "wheelbase": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Wheelbase: 64.0 in (1626 mm)"
+  ],
+  "groundClearance": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Ground Clearance: 4.9 in (125 mm)"
+  ],
+  "frontTravel": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Front Travel: 5.2 in (132 mm)"
+  ],
+  "rearTravel": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Rear Travel: 3.0 in (75 mm)"
+  ],
+  "frontTire": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Front Tires: Metzeler Cruisetec® 130/60 B19 61H"
+  ],
+  "rearTire": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Rear Tires: Metzeler Cruisetec® 180/65 B16 81H"
+  ],
+  "frontBrake": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Front Brakes: Single / 300 mm Floating Rotor / 4 Piston Caliper"
+  ],
+  "abs": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Standard Equipment: Ride Modes, ABS, Keyless Ignition, 12V Charge Port, Rear Cylinder Deactivation"
+  ],
+  "tractionControl": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Standard Equipment: Ride Modes, ABS, Keyless Ignition, 12V Charge Port, Rear Cylinder Deactivation"
+  ],
+  "cruise": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "LED lighting, keyless ignition, cruise control, rear cylinder deactivation, ABS, and Metzeler CruiseTec® tires come standard."
+  ],
+  "display": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Gauge: 4\" Analog Gauge with Speedometer, Indicator Lamps, and Multi-Function Display"
+  ],
+  "warranty": [
+   "https://www.indianmotorcycle.com/en-us/chief-motorcycles/chief/",
+   "Factory Warranty: 2 Years, Unlimited Miles"
+  ]
+ },
+ "indian-chieftain": {
+  "msrp": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Starting at $28,499* US MSRP"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/chieftain/base/detail.html",
+   "Destination Charge 925"
+  ],
+  "cc": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Displacement: 112 cu-in (1834 cc)"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/chieftain/base/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Horsepower: 137 hp"
+  ],
+  "torque": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Peak Torque: 133 ft-lbs"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/chieftain/base/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/chieftain/base/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Seat Height: 26.5 in (672 mm)"
+  ],
+  "weight": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Weight (Dry Weight / Running Order): 804 lbs (365 kg) / 840 lbs (381 kg)"
+  ],
+  "fuelCapacity": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Fuel Capacity: 5.9 Gallons (22.3 L)"
+  ],
+  "wheelbase": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Wheelbase: 65.7 in (1668 mm)"
+  ],
+  "groundClearance": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Ground Clearance: 5.4 in (137 mm)"
+  ],
+  "frontTravel": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Front Travel: 5.1 in (130 mm)"
+  ],
+  "rearTravel": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Rear Travel: 4.5\" (114 mm)"
+  ],
+  "frontTire": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Front Tires: Metzeler Cruisetec® 130/60B19 66H"
+  ],
+  "rearTire": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Rear Tires: Metzeler Cruisetec® 180/60R16 80H"
+  ],
+  "frontBrake": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Front Brakes: Brembo® Calipers, Dual Semi-Floating Rotors: 320mm x 5.0mm"
+  ],
+  "abs": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Rider Assist Features: Straight line traction control & Drag Torque Control, Standard ABS"
+  ],
+  "tractionControl": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Rider Assist Features: Straight line traction control & Drag Torque Control, Standard ABS"
+  ],
+  "cruise": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/chieftain/base/detail.html",
+   "Cruise Control Standard"
+  ],
+  "display": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "DISPLAY: 12.3\" Display Factory-Installed with GPS Navigation, Apple CarPlay®, Bluetooth® Connectivity"
+  ],
+  "warranty": [
+   "https://www.indianmotorcycle.com/en-us/chieftain-motorcycles/chieftain/",
+   "Factory Warranty: 2 Years, Unlimited Miles"
+  ]
+ },
+ "indian-challenger": {
+  "msrp": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Starting at $28,499* US MSRP"
+  ],
+  "destination": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/challenger/base/detail.html",
+   "Destination Charge 925"
+  ],
+  "cc": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Displacement: 112 cu-in (1834 cc)"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/challenger/base/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Horsepower: 137 hp"
+  ],
+  "torque": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Peak Torque: 133 ft-lbs"
+  ],
+  "transmission": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/challenger/base/detail.html",
+   "Number Of Speeds 6"
+  ],
+  "finalDrive": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/challenger/base/detail.html",
+   "Primary Drive (Rear Wheel) Belt"
+  ],
+  "seatHeight": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Seat Height: 26.5 in (672 mm)"
+  ],
+  "weight": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Weight (Dry Weight / Running Order): 815 lbs (370 kg) / 852 lbs (386 kg)"
+  ],
+  "fuelCapacity": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Fuel Capacity: 5.9 Gallons (22.3 L)"
+  ],
+  "wheelbase": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Wheelbase: 65.7 in (1668 mm)"
+  ],
+  "groundClearance": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Ground Clearance: 5.4 in (137 mm)"
+  ],
+  "frontTravel": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Front Travel: 5.1 in (130 mm)"
+  ],
+  "rearTravel": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Rear Travel: 4.5 in (114 mm)"
+  ],
+  "frontTire": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Front Tires: Metzeler Cruisetec® 130/60B19 66H"
+  ],
+  "rearTire": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Rear Tires: Metzeler Cruisetec® 180/60R16 80H"
+  ],
+  "frontBrake": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Front Brakes: Brembo® Calipers, Dual Semi-Floating Rotors: 320 mm x 5.0 mm"
+  ],
+  "abs": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Rider Assist Features: Straight line traction control & Drag Torque Control, Standard ABS"
+  ],
+  "tractionControl": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Rider Assist Features: Straight line traction control & Drag Torque Control, Standard ABS"
+  ],
+  "cruise": [
+   "https://www.motorcycle.com/specs/indian/touring/2027/challenger/base/detail.html",
+   "Cruise Control Standard"
+  ],
+  "display": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "DISPLAY: 12.3\" Display Factory-Installed with GPS Navigation, Apple CarPlay®, Bluetooth® Connectivity"
+  ],
+  "warranty": [
+   "https://www.indianmotorcycle.com/en-us/challenger-motorcycles/challenger/",
+   "Factory Warranty: 2 Years, Unlimited Miles"
+  ]
+ },
+ "bmw-s-1000-rr": {
+  "msrp": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr.html",
+   "Base model $19,975 MSRP"
+  ],
+  "destination": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr.html",
+   "excludes destination and handling fee of $1,060"
+  ],
+  "warranty": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr.html",
+   "Get up to 3-years or 36,000 miles warranty on all new motorcycles."
+  ],
+  "hp": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "205 hp at 13,000 rpm"
+  ],
+  "cc": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "Capacity 999 cc"
+  ],
+  "cylinders": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "Water/oil-cooled in-line four-cylinder"
+  ],
+  "torque": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "83 lb-ft at 11,000 rpm"
+  ],
+  "seatHeight": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "32.7\" (sport seat: 33.7\")"
+  ],
+  "weight": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "Unladen weight, road ready, fully fueled 437 lbs"
+  ],
+  "fuelCapacity": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "Usable tank volume 4.3 gal"
+  ],
+  "wheelbase": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "Wheelbase 57.3\""
+  ],
+  "frontTravel": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "Suspension travel, front / rear 4.7\" / 4.6\""
+  ],
+  "rearTravel": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "Suspension travel, front / rear 4.7\" / 4.6\""
+  ],
+  "abs": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html",
+   "BMW Motorrad Race ABS (partial integral), Brake-Slide-Assist"
+  ]
+ },
+ "bmw-r-1300-gs": {
+  "msrp": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs.html",
+   "Base model $20,395 MSRP"
+  ],
+  "destination": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs.html",
+   "excludes destination and handling fee of $1,160"
+  ],
+  "warranty": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr.html",
+   "Get up to 3-years or 36,000 miles warranty on all new motorcycles."
+  ],
+  "hp": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "145 hp at 7,750 rpm"
+  ],
+  "cc": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "Capacity 1,300 cc"
+  ],
+  "cylinders": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "Air/liquid-cooled four-stroke flat twin engine"
+  ],
+  "torque": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "110 lb-ft at 6,500 rpm"
+  ],
+  "seatHeight": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "Seat height at unladen weight 33.46\""
+  ],
+  "weight": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "Unladen weight, road ready, fully fueled 523 lbs"
+  ],
+  "fuelCapacity": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "Usable tank volume 5.0 gal"
+  ],
+  "wheelbase": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "Wheelbase 59.8\""
+  ],
+  "frontTravel": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "Suspension travel, front / rear 7.5\" / 7.9\""
+  ],
+  "rearTravel": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "Suspension travel, front / rear 7.5\" / 7.9\""
+  ],
+  "abs": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html",
+   "BMW Motorrad Full Integral ABS Pro (lean angle optimized)"
+  ]
+ },
+ "bmw-f-900-gs": {
+  "msrp": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs.html",
+   "Base model $14,495 MSRP"
+  ],
+  "destination": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs.html",
+   "excludes destination and handling fee of $1,060"
+  ],
+  "warranty": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr.html",
+   "Get up to 3-years or 36,000 miles warranty on all new motorcycles."
+  ],
+  "hp": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "105 hp at 8,500 rpm"
+  ],
+  "cc": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "Capacity 895 cc"
+  ],
+  "cylinders": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "Water-cooled, 2-cylinder, four-stroke engine"
+  ],
+  "torque": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "68.6 lb-ft at 6,750 rpm"
+  ],
+  "seatHeight": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "34.2\" (OE lowering: 32.0\""
+  ],
+  "weight": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "Unladen weight, road ready, fully fueled 482 lbs"
+  ],
+  "fuelCapacity": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "Usable tank volume 3.8 gal"
+  ],
+  "wheelbase": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "Wheelbase 62.6\""
+  ],
+  "frontTravel": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "Suspension travel, front / rear 9.05” / 8.46”"
+  ],
+  "rearTravel": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "Suspension travel, front / rear 9.05” / 8.46”"
+  ],
+  "abs": [
+   "https://www.bmwmotorcycles.com/en/models/adventure/f900gs/technicaldata.html",
+   "BMW Motorrad ABS Pro"
+  ]
+ },
+ "bmw-r-1300-rt": {
+  "msrp": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt.html",
+   "Base model $22,745 MSRP"
+  ],
+  "destination": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt.html",
+   "excludes destination and handling fee of $1,160"
+  ],
+  "warranty": [
+   "https://www.bmwmotorcycles.com/en/models/sport/s1000rr.html",
+   "Get up to 3-years or 36,000 miles warranty on all new motorcycles."
+  ],
+  "hp": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "145 hp at 7,750 rpm"
+  ],
+  "cc": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "Capacity 1,300 cc"
+  ],
+  "cylinders": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "Air/liquid-cooled four-stroke flat twin engine"
+  ],
+  "torque": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "110 lb-ft at 6,500 rpm"
+  ],
+  "seatHeight": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "32.2\" / 33.0\" (comfort seat low: 30.7\" / 31.4\""
+  ],
+  "weight": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "Unladen weight, road ready, fully fueled 620 lbs"
+  ],
+  "fuelCapacity": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "Usable tank volume 6.3 gal"
+  ],
+  "wheelbase": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "Wheelbase 59.0\""
+  ],
+  "frontTravel": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "Suspension travel, front / rear 5.8\" / 6.2\""
+  ],
+  "rearTravel": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "Suspension travel, front / rear 5.8\" / 6.2\""
+  ],
+  "abs": [
+   "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html",
+   "BMW Motorrad Full Integral ABS Pro (fully integral braking function, lean angle optimized)"
+  ]
+ },
+ "ktm-390-duke": {
+  "msrp": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke.html",
+   "Base MSRP: 5,499.00 USD*"
+  ],
+  "destination": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke.html",
+   "*Plus freight: $600"
+  ],
+  "cc": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Displacement 398.7 cm³"
+  ],
+  "cylinders": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Single cylinder"
+  ],
+  "hp": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Power 45 PS"
+  ],
+  "torque": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Torque 39 Nm"
+  ],
+  "seatHeight": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Seat height 820/800 mm"
+  ],
+  "weight": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Weight fully fueled 165 kg"
+  ],
+  "fuelCapacity": [
+   "https://www.cyclenews.com/2024/03/article/2024-ktm-390-duke-review/",
+   "Fuel capacity: 3.9 gal."
+  ],
+  "wheelbase": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Wheelbase 1357 mm"
+  ],
+  "frontTravel": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Suspension travel (front) 150 mm"
+  ],
+  "rearTravel": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke/technical-specifications.html",
+   "Suspension travel (rear) 150 mm"
+  ],
+  "abs": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke.html",
+   "Cornering ABS and SUPERMOTO ABS are standard features."
+  ],
+  "warranty": [
+   "https://www.ktm.com/en-us/models/naked-bike/2026-ktm-390-duke.html",
+   "This motorcycle comes with a PREMIUM MANUFACTURER'S WARRANTY. Riders enjoy up to 4 years of coverage"
+  ]
+ },
+ "ktm-390-adventure": {
+  "msrp": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex.html",
+   "Base MSRP: 6,499.00 USD*"
+  ],
+  "destination": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex.html",
+   "*Plus freight: $600"
+  ],
+  "cc": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Displacement 398.7 cm³"
+  ],
+  "cylinders": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Single cylinder"
+  ],
+  "hp": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Power 45 PS"
+  ],
+  "torque": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Torque 39 Nm"
+  ],
+  "seatHeight": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Seat height 825 mm"
+  ],
+  "weight": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Weight fully fueled 176 kg"
+  ],
+  "fuelCapacity": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Tank capacity (approx.) 14 l"
+  ],
+  "wheelbase": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Wheelbase 1464 mm"
+  ],
+  "groundClearance": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Ground clearance 232 mm"
+  ],
+  "frontTravel": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Suspension travel (front) 200 mm"
+  ],
+  "rearTravel": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex/technical-specifications.html",
+   "Suspension travel (rear) 200 mm"
+  ],
+  "abs": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex.html",
+   "proven Offroad ABS technology"
+  ],
+  "warranty": [
+   "https://www.ktm.com/en-us/models/adventure/2026-ktm-390-adventurex.html",
+   "This motorcycle comes with a PREMIUM MANUFACTURER'S WARRANTY. Riders enjoy up to 4 years of coverage"
+  ]
+ },
+ "ktm-990-duke": {
+  "msrp": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke.html",
+   "Base MSRP: 11,999.00 USD*"
+  ],
+  "destination": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke.html",
+   "*Plus freight: $800"
+  ],
+  "cc": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Displacement 947 cm³"
+  ],
+  "cylinders": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "2-cylinder, 4-stroke, parallel twin"
+  ],
+  "hp": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Power 123 PS"
+  ],
+  "torque": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Torque 103 Nm"
+  ],
+  "seatHeight": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Seat height 825 mm"
+  ],
+  "weight": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Weight (without fuel) 179 kg"
+  ],
+  "fuelCapacity": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Tank capacity (approx.) 14.8 l"
+  ],
+  "wheelbase": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Wheelbase 1476 mm"
+  ],
+  "groundClearance": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Ground clearance 195 mm"
+  ],
+  "frontTravel": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Suspension travel (front) 140 mm"
+  ],
+  "rearTravel": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke/technical-specifications.html",
+   "Suspension travel (rear) 150 mm"
+  ],
+  "abs": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke.html",
+   "tried and tested anti-lock braking system, with Supermoto ABS functionality"
+  ],
+  "warranty": [
+   "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke.html",
+   "This motorcycle comes with a PREMIUM MANUFACTURER'S WARRANTY. Riders enjoy up to 4 years of coverage"
+  ]
+ },
+ "royal-enfield-classic-350": {
+  "msrp": [
+   "https://www.royalenfield.com/us/en/motorcycles/classic-350/",
+   "2027 2027 2026 2024 Available in --> Starting at $4,999 MSRP"
+  ],
+  "destination": [
+   "https://www.royalenfield.com/us/en/motorcycles/classic-350/",
+   "*$545 freight expense not included"
+  ],
+  "cc": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Displacement 349cc"
+  ],
+  "cylinders": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Single Cylinder, 4 Stroke, Air-Oil Cooled"
+  ],
+  "hp": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Maximum Power 20.2 bhp @ 6100 rpm"
+  ],
+  "torque": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Maximum Torque 19.9 lb-ft @ 4000 rpm"
+  ],
+  "seatHeight": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Seat Height 31.69”"
+  ],
+  "weight": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Curb Weight 430 lbs (with 90% fuel & oil)"
+  ],
+  "fuelCapacity": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Fuel Capacity 3.43 gal"
+  ],
+  "wheelbase": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Wheelbase 54.7”"
+  ],
+  "groundClearance": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Ground Clearance 6.7”"
+  ],
+  "frontTravel": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "Telescopic, 41mm Forks, 130mm Travel"
+  ],
+  "abs": [
+   "https://www.royalenfield.com/content/dam/royal-enfield/usa/motorcycles/classic-350/specifications/royal-enfield-classic-350-technical-specifications-english.pdf",
+   "ABS Dual Channel"
+  ],
+  "warranty": [
+   "https://www.royalenfield.com/us/en/promotions/end-of-season-2025/",
+   "3-year warranty with unlimited miles"
+  ]
+ },
+ "royal-enfield-himalayan-450": {
+  "msrp": [
+   "https://www.royalenfield.com/us/en/motorcycles/himalayan-450/",
+   "KAZA BROWN MSRP $5,999*"
+  ],
+  "destination": [
+   "https://www.royalenfield.com/us/en/motorcycles/himalayan-450/",
+   "*$545 freight expense not included"
+  ],
+  "cc": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "DISPLACEMENT 452 cc"
+  ],
+  "cylinders": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "LIQUID COOLED, SINGLE CYLINDER"
+  ],
+  "hp": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "40.02 HP (29.44 KW) @8000 RPM"
+  ],
+  "torque": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "40 NM @5500 RPM"
+  ],
+  "seatHeight": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "32.5\" / 825 mm (STANDARD ADJUSTABLE TO 845 MM)"
+  ],
+  "weight": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "CURB WEIGHT (90% FUEL + OIL) 432 lb"
+  ],
+  "fuelCapacity": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "FUEL CAPACITY 17.0 LITRES"
+  ],
+  "wheelbase": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "WHEELBASE 595\" / 1510 mm"
+  ],
+  "groundClearance": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "GROUND CLEARANCE 9\" / 230 mm"
+  ],
+  "frontTravel": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "FRONT WHEEL TRAVEL 200MM"
+  ],
+  "rearTravel": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "REAR WHEEL TRAVEL 200 MM"
+  ],
+  "abs": [
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-450-technical-specifications-rena.pdf",
+   "DUAL CHANNEL ABS, SWITCHABLE"
+  ],
+  "warranty": [
+   "https://www.royalenfield.com/us/en/promotions/end-of-season-2025/",
+   "3-year warranty with unlimited miles"
+  ]
+ },
+ "ducati-panigale-v2": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "MSRP $16,995"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Displacement (cc/ci) 890 / 54.3"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Horsepower (bhp) 120"
+  ],
+  "torque": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-ducati-panigale-v2",
+   "69 lb-ft (93.3 Nm)"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Seat Height (in/mm) 33 / 837"
+  ],
+  "weight": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-ducati-panigale-v2",
+   "Wet weight no fuel 395 lb (179 kg)"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Fuel Capacity (gal/l) 4 / 15"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Wheelbase (in/mm) 57.7 / 1465"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Front Travel (in/mm) 4.7 / 120"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Rear Travel (in/mm) 5.9 / 150"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-ducati-panigale-v2",
+   "24 months unlimited mileage"
+  ]
+ },
+ "ducati-multistrada-v4": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/multistrada/v4/detail.html",
+   "MSRP $19,995"
+  ],
+  "cc": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "Displacement 1,158 cc"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/multistrada/v4/detail.html",
+   "Cylinders 4"
+  ],
+  "hp": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "170 hp (125 kW) @ 10,750 rpm"
+  ],
+  "torque": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "91 lb.ft (124 Nm) @ 9,000 rpm"
+  ],
+  "seatHeight": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "Adjustable, 33.1 in – 33.9 in (840 mm – 860 mm)"
+  ],
+  "weight": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "Wet weight no fuel 505 lb (229 kg)"
+  ],
+  "fuelCapacity": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "Fuel tank capacity 5.8 US gal (22 l)"
+  ],
+  "wheelbase": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "Wheelbase 61.7 in (1,566 mm)"
+  ],
+  "frontTravel": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "170 mm / 180 mm (6.7 in / 7.11 in)"
+  ],
+  "rearTravel": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "170 mm / 180 mm (6.7 in / 7.11 in)"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/multistrada/v4/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
+   "24 months, unlimited mileage"
+  ]
+ },
+ "ducati-monster": {
+  "msrp": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "US MSRP Price: $12,995 USD"
+  ],
+  "cc": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "54.3 cu in (890 cc)"
+  ],
+  "cylinders": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "Ducati V2 engine: 90° V2"
+  ],
+  "hp": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "111 hp (81.6 kW) @ 9,000 rpm"
+  ],
+  "torque": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "67 lb ft (91.1 Nm, 9.3 kgm) @ 7,250 rpm"
+  ],
+  "seatHeight": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "815 mm (32,1 in)"
+  ],
+  "weight": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "Wet weight no fuel 386 lb (175 kg)"
+  ],
+  "fuelCapacity": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "3.7 US gal (14 l)"
+  ],
+  "wheelbase": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "58.7 in (1,492 mm)"
+  ],
+  "frontTravel": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "5.1 in / 5.7 in (130 mm / 145 mm)"
+  ],
+  "rearTravel": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "5.1 in / 5.7 in (130 mm / 145 mm)"
+  ],
+  "abs": [
+   "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
+   "Standard equipment includes Cornering ABS, Traction Control"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/ducati/standard/2027/monster/896-dark/detail.html",
+   "Warranty (Months/Condition) 24 / Limited"
+  ]
+ },
+ "triumph-speed-400": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "MSRP $5,495"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Displacement (cc/ci) 398.15 / 24.3"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Cylinders 1"
+  ],
+  "hp": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-triumph-speed-400",
+   "39.5 HP (40PS) @ 8,000 RPM"
+  ],
+  "torque": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-triumph-speed-400",
+   "27.7 ft lb @ 6,500 rpm"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Seat Height (in/mm) 31.1 / 790"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Wet Weight (lbs/kg) 374.8 / 170"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Fuel Capacity (gal/l) 3.4 / 13"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Wheelbase (in/mm) 54.2 / 1377"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Front Travel (in/mm) 5.5 / 140"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Rear Travel (in/mm) 5.1 / 130"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-triumph-speed-400",
+   "two-year unlimited mileage warranty"
+  ]
+ },
+ "triumph-bonneville-t120": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "MSRP $13,995"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Displacement (cc/ci) 1200 / 73.2"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Cylinders 2"
+  ],
+  "hp": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Horsepower (bhp) 78.9"
+  ],
+  "torque": [
+   "https://www.motorcycle.com/bikes/new-model-preview/2026-triumph-modern-classics-range-first-look-44652334",
+   "77.4 lb-ft. at 3,500 rpm (claimed)"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Seat Height (in/mm) 31.1 / 790"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Wet Weight (lbs/kg) 513.7 / 233"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Fuel Capacity (gal/l) 3.8 / 14.5"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Wheelbase (in/mm) 57.1 / 1450"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Front Travel (in/mm) 4.7 / 120"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Rear Travel (in/mm) 4.7 / 120"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-triumph-bonneville-t120",
+   "With two-year unlimited mileage warranty"
+  ]
+ },
+ "triumph-street-triple": {
+  "msrp": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "MSRP $13,545"
+  ],
+  "cc": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Displacement (cc/ci) 765 / 46.7"
+  ],
+  "cylinders": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Cylinders 3"
+  ],
+  "hp": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Horsepower (bhp) 128.2"
+  ],
+  "torque": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Torque (Nm) 80"
+  ],
+  "seatHeight": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Seat Height (in/mm) 32.9 / 836"
+  ],
+  "weight": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Wet Weight (lbs/kg) 414 / 188"
+  ],
+  "fuelCapacity": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Fuel Capacity (gal/l) 4 / 15"
+  ],
+  "wheelbase": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Wheelbase (in/mm) 55.1 / 1399"
+  ],
+  "frontTravel": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Front Travel (in/mm) 4.5 / 115"
+  ],
+  "rearTravel": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Rear Travel (in/mm) 5.2 / 131.2"
+  ],
+  "abs": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Anti-Lock Brakes Standard"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
+   "Warranty (Months/Condition) 24 / Limited"
+  ]
+ },
+ "triumph-tiger-900": {
+  "msrp": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Starting at $17,695"
+  ],
+  "cc": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Displacement 888cc"
+  ],
+  "cylinders": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Inline three-cylinder"
+  ],
+  "hp": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "108 hp at 9750 rpm"
+  ],
+  "torque": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "68.6 lb-ft at 6750 rpm"
+  ],
+  "seatHeight": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "32.28-33.07 in. (low/high position)"
+  ],
+  "weight": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Weight (wet, claimed) 489.42 lbs."
+  ],
+  "fuelCapacity": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Fuel Capacity 5.28 gal."
+  ],
+  "mpg": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Fuel Consumption (claimed) 47.3 mpg"
+  ],
+  "wheelbase": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Wheelbase 61.49 in."
+  ],
+  "frontTravel": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Front-Wheel Travel 7.08 in."
+  ],
+  "rearTravel": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "Rear-Wheel Travel 6.69 in."
+  ],
+  "abs": [
+   "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
+   "lean-sensitive cornering ABS and traction control"
+  ],
+  "warranty": [
+   "https://www.motorcycle.com/2021/07/09/manufacturers/triumph/triumph-offers-two-years-roadside-assistance-on-all-2021-and-newer-motorcycles/",
+   "2-year unlimited mileage warranty which comes standard on all new motorcycles"
+  ]
+ },
+ "ducati-scrambler-icon": {
+  "msrp": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "Icon Dark Starting from 10.295 $ Icon Starting from 11.895 $"
+  ],
+  "cc": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "Displacement 803 cc"
+  ],
+  "cylinders": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "L-Twin, Desmodromic distribution"
+  ],
+  "hp": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "73 hp (53.6 kW) @ 8,250 rpm"
+  ],
+  "torque": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "48.1 lb-ft (65.2 Nm) @ 7,000 rpm"
+  ],
+  "seatHeight": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "Seat height 31.3 in (795 mm)"
+  ],
+  "weight": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "Wet weight no fuel 388 lb (176 kg)"
+  ],
+  "fuelCapacity": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "Fuel tank capacity 3.83 US gal (14.5 l)"
+  ],
+  "wheelbase": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "Wheelbase 57 in (1,449 mm)"
+  ],
+  "frontTravel": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "5.9 in / 5.9 in (150 mm / 150 mm)"
+  ],
+  "rearTravel": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "5.9 in / 5.9 in (150 mm / 150 mm)"
+  ],
+  "abs": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "with Bosch Cornering ABS as standard equipment"
+  ],
+  "warranty": [
+   "https://www.scramblerducati.com/en-us/bikes/icon/",
+   "Warranty 24 months unlimited mileage"
+  ]
+ }
+}

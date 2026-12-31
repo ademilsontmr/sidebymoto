@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Where Our Motorcycle Data Comes From" description="How SideByMoto collects motorcycle prices, seat heights, weights and power, which version we compare and what the numbers leave out." crumbs={[['Where the data comes from', '/methodology/']]}>
+  <div class="wrap prose">
+  <h1 style="margin-top:1rem">Where the data comes from</h1>
+  <h2>One version per motorcycle</h2>
+  <p>Many models come in several versions. We compare one of each, usually the lowest-priced version on sale, and name it under the bike in every table. Every number belongs to that version.</p>
+  <h2>Sources</h2>
+  <p>We start with the manufacturers' US websites and press rooms. When we cannot read a number there, we use established motorcycle publications. Every motorcycle page lists its sources. If we could not find a reliable number, the table says "Not published" instead of guessing.</p>
+  <h2>Horsepower</h2>
+  <p>Several brands do not publish horsepower in the United States. When the same maker publishes it for the same engine in another country, we convert that number and say so under the table. We never use rear-wheel dyno results, because they are measured differently.</p>
+  <h2>Seat height and weight</h2>
+  <p>Seat height is measured without a rider. How easily you reach the ground also depends on the width of the seat and how far the suspension sinks, so we never mark a lower seat as better.</p>
+  <p>Weight is the bike ready to ride, with fuel and fluids. When a maker publishes only the weight without fuel, we label it, and we do not rank it against a full one.</p>
+  <h2>Fuel economy and range</h2>
+  <p>The EPA does not rate motorcycles the way it rates cars. The mpg here is the maker's own estimate, when there is one. Range is that number times the size of the tank, rounded. Fast riding shortens it.</p>
+  <h2>How we mark the better number</h2>
+  <p>We shade a value only when higher or lower is clearly better and every bike in the table has one. Seat height, wheelbase and suspension travel are never shaded, because the right one depends on you.</p>
+  <h2>Prices</h2>
+  <p>Prices are the manufacturer's suggested retail price before freight, setup, dealer fees, taxes and registration. Those extras can add a lot to a motorcycle, so ask the dealer for the full price in writing.</p>
+  <h2>Photos</h2>
+  <p>Photos are the manufacturers' own studio images, loaded from their websites and credited to them. They can show a different color, version or model year. When we know the photo shows another year, the page says so.</p>
+  </div>
+</Base>

@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import BikeGrid from './BikeGrid.astro';
+import MakeLogo from './MakeLogo.astro';
+import Share from './Share.astro';
+import PairCard from './PairCard.astro';
+import { byId, pairs, TYPES, typeOf, unbroken, type Make } from '../lib/data.ts';
+import { listSchema } from '../lib/schema.ts';
+import { and, lead, name, usd, type Bike } from '../lib/specs.ts';
+const { m } = Astro.props as { m: Make };
+const { make, bikes } = m, low = bikes[0], high = bikes.at(-1)!, one = bikes.length === 1;
+const mine = pairs.filter((p) => [p.a, p.b].some((i) => byId(i).make === make));
+const types = TYPES.filter((t) => bikes.some((c) => typeOf(c) === t)), many = (l: Bike[], s: string, p: string) => (l.length > 1 ? p : s);
+const intro = one ? `The ${low.year} ${name(low)} starts at ${usd(low.msrp!)} before freight.` : `We compare ${bikes.length} ${make} motorcycles, from the ${low.model} at ${usd(low.msrp!)} to the ${high.model} at ${usd(high.msrp!)}, before freight.`;
+const price = lead(bikes, (c) => c.msrp, true), seat = lead(bikes, (c) => c.seatHeight, true), light = lead(bikes, (c) => (c.weightKind === 'no fuel' ? null : c.weight), true), power = lead(bikes, (c) => c.hp);
+const facts = ([
+  [`What is the cheapest ${make} here?`, price, `${many(price.who, 'starts', 'start')} at ${usd(price.best)} before freight.`],
+  [`Which ${make} has the lowest seat?`, seat, `${many(seat.who, 'has', 'have')} a seat ${seat.best} inches high.`],
+  [`Which ${make} is the lightest?`, light, `${many(light.who, 'weighs', 'weigh')} ${light.best} lb ready to ride.`],
+  [`Which ${make} is the most powerful?`, power, `${many(power.who, 'makes', 'make')} ${power.best} hp.`],
+] as [string, ReturnType<typeof lead>, string][]).filter(([, l]) => l.of > 1 && l.who.length < l.of);
+---
+<Base title={`${make} Motorcycles: Prices, Seat Height and Specs`.length > 60 ? `${make} Motorcycles: Prices and Specs` : `${make} Motorcycles: Prices, Seat Height and Specs`} description={`${intro} See photos, specs and rivals.`} image={low.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(`${make} motorcycles`, bikes.map((c) => [name(c), `/bikes/${c.id}/`])) }} crumbs={[['All bikes', '/bikes/'], [make, m.path]]}>
+  <div class="wrap"><div class="make-top"><MakeLogo make={make} /><div><h1>{make} motorcycles</h1><p class="lead" set:html={unbroken(intro)} /></div></div>
+  <Share title={`${make} motorcycles: prices and specs`} />
+  <section class="block" style="padding-top:1.25rem"><h2 class="sr">{make} motorcycles by price</h2><BikeGrid bikes={bikes} /></section>
+  {mine.length > 0 && <section class="block"><h2>{make} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  {facts.length > 0 && <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, l, rest]) => <div class="card"><h3>{q}</h3><p>The {and(l.who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {bikes.length} {make} motorcycles on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>}
+  <section class="block"><h2>Compare with other brands</h2><div class="sort" style="margin:0">{types.map((t) => <a class="chip" href={t.path}>All {t.name.toLowerCase()}</a>)}<a class="chip" href="/compare/">Compare any bikes</a></div></section>
+  <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared. SideByMoto is not affiliated with {make}.</p></div>
+</Base>

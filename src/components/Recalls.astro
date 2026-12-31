@@ -1,0 +1,9 @@
+---
+import { CHECKED, day, many, recallsOf, recallUrl } from '../lib/recalls.ts';
+import { name, type Bike } from '../lib/specs.ts';
+const { bike } = Astro.props as { bike: Bike };
+const l = recallsOf(bike.id)!;
+---
+<p>NHTSA lists {many(l.length)} for the {bike.year} {name(bike)}. {l.length > 0 && 'A recall covers some bikes, not always all of them, and the dealer repairs it for free. '}<a href="https://www.nhtsa.gov/recalls" rel="nofollow noopener">Check a bike by its VIN</a>.</p>
+{l.length > 0 && <div class="recalls">{l.map((r) => <details><summary><span>{r.what}</span><small>{day(r.date)}</small></summary>{r.stop && <p><b>NHTSA says not to drive the affected bikes until they are repaired.</b></p>}<p>{r.risk}</p><p><a href={recallUrl(r.id)} rel="nofollow noopener">Recall {r.id} at NHTSA</a></p></details>)}</div>}
+<p class="checked">Checked on {CHECKED}.</p>
