@@ -90,10 +90,15 @@ export const LOGOS = ['bmw', 'ducati', 'harley-davidson', 'honda', 'indian', 'ka
 /** The brand's small logo in the top left corner of every photo. A brand without a file in public/makes/ shows none. */
 const cornerHtml = (make: string) => LOGOS.includes(makeSlug(make)) ? `<img class="corner" src="/makes/${makeSlug(make)}.svg" alt="" width="32" height="32" loading="lazy" decoding="async" onerror="this.remove()">` : '';
 
+/** Makers that also serve a narrower copy of the same photo. The lists use it, so a phone does not download a poster. */
+export function narrow(url: string): string {
+  return url.replace(/(kawasaki\.com.*[?&]w=)1400\b/, '$1700').replace(/(yamahamotorsports\.com.*)\/1200px\//, '$1/800px/').replace(/(harley-davidson\.com.*[?&]rw=)1280\b/, '$1640').replace(/(triumphmotorcycles.*\/f_auto)\//, '$1,w_700/').replace(/(images\.ctfassets\.net.*\?fm=webp)$/, '$1&w=600');
+}
+
 /** The maker's studio photo. If it stops loading, a plain label takes its place. */
 export function photoHtml(c: Pick<Bike, 'photo' | 'photoBox' | 'make' | 'model'>, eager = false): string {
   if (!c.photo) return '<span class="ph"><span class="nophoto">Photo not available</span></span>';
-  return `<span class="ph"><img src="${esc(c.photo)}" alt="${esc(name(c))}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'">${cornerHtml(c.make)}</span>`;
+  return `<span class="ph"><img src="${esc(eager ? c.photo : narrow(c.photo))}" alt="${esc(name(c))}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'">${cornerHtml(c.make)}</span>`;
 }
 
 /** The brand's logo for the corner of a photo. The name of the bike is always beside it, so it says nothing to a screen reader. */

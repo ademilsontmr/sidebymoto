@@ -14,9 +14,9 @@ export const title = (p: Pair) => `${name(byId(p.a))} vs ${name(byId(p.b))}`;
 export interface Type { path: string; name: string; short: string; group: string; one: string; icon: string; title: string; intro: string; }
 export const TYPES: Type[] = [
   { path: '/sport-bikes/', name: 'Sport bikes', short: 'Sport', group: 'Sport bikes', one: 'sport bike', icon: 'sport', title: 'Compare Sport Bikes: Prices, Power and Weight', intro: 'From first sport bikes to track-ready machines. A low, forward riding position and full fairings.' },
-  { path: '/naked-bikes/', name: 'Naked bikes', short: 'Naked', group: 'Naked bikes', one: 'naked bike', icon: 'naked', title: 'Compare Naked Bikes: Prices, Seat Height and Power', intro: 'Upright, simple and good in town. This group includes modern streetfighters and classic roadsters.' },
+  { path: '/naked-bikes/', name: 'Naked bikes', short: 'Naked', group: 'Naked bikes', one: 'naked bike', icon: 'naked', title: 'Compare Naked Bikes: Prices, Seat Height and Power', intro: 'An upright riding position and no fairing. This group includes modern streetfighters and classic roadsters.' },
   { path: '/cruisers/', name: 'Cruisers', short: 'Cruisers', group: 'Cruisers', one: 'cruiser', icon: 'cruiser', title: 'Compare Cruisers: Prices, Weight and Seat Height', intro: 'Low seats, relaxed riding positions and strong low-speed torque.' },
-  { path: '/adventure-bikes/', name: 'Adventure bikes', short: 'Adventure', group: 'Adventure bikes', one: 'adventure bike', icon: 'adventure', title: 'Compare Adventure Bikes: Seat Height, Weight and Price', intro: 'Tall, comfortable bikes for long roads and dirt. Check the seat height before anything else.' },
+  { path: '/adventure-bikes/', name: 'Adventure bikes', short: 'Adventure', group: 'Adventure bikes', one: 'adventure bike', icon: 'adventure', title: 'Compare Adventure Bikes: Seat Height, Weight and Price', intro: 'Tall bikes with long suspension travel, for paved roads and dirt. Seat heights vary a lot.' },
   { path: '/touring-bikes/', name: 'Touring bikes', short: 'Touring', group: 'Touring bikes', one: 'touring bike', icon: 'touring', title: 'Compare Touring Bikes: Prices, Weight and Range', intro: 'Wind protection, luggage and big tanks for days on the highway.' },
 ];
 export const typeOf = (c: Bike) => TYPES.find((t) => t.group === c.group)!;

@@ -87,9 +87,9 @@ If you want a BMW naked bike for much less, the 2027 S 1000 R starts at $15,475 
 
 ## Who should care
 
-This bike makes sense if you want the most track-focused parts on an M 1000 R and you like owning something numbered. A plate on the upper fork clamp marks it as one of 1,000.
+The changes over an M 1000 R are mostly parts for track use. A plate on the upper fork clamp marks it as one of 1,000.
 
-It's harder to justify for commuting or a first big bike. The seat is tall, the price is high and much of the hardware only shows its worth at track pace.
+On the street, the seat height and the price are the figures to check first.
 
 ## What we don't know yet
 

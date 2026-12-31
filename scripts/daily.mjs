@@ -7,6 +7,8 @@
 //   register           puts them into the site and writes daily/log.json
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
+import { opinions } from './opinion.mjs';
+import { check as checkAbout, texts as abouts } from './check-about.mjs';
 import { strange } from './pair-numbers.mjs';
 import { box } from './photo-box.mjs';
 import { converts, maker, official, open, photoHost, plain } from './sources.mjs';
@@ -30,7 +32,7 @@ const pairText = (p) => [p.summary, ...p.pickA, ...p.pickB, ...p.text.flat()].jo
 const slugOf = (p) => `${p.a}-vs-${p.b}`;
 const articles = () => ['news', 'guides'].flatMap((k) => readdirSync(at(`src/content/${k}`)).filter((f) => f.endsWith('.md')).map((f) => { const md = readFileSync(at(`src/content/${k}/${f}`), 'utf8'); return { kind: k, slug: f.slice(0, -3), path: `/${k}/${f.slice(0, -3)}/`, md, head: parse(md.split(/^---$/m)[1]) }; }));
 const values = (c) => new Set(numbers(JSON.stringify({ ...c, sources: null, photo: null, photoBox: null, photoYear: null })).concat(c.msrp && c.destination ? [String(c.msrp + c.destination)] : [], c.mpg && c.fuelCapacity ? [String(Math.round((c.mpg * c.fuelCapacity) / 5) * 5)] : []));
-const FILES = ['bike.json', 'news.json', 'news.md', 'guide.json', 'guide.md', 'fix.json', 'fix.md'];
+const FILES = ['bike.json', 'news.json', 'news.md', 'guide.json', 'guide.md', 'fix.json', 'fix.md', 'about.md'];
 
 /** What came out today and the job of this run. */
 export function plan(log, date = NY({ dateStyle: 'short' }), hour = NY({ hour: '2-digit' }).slice(0, 2)) {
@@ -145,13 +147,14 @@ async function checkBike(d, S, bad, old) {
 function checkPair(p, S, bikes, bad, others, texts = [], was = null) {
   const name = `pair ${slugOf(p)}`, a = bikes.find((c) => c.id === p.a), b = bikes.find((c) => c.id === p.b);
   if (!a || !b || a === b) return bad.push(`${name}: unknown bike`);
-  if ((p.summary?.length ?? 999) > 165 || p.pickA?.length !== 3 || p.pickB?.length !== 3 || !(p.text?.length >= Math.min(3, was?.text.length ?? 3))) return bad.push(`${name}: summary up to 165 characters, 3 reasons for each bike and 3 sections or more`);
+  if ((p.summary?.length ?? 999) > 160 || p.pickA?.length !== 3 || p.pickB?.length !== 3 || !(p.text?.length >= Math.min(3, was?.text.length ?? 3))) return bad.push(`${name}: summary up to 160 characters, 3 facts for each bike and 3 sections or more`);
   const t = pairText(p), va = values(a), vb = values(b), known = new Set([...va, ...vb]);
   for (const k of NUMBERS) if (a[k] != null && b[k] != null) known.add(String(+Math.abs(a[k] - b[k]).toFixed(1)));
   known.add(String(Math.abs(a.msrp + (a.destination ?? NaN) - b.msrp - b.destination)));
   for (const n of missing(t, known)) bad.push(`${name}: ${n} is not in the records of the two bikes`);
   for (const n of strange(p, bikes)) bad.push(`${name}: the test of the site refuses ${n}, because no record of the two bikes has it. Say it with the numbers of the records`);
   if (words(t).length < Math.min(130, was ? words(pairText(was)).length * 0.9 : 130)) bad.push(`${name}: too short`);
+  for (const o of new Set(opinions(t))) bad.push(`${name}: opinion: "${o}"`);
   style(name, t, bad); original(name, t, others, texts, bad);
 }
 const DATES = (d) => { const x = new Date(`${d}T12:00:00Z`), f = (o) => x.toLocaleDateString('en-US', { timeZone: 'UTC', ...o }), y = d.slice(0, 4), day = +d.slice(8); return [d, `${f({ month: 'long' })} ${day}, ${y}`, `${f({ month: 'short' })} ${day}, ${y}`, `${f({ month: 'short' })}. ${day}, ${y}`, `${day} ${f({ month: 'long' })} ${y}`, `${+d.slice(5, 7)}/${day}/${y}`, `${d.slice(5, 7)}/${d.slice(8)}/${y}`, d.replaceAll('-', '')]; };
@@ -196,6 +199,18 @@ async function checkArticle(kind, d, md, S, bad, old) {
 
 const keep = (id, v) => save('data/proof.json', { ...json('data/proof.json'), [id]: v });
 const have = (f) => existsSync(at(`daily/${f}`));
+const putAbout = (list) => list.forEach((x) => writeFileSync(at(`src/content/about/${x.id}.md`), x.md));
+/** The texts of the product pages after this job. Returns the ones that are new or edited. */
+function aboutAfter(d, items, bad, fresh) {
+  const now = abouts(), next = now.map((x) => ({ ...x }));
+  if (fresh) { if (!have('about.md')) bad.push('about: daily/about.md is missing'); else next.push({ id: fresh, md: readFileSync(at('daily/about.md'), 'utf8') }); }
+  for (const e of d.about ?? []) {
+    const x = next.find((y) => y.id === e.id), n = x ? x.md.split(e.old).length - 1 : 0;
+    if (n !== 1) bad.push(`about: the "old" words must be in the text of ${e.id} exactly once, and they are there ${n} times`); else x.md = x.md.replace(e.old, () => e.new);
+  }
+  for (const b of checkAbout(next, items)) bad.push(`about: ${b}`);
+  return next.filter((x) => x.md !== now.find((y) => y.id === x.id)?.md);
+}
 /** Checks what is in daily/. Returns the job, ready to be put into the site. */
 async function check() {
   const S = { bikes: json('src/data/bikes.json'), pairs: json('src/data/pairs.json'), reads: articles(), log: json('daily/log.json') }, bad = [], warn = [];
@@ -207,8 +222,9 @@ async function check() {
     const { facts, texts, kept } = await checkBike(d, S, bad), bikes = [...S.bikes, d.bike];
     if (!d.pairs?.length || d.pairs.length > 2) bad.push('pairs: one or two comparisons with bikes of the site');
     for (const p of d.pairs ?? []) { if (![p.a, p.b].includes(d.bike.id)) bad.push('pairs: the new bike must be in it'); checkPair(p, S, bikes, bad, prior, texts); }
+    const about = aboutAfter(d, bikes, bad, d.bike.id);
     job = { kind, facts, path: `/bikes/${d.bike.id}/`, title: `${d.bike.year} ${d.bike.make} ${d.bike.model}`, proof: d.proof, changed: true, new: true, what: [`${d.bike.version}, comparada com ${(d.pairs ?? []).map((p) => S.bikes.find((c) => c.id === (p.a === d.bike.id ? p.b : p.a))).map((c) => c && `${c.make} ${c.model}`).join(' e ')}`], images: [d.bike.id, ...(d.pairs ?? []).map(slugOf)],
-      put() { save('src/data/bikes.json', bikes); save('src/data/pairs.json', [...S.pairs, ...d.pairs]); keep(d.bike.id, kept); } };
+      put() { save('src/data/bikes.json', bikes); save('src/data/pairs.json', [...S.pairs, ...d.pairs]); putAbout(about); keep(d.bike.id, kept); } };
   } else if (kind !== 'fix') {
     if (!have(`${kind}.md`)) return { bad: [`no daily/${kind}.md`] };
     const md = readFileSync(at(`daily/${kind}.md`), 'utf8'), dir = kind === 'news' ? 'news' : 'guides', { head, facts } = await checkArticle(kind, d, md, S, bad);
@@ -231,8 +247,9 @@ async function check() {
         else { const stale = numbers(pairText(p)).filter((n) => gone.includes(n)); if (stale.length) bad.push(`fix: the comparison ${slugOf(p)} still says ${stale.join(', ')}. Send it corrected in "pairs"`); }
       }
       for (const a of S.reads.filter((x) => x.head.bikes.includes(bike.id))) { const stale = numbers(prose(a.md)).filter((n) => gone.includes(n) && +n > 999); if (stale.length) warn.push(`${a.path} mentions ${stale.join(', ')}`); }
+      const about = aboutAfter(d, bikes, bad);
       const shown = (v) => (v == null ? 'vazio' : typeof v === 'object' ? JSON.stringify(v) : v);
-      job = { kind, facts, path: d.path, title: `${next.year} ${next.make} ${next.model}`, proof: d.proof, changed: changes.length > 0, what: [...d.what ?? [], ...changes.filter((k) => k !== 'photo' && k !== 'notes').map((k) => `${k}: ${shown(bike[k])} → ${shown(next[k])}`)], open: d.unconfirmed ?? [], images: [], put() { save('src/data/bikes.json', bikes); save('src/data/pairs.json', pairs); keep(bike.id, { ...json('data/proof.json')[bike.id], ...kept }); } };
+      job = { kind, facts, path: d.path, title: `${next.year} ${next.make} ${next.model}`, proof: d.proof, changed: changes.length > 0, what: [...d.what ?? [], ...changes.filter((k) => k !== 'photo' && k !== 'notes').map((k) => `${k}: ${shown(bike[k])} → ${shown(next[k])}`)], open: d.unconfirmed ?? [], images: [], put() { save('src/data/bikes.json', bikes); save('src/data/pairs.json', pairs); putAbout(about); keep(bike.id, { ...json('data/proof.json')[bike.id], ...kept }); } };
     } else {
       const a = S.reads.find((x) => x.path === d.path), md = have('fix.md') ? readFileSync(at('daily/fix.md'), 'utf8') : a.md, changed = prose(md).trim() !== prose(a.md).trim() || JSON.stringify(parse(md.split(/^---$/m)[1])?.short) !== JSON.stringify(a.head.short);
       const { head, facts } = await checkArticle(a.kind === 'news' ? 'news' : 'guide', d, md, S, bad, a);

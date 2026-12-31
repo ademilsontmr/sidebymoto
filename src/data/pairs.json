@@ -2,16 +2,16 @@
  {
   "a": "yamaha-mt-07",
   "b": "honda-cb650r",
-  "summary": "The MT-07 costs $700 less and weighs 53 lb less. The CB650R answers with a four-cylinder engine and Honda's E-Clutch.",
+  "summary": "The MT-07 costs $700 less and weighs 53 lb less. The CB650R has a four-cylinder engine, 22 more hp and Honda's E-Clutch as standard.",
   "pickA": [
-   "You want the lighter bike",
-   "You like a simple twin with a strong pull at low speed",
-   "You want to keep the price under $8,000"
+   "Has 3.7 lb-ft more torque, from a 689cc twin",
+   "Yamaha rates it at 57 mpg",
+   "Three throttle maps and switchable traction control are included"
   ],
   "pickB": [
-   "You want the sound and smoothness of a four-cylinder",
-   "You would like to stop and shift without the clutch lever",
-   "You want a slightly bigger tank"
+   "Four cylinders and 94 hp, against two and 72",
+   "Stops, starts and shifts without the clutch lever",
+   "Holds 4.1 gallons, against 3.7"
   ],
   "text": [
    [
@@ -19,24 +19,24 @@
     "The MT-07 uses a 689cc twin. The CB650R uses a 649cc inline four. The Honda makes more power, 94 hp against 72, and has to rev for it. The Yamaha has more torque, 50.2 lb-ft against 46.5.\n\nThe Yamaha weighs 403 lb and the Honda 456."
    ],
    [
-    "The clutch is the surprise",
-    "E-Clutch is standard on the CB650R. You can pull away, stop and change gear without touching the lever, and the lever still works when you want it. Nothing on the MT-07 does the same job."
+    "What the E-Clutch does",
+    "E-Clutch is standard on the CB650R. You can pull away, stop and change gear without touching the lever, and the lever still works as usual. The MT-07 has a regular clutch, and its quick shifter is an optional accessory."
    ]
   ]
  },
  {
   "a": "kawasaki-ninja-500",
   "b": "yamaha-yzf-r3",
-  "summary": "Two light sport bikes that suit new riders. The R3 costs $400 less. The Ninja 500 has the larger engine.",
+  "summary": "Two sport bikes 4 lb apart in weight. The R3 costs $400 less. The Ninja 500 has 130cc more engine and 10 more hp.",
   "pickA": [
-   "You want more engine to grow into",
-   "You ride on faster roads",
-   "You do not mind paying $400 more"
+   "Makes 31.7 lb-ft of torque, against 21.8",
+   "Displaces 451cc, against 321cc",
+   "Also sold as a dearer SE ABS version"
   ],
   "pickB": [
-   "You want the lowest price",
-   "You ride mostly in town and on short trips",
-   "You want Yamaha's mpg estimate of 56"
+   "Costs $5,499, against $5,899",
+   "Yamaha rates it at 56 mpg",
+   "Accepts a quick shifter as an accessory"
   ],
   "text": [
    [
@@ -44,7 +44,7 @@
     "The seats are 30.9 and 30.7 inches high, and the bikes weigh 377 and 373 lb. In a showroom they feel like the same size.\n\nThe engines are not. The Ninja has 451cc and 51 hp. The R3 has 321cc and 41 hp."
    ],
    [
-    "Equipment",
+    "ABS, traction control and extras",
     "Both have ABS as standard and neither has traction control. Yamaha sells a quick shifter as an accessory. Kawasaki keeps extras for the dearer SE version."
    ]
   ]
@@ -52,21 +52,21 @@
  {
   "a": "honda-rebel-500",
   "b": "kawasaki-vulcan-s",
-  "summary": "The Rebel 500 is 84 lb lighter and costs $1,300 less. The Vulcan S has a bigger engine and more power for the highway.",
+  "summary": "The Rebel 500 is 84 lb lighter and costs $1,300 less. The Vulcan S has a 649cc engine, against 471cc, and 14 more hp.",
   "pickA": [
-   "You are new to riding or want something light",
-   "You want the lower price",
-   "You want the lower seat, by a little"
+   "Weighs 414 lb, against 498",
+   "Seat is 27.2 inches high, 0.6 lower",
+   "Has 5.5 inches of front suspension travel, against 5.1"
   ],
   "pickB": [
-   "You ride on highways often",
-   "You want 60 hp instead of 46",
-   "You want a bigger fuel tank"
+   "Makes 60 hp, against 46",
+   "Has 46.5 lb-ft of torque, against 31.9",
+   "Holds 3.7 gallons, against 3"
   ],
   "text": [
    [
     "Weight against power",
-    "The Rebel weighs 414 lb and the Vulcan 498. That is easy to notice when you park or turn at walking speed.\n\nOn the highway the Vulcan has the advantage: a 649cc twin with 60 hp and 46.5 lb-ft of torque, against 46 hp and 31.9 lb-ft."
+    "The Rebel weighs 414 lb and the Vulcan 498. That is easy to notice when you park or turn at walking speed.\n\nOn the highway the Vulcan has more power in reserve: a 649cc twin with 60 hp and 46.5 lb-ft of torque, against 46 hp and 31.9 lb-ft."
    ],
    [
     "Seats and tanks",
@@ -79,22 +79,22 @@
   "b": "harley-davidson-road-glide",
   "summary": "Same engine, same saddlebags, same screen. The Street Glide costs $1,000 less and weighs 27 lb less. The fairing is what sets them apart.",
   "pickA": [
-   "You want the lower price",
-   "You prefer the lighter of the two",
-   "You like the classic look of a fairing that turns with the bars"
+   "Fairing is fixed to the fork and turns with the bars",
+   "Weighs 811 lb, against 838",
+   "Starts at $24,999"
   ],
   "pickB": [
-   "You ride long distances in strong wind",
-   "You want a fairing that does not move with the bars",
-   "You do not mind the extra weight"
+   "Fairing is fixed to the frame and stays still when you steer",
+   "Wind pushes on the bike and not on the handlebar",
+   "Has 5.7 inches of ground clearance, against 5.5"
   ],
   "text": [
    [
-    "The fairing decides",
-    "Both use the Milwaukee-Eight 117 with 105 hp and 130 lb-ft. On the Street Glide the fairing is fixed to the fork and turns with it. On the Road Glide it is fixed to the frame, so wind pushes on the bike and not on the handlebar.\n\nRide both on a windy day if you can. The numbers will not tell you which one you prefer."
+    "Fork fairing or frame fairing",
+    "Both use the Milwaukee-Eight 117 with 105 hp and 130 lb-ft. On the Street Glide the fairing is fixed to the fork and turns with it. On the Road Glide it is fixed to the frame, so wind pushes on the bike and not on the handlebar.\n\nThe difference shows most on a windy day. The numbers in the table do not measure it, but a test ride does."
    ],
    [
-    "Everything else is close",
+    "What the two share",
     "The seats are 28.1 and 28.3 inches high and both tanks hold 6 gallons. The saddlebags hold 2.42 cubic feet on each model, and the 12.3-inch touchscreen is the same."
    ]
   ]
@@ -102,24 +102,24 @@
  {
   "a": "yamaha-tenere-700",
   "b": "honda-xl750-transalp",
-  "summary": "Same $10,199 price, different jobs. The Tenere 700 is built more for dirt. The Transalp is friendlier on the road.",
+  "summary": "Both cost $10,199. The Tenere 700 has 9.4 inches of ground clearance, against 7.7. The Transalp has 19 more hp and a lower seat.",
   "pickA": [
-   "You plan to ride a lot of dirt",
-   "You want more ground clearance",
-   "You want ABS you can switch off for loose ground"
+   "Has 8.3 inches of front suspension travel, against 7.9",
+   "ABS can be full, front only or off",
+   "Has a 6.3-inch color screen, against 5"
   ],
   "pickB": [
-   "Most of your miles are on pavement",
-   "You want a lower seat",
-   "You want to shift without the clutch lever"
+   "Seat is 33.7 inches high, against 34.4",
+   "E-Clutch is standard and shifts without the lever",
+   "Makes 55.3 lb-ft of torque, against 50.2"
   ],
   "text": [
    [
-    "Dirt first or road first",
+    "Clearance and seat height",
     "The Yamaha has 8.3 inches of front travel and 9.4 inches of ground clearance. The Honda has 7.9 and 7.7. On rocks and ruts that gap in clearance counts.\n\nThe Honda gives you a seat 33.7 inches high, against 34.4, and its E-Clutch takes work out of traffic."
    ],
    [
-    "Engines",
+    "Two parallel twins",
     "The Transalp uses a 755cc twin that makes 91 hp. The Tenere uses the 689cc twin from the MT-07, with 72 hp. They weigh almost the same: 459 lb for the Yamaha and 468 for the Honda."
    ]
   ]
@@ -127,24 +127,24 @@
  {
   "a": "bmw-r-1300-gs",
   "b": "ducati-multistrada-v4",
-  "summary": "Two flagship adventure bikes $400 apart. The GS has shaft drive and more torque. The Multistrada has more power and a bigger tank.",
+  "summary": "Two adventure bikes $400 apart. The GS has shaft drive and 19 lb-ft more torque. The Multistrada has 25 more hp and a bigger tank.",
   "pickA": [
-   "You never want to clean or adjust a chain",
-   "You want strong torque",
-   "You want cruise control and heated grips as standard"
+   "Shaft drive leaves no chain to clean or adjust",
+   "Heated grips are standard",
+   "Warranty runs 3 years or 36,000 miles"
   ],
   "pickB": [
-   "You want 170 hp",
-   "You want more miles between fuel stops",
-   "You ride mostly fast, paved roads"
+   "Makes 170 hp, against 145",
+   "Holds 5.8 gallons, against 5",
+   "Quick shifter is standard, and optional on the GS"
   ],
   "text": [
    [
-    "Two ideas of a big engine",
+    "Flat twin and V4",
     "BMW uses a 1,300cc flat twin with 145 hp and 110 lb-ft. Ducati uses a 1,158cc V4 with 170 hp and 91 lb-ft. The BMW pulls harder without revving. The Ducati has more to give at the top.\n\nThe BMW sends power through a shaft. The Ducati uses a chain, which needs cleaning and adjusting."
    ],
    [
-    "Do not compare the weights",
+    "Why the weights do not compare",
     "BMW lists 523 lb ready to ride. Ducati lists 505 lb without fuel, and its tank holds 5.8 gallons. The two numbers are measured in different ways, so the table does not name a lighter bike."
    ]
   ]
@@ -154,14 +154,14 @@
   "b": "kawasaki-z900",
   "summary": "The MT-09 is 45 lb lighter. The Z900 costs $700 less and has a bigger tank. Both come with cruise control and a quick shifter.",
   "pickA": [
-   "You want the lighter bike",
-   "You like the character of a three-cylinder",
-   "Mountain roads are your favorite"
+   "Weighs 425 lb, against 470",
+   "Uses a three-cylinder engine of 890cc",
+   "Yamaha rates it at 48 mpg"
   ],
   "pickB": [
-   "You want the lower price",
-   "You want a slightly lower seat",
-   "You want 4.5 gallons of fuel"
+   "Makes 123 hp and 73.1 lb-ft, against 117 and 68.6",
+   "Seat is 0.6 inches lower",
+   "Holds 4.5 gallons, against 3.7"
   ],
   "text": [
    [
@@ -169,7 +169,7 @@
     "The Yamaha has an 890cc triple with 117 hp and the Kawasaki a 948cc inline four with 123 hp.\n\nAt 425 lb against 470, the MT-09 has less to stop and turn."
    ],
    [
-    "Range and comfort",
+    "Fuel and seat",
     "The Z900 carries 4.5 gallons and the MT-09 carries 3.7. The Z900 seat is also a little lower, 31.9 inches against 32.5."
    ]
   ]
@@ -177,24 +177,24 @@
  {
   "a": "yamaha-yzf-r7",
   "b": "kawasaki-ninja-650",
-  "summary": "The Ninja 650 is easier to live with and costs $1,300 less. The R7 is sportier and better equipped.",
+  "summary": "The Ninja 650 costs $1,300 less and its seat is 1.8 inches lower. The R7 adds cruise control and a two-way quick shifter as standard.",
   "pickA": [
-   "You want a quick shifter and cruise control as standard",
-   "You plan to do track days",
-   "You are comfortable with a taller seat"
+   "Makes 72 hp, against 67",
+   "Has a 5-inch color screen, against 4.3",
+   "Yamaha rates it at 59 mpg"
   ],
   "pickB": [
-   "You want the lower price",
-   "You want a seat under 31 inches",
-   "You ride to work every day"
+   "Seat is 30.9 inches high, against 32.7",
+   "Costs $8,099 in the lowest-priced color",
+   "Holds 4 gallons, against 3.7"
   ],
   "text": [
    [
-    "How they fit",
-    "The Ninja seat is 30.9 inches high and the R7 seat is 32.7. The R7 also asks you to lean forward more, which is good on a track and tiring in traffic. Sit on both before you decide."
+    "Seat height and riding position",
+    "The Ninja seat is 30.9 inches high and the R7 seat is 32.7. The R7 also asks you to lean forward more, which helps on a track and is tiring in traffic. Sitting on both shows the difference in a minute."
    ],
    [
-    "What the extra money buys",
+    "Where the $1,300 goes",
     "The R7 includes cruise control and a quick shifter that works in both directions. On the Ninja 650 the quick shifter is an accessory and there is no cruise control. They weigh nearly the same, 417 lb for the Yamaha and 428 for the Kawasaki."
    ]
   ]
@@ -202,21 +202,21 @@
  {
   "a": "kawasaki-ninja-500",
   "b": "honda-cbr500r",
-  "summary": "The Ninja 500 is 44 lb lighter and costs $500 less. The CBR500R has better brakes on paper, traction control and a bigger tank.",
+  "summary": "The Ninja 500 is 44 lb lighter and costs $500 less. The CBR500R has two front brake discs, traction control and a bigger tank.",
   "pickA": [
-   "You want the lighter bike",
-   "You want the lower price",
-   "You want a little more power"
+   "Weighs 377 lb, against 421",
+   "Makes 51 hp, against 47",
+   "Has 5.7 inches of ground clearance, against 5.1"
   ],
   "pickB": [
-   "You want two front brake discs",
-   "You want traction control",
-   "You want more fuel on board"
+   "Traction control is standard",
+   "Holds 4.5 gallons, against 3.7",
+   "Has a 5-inch color screen in place of an LCD"
   ],
   "text": [
    [
-    "Light or well equipped",
-    "The Kawasaki weighs 377 lb and the Honda 421. For a new rider that is the number to feel for yourself.\n\nHonda spends its weight on equipment: two 296mm front discs instead of one, traction control and a 5-inch color screen."
+    "What the extra 44 lb include",
+    "The Kawasaki weighs 377 lb and the Honda 421. A new rider will notice the gap when pushing or parking the bike.\n\nThe heavier Honda carries more equipment: two 296mm front discs instead of one, traction control and a 5-inch color screen."
    ],
    [
     "Engines and fuel",
@@ -229,44 +229,44 @@
   "b": "harley-davidson-nightster",
   "summary": "The Nightster costs $3,000 less and is 61 lb lighter. The Scout Bobber has a lower seat, more torque and a larger engine.",
   "pickA": [
-   "You want the lowest seat",
-   "You want more torque",
-   "You can spend $3,000 more"
+   "Seat is 26.2 inches high, against 27.8",
+   "Makes 105 hp and 82 lb-ft, against 91 and 72",
+   "Holds 3.4 gallons, against 3.1"
   ],
   "pickB": [
-   "You want the lower price",
-   "You want the lighter bike",
-   "You want a little more rear suspension travel"
+   "Weighs 481 lb, against 542",
+   "Has 3 inches of rear suspension travel, against 2",
+   "Harley-Davidson rates it at 52 mpg"
   ],
   "text": [
    [
     "Power and price",
-    "The Scout Bobber uses a 1,250cc V-twin with 105 hp and 82 lb-ft. The Nightster uses a 975cc V-twin with 91 hp and 72 lb-ft.\n\nIndian also sells a smaller Scout Sixty Bobber from $9,999, with 85 hp. If price is what draws you to the Nightster, look at that one too."
+    "The Scout Bobber uses a 1,250cc V-twin with 105 hp and 82 lb-ft. The Nightster uses a 975cc V-twin with 91 hp and 72 lb-ft.\n\nIndian also sells a smaller Scout Sixty Bobber from $9,999, with 85 hp. That is the same starting price as the Nightster."
    ],
    [
-    "Comfort",
-    "Neither is soft at the back. The Indian has 2 inches of rear travel and the Harley has 3. The Indian seat is 26.2 inches high and the Harley seat 27.8."
+    "Suspension and seat",
+    "Rear travel is short on both. The Indian has 2 inches and the Harley has 3, so bumps reach the rider sooner. The Indian seat is 26.2 inches high and the Harley seat 27.8."
    ]
   ]
  },
  {
   "a": "ktm-390-duke",
   "b": "triumph-speed-400",
-  "summary": "Four dollars apart. The 390 Duke has more power and a sharper character. The Speed 400 looks classic and has a slightly lower seat.",
+  "summary": "Four dollars apart. The 390 Duke has 5 more hp and a 5-inch color screen. The Speed 400 has a slightly lower seat and an analog speedometer.",
   "pickA": [
-   "You want more power",
-   "You want a color screen",
-   "You want a bigger tank"
+   "Makes 44 hp, against 39",
+   "Holds 3.9 gallons, against 3.4",
+   "Weighs 364 lb, against 375"
   ],
   "pickB": [
-   "You like a classic look",
-   "You want the lower seat, by a little",
-   "You want a warranty with unlimited miles"
+   "Seat is 31.1 inches high, against 31.5",
+   "Warranty has no limit on miles",
+   "Service is due every 10,000 miles or 12 months"
   ],
   "text": [
    [
-    "Same class, different mood",
-    "Both have a single cylinder just under 400cc. The KTM makes 44 hp and the Triumph 39. The KTM weighs 364 lb and the Triumph 375.\n\nThe Duke is the more aggressive bike. The Speed 400 is the calmer one, with round lights and an analog speedometer."
+    "Under 400cc, one cylinder each",
+    "Both have a single cylinder just under 400cc. The KTM makes 44 hp and the Triumph 39. The KTM weighs 364 lb and the Triumph 375.\n\nThe instruments are different too. The Duke has a 5-inch color screen. The Speed 400 has round lights and an analog speedometer with an LCD."
    ],
    [
     "Warranty and range",
@@ -277,16 +277,16 @@
  {
   "a": "honda-cbr600rr",
   "b": "kawasaki-ninja-zx-6r",
-  "summary": "The two classic 600s. The ZX-6R costs $100 more and adds traction control, a quick shifter and 14 more hp. The CBR600RR is lighter.",
+  "summary": "Two four-cylinder 600s. The ZX-6R costs $100 more and adds traction control, a quick shifter and 14 more hp. The CBR600RR is 13 lb lighter.",
   "pickA": [
-   "You want the lighter bike",
-   "You prefer a simple machine without electronics",
-   "You ride on a track with your own setup"
+   "Weighs 419 lb without ABS, against 432",
+   "Holds 4.8 gallons, against 4.5",
+   "Has no traction control or quick shifter"
   ],
   "pickB": [
-   "You want traction control",
-   "You want more power",
-   "You want a quick shifter for upshifts"
+   "Traction control is standard",
+   "Makes 127 hp and 52.1 lb-ft, against 113 and 48.7",
+   "Quick shifter handles upshifts"
   ],
   "text": [
    [
@@ -294,7 +294,7 @@
     "The US version of the CBR600RR still follows the 2013 design and has no traction control. The ZX-6R has it as standard, along with a quick shifter for upshifts and a color screen.\n\nABS costs $1,000 more on either one."
    ],
    [
-    "Engines and weight",
+    "Displacement, power and weight",
     "The Kawasaki has 636cc and 127 hp. The Honda has 599cc and 113 hp. The Honda weighs 419 lb and the Kawasaki 432, both without ABS."
    ]
   ]
@@ -302,24 +302,24 @@
  {
   "a": "kawasaki-klr650",
   "b": "royal-enfield-himalayan-450",
-  "summary": "The Himalayan costs $1,000 less, has a lower seat and includes ABS. The KLR650 has more torque and a much bigger tank.",
+  "summary": "The Himalayan costs $1,000 less, has a lower seat and includes ABS. The KLR650 has 9.6 lb-ft more torque and a 6.1-gallon tank.",
   "pickA": [
-   "You want to go far between gas stations",
-   "You want more torque from low speed",
-   "You like a simple, proven design"
+   "Holds 1.6 gallons more fuel",
+   "Makes 39.1 lb-ft of torque, against 29.5",
+   "ABS is a $300 option"
   ],
   "pickB": [
-   "You want the lower price with ABS included",
-   "You want a seat you can reach",
-   "You want map navigation on the screen"
+   "Seat is 32.5 inches high, against 34.3",
+   "Round screen shows map navigation from a phone",
+   "Warranty lasts 3 years with unlimited miles, against 1 year"
   ],
   "text": [
    [
-    "Distance or ease",
-    "The KLR carries 6.1 gallons, against 4.5 on the Himalayan. In remote places that is its best argument.\n\nThe Himalayan seat is 32.5 inches high and the KLR seat 34.3. For many riders that decides it."
+    "Fuel on board and seat height",
+    "The KLR carries 6.1 gallons, against 4.5 on the Himalayan. In remote places that means more miles between gas stations.\n\nThe Himalayan seat is 32.5 inches high and the KLR seat 34.3. The gap of 1.8 inches changes how firmly your feet reach the ground."
    ],
    [
-    "Engines",
+    "Similar power, different torque",
     "They have nearly the same power, 40 hp for the Kawasaki and 39 for the Royal Enfield. The KLR makes 39.1 lb-ft of torque and the Himalayan 29.5, so the KLR works less with luggage.\n\nABS adds $300 to the KLR650."
    ]
   ]
@@ -327,24 +327,24 @@
  {
   "a": "harley-davidson-street-bob",
   "b": "indian-chief",
-  "summary": "Same $14,999 price. The Street Bob has more power and torque. The Chief has a lower seat and a slightly bigger tank.",
+  "summary": "Both cost $14,999. The Street Bob has 18 more hp and 12 lb-ft more torque. The Chief has a lower seat and a slightly bigger tank.",
   "pickA": [
-   "You want more power",
-   "You want traction control",
-   "You want the lighter of the two"
+   "Traction control is standard",
+   "Weighs 646 lb, against 670",
+   "Harley-Davidson rates it at 47 mpg"
   ],
   "pickB": [
-   "You want the lowest seat",
-   "You want more fuel on board",
-   "You like a plain, old-school look"
+   "Seat is 26 inches high, against 26.8",
+   "Holds 4 gallons, against 3.5",
+   "Comes with a solo seat"
   ],
   "text": [
    [
-    "The engines",
+    "Two big V-twins",
     "Harley uses its 1,923cc V-twin, with 98 hp and 120 lb-ft. Indian uses an 1,811cc air-cooled V-twin with 80 hp and 108 lb-ft.\n\nThe base Chief is a 2026 model and has no traction control. The Harley has it as standard."
    ],
    [
-    "Fit",
+    "Seat, weight and passenger",
     "The Chief seat is 26 inches high and the Street Bob seat 26.8. The Harley weighs 646 lb and the Indian 670. The Chief comes with a seat for one, and a two-person seat is an accessory."
    ]
   ]
@@ -354,44 +354,44 @@
   "b": "bmw-f-900-gs",
   "summary": "The F 900 GS is 28 lb lighter and costs $704 less. The Africa Twin has more torque, a bigger tank and cruise control as standard.",
   "pickA": [
-   "You travel far and want 5 gallons",
-   "You want more torque",
-   "You want the choice of an automatic"
+   "Holds 5 gallons, against 3.8",
+   "Makes 82.6 lb-ft of torque, against 68.6",
+   "Also sold with an automatic gearbox for $15,999"
   ],
   "pickB": [
-   "You want the lighter bike for dirt",
-   "You want heated grips as standard",
-   "You want the lower price"
+   "Weighs 482 lb, against 510",
+   "Heated grips and hand protectors are standard",
+   "Warranty runs 3 years or 36,000 miles, against 1 year"
   ],
   "text": [
    [
-    "Travel or trail",
-    "Both have 9.1 inches of front suspension travel, so both can leave the pavement. The BMW weighs 482 lb and the Honda 510.\n\nThe Honda holds 5 gallons and the BMW 3.8. On long trips you will notice that every day."
+    "Same travel, different tanks",
+    "Both have 9.1 inches of front suspension travel, so both can leave the pavement. The BMW weighs 482 lb and the Honda 510.\n\nThe Honda holds 5 gallons and the BMW 3.8. On long trips that changes how often you stop for gas."
    ],
    [
     "Engines and seats",
-    "The Africa Twin makes 101 hp and 82.6 lb-ft. The F 900 GS makes 105 hp and 68.6 lb-ft. Both seats are tall, a little over 34 inches. BMW offers a factory lowering that brings its seat to 32 inches.\n\nHonda also sells an automatic version for $15,999."
+    "The Africa Twin makes 101 hp and 82.6 lb-ft. The F 900 GS makes 105 hp and 68.6 lb-ft. Both seats are tall, 33.5 inches on the Honda and 34.2 on the BMW. BMW offers a factory lowering that brings its seat to 32 inches.\n\nHonda also sells an automatic version for $15,999."
    ]
   ]
  },
  {
   "a": "honda-gold-wing",
   "b": "harley-davidson-road-glide",
-  "summary": "The Gold Wing is lighter, smoother and has shaft drive. The Road Glide has a bigger tank, more torque and a larger screen.",
+  "summary": "The Gold Wing is 32 lb lighter and has six cylinders and shaft drive. The Road Glide has a bigger tank, more torque and a larger screen.",
   "pickA": [
-   "You want six-cylinder smoothness",
-   "You want a 3-year warranty",
-   "You want more power and less weight"
+   "Makes 125 hp, against 105",
+   "Warranty lasts 3 years, against 2",
+   "Shaft drive takes the place of a belt"
   ],
   "pickB": [
-   "You want 6 gallons of fuel",
-   "You want the lower seat",
-   "You want the large touchscreen"
+   "Holds 6 gallons, against 5.5",
+   "Seat is 28.3 inches high, against 29.3",
+   "Has a 12.3-inch touchscreen, against 7 inches"
   ],
   "text": [
    [
-    "Two ways to cross a country",
-    "Honda uses an 1,833cc flat six with 125 hp. Harley uses a 1,923cc V-twin with 105 hp and 130 lb-ft. Torque is close, since the Honda makes 125.4.\n\nThe Honda weighs 806 lb and the Harley 838. Neither is light in a parking lot."
+    "Flat six and V-twin",
+    "Honda uses an 1,833cc flat six with 125 hp. Harley uses a 1,923cc V-twin with 105 hp and 130 lb-ft. Torque is close, since the Honda makes 125.4.\n\nThe Honda weighs 806 lb and the Harley 838. Both take effort to move by hand in a parking lot."
    ],
    [
     "Price and versions",
@@ -402,24 +402,24 @@
  {
   "a": "kawasaki-ninja-zx-6r",
   "b": "yamaha-yzf-r9",
-  "summary": "The R9 has ABS and cruise control as standard. The ZX-6R starts $900 lower, but adding ABS makes it the dearer one.",
+  "summary": "The R9 has ABS and cruise control as standard. The ZX-6R starts $900 lower without ABS, and costs $100 more than the R9 with it.",
   "pickA": [
-   "You like an engine that wants to rev",
-   "You want the lower price and can skip ABS",
-   "You want a bigger tank"
+   "Makes 127 hp, against 117",
+   "Holds 4.5 gallons, against 3.7",
+   "Has 5.9 inches of rear suspension travel, against 4.6"
   ],
   "pickB": [
-   "You want ABS and cruise control included",
-   "You want stronger pull at normal speeds",
-   "You want adjustable suspension from the start"
+   "Makes 68.6 lb-ft of torque, against 52.1",
+   "Front and rear suspension is fully adjustable",
+   "Has a 5-inch color screen, against 4.3"
   ],
   "text": [
    [
-    "Read the price twice",
-    "The ZX-6R starts at $11,599 without ABS. With ABS it is $12,599. The R9 costs $12,499 and ABS is standard, so for the same equipment the Yamaha is $100 cheaper."
+    "The price with and without ABS",
+    "The ZX-6R starts at $11,599 without ABS. With ABS it is $12,599. The R9 costs $12,499 and ABS is standard, so with ABS on both the Yamaha is $100 cheaper."
    ],
    [
-    "Different engines",
+    "Inline four and triple",
     "The Kawasaki is a 636cc inline four with 127 hp. The Yamaha is an 890cc triple with 117 hp. It has more torque, 68.6 lb-ft against 52.1, so it needs fewer revs.\n\nThey weigh nearly the same, 432 and 430 lb, and the seats are both 32.7 inches high."
    ]
   ]
@@ -427,66 +427,66 @@
  {
   "a": "ducati-monster",
   "b": "ktm-990-duke",
-  "summary": "The 990 Duke costs $996 less and makes more power and torque. The Monster is a little lighter and has the lower seat.",
+  "summary": "The 990 Duke costs $996 less and makes 10 more hp and 9 lb-ft more torque. The Monster is 9 lb lighter and has the lower seat.",
   "pickA": [
-   "You want the lower seat",
-   "You want the lighter bike",
-   "You want a V-twin and the Ducati name"
+   "Seat is 32.1 inches high, or 31.3 with an accessory seat",
+   "Uses an 890cc V-twin",
+   "Cruise control is available as an option"
   ],
   "pickB": [
-   "You want more power and torque",
-   "You want the lower price",
-   "You want a slightly bigger tank"
+   "Makes 121 hp, against 111",
+   "Holds 3.9 gallons, against 3.7",
+   "Warranty runs up to 4 years with service on schedule"
   ],
   "text": [
    [
-    "Numbers",
+    "Power, torque and dry weight",
     "The KTM makes 121 hp and 76 lb-ft from a 947cc twin. The Ducati makes 111 hp and 67 lb-ft from an 890cc V-twin.\n\nBoth companies give the weight without fuel: 386 lb for the Monster and 395 for the 990 Duke."
    ],
    [
-    "Fit and extras",
-    "The Monster seat is 32.1 inches high, and an accessory seat brings it to 31.3. The Duke seat is 32.5. A quick shifter is an extra on both, so add it to the price if you want one."
+    "Seats and the quick shifter",
+    "The Monster seat is 32.1 inches high, and an accessory seat brings it to 31.3. The Duke seat is 32.5. A quick shifter is an extra on both, so its cost comes on top of either price."
    ]
   ]
  },
  {
   "a": "kawasaki-z500",
   "b": "ktm-390-duke",
-  "summary": "The Z500 has more power. The 390 Duke costs $300 less and adds traction control and a color screen.",
+  "summary": "The Z500 has 7 more hp and a lower seat. The 390 Duke costs $300 less and adds traction control and a color screen.",
   "pickA": [
-   "You want more power",
-   "You want a lower seat",
-   "You prefer the smoothness of a twin"
+   "Makes 51 hp and 31.7 lb-ft, against 44 and 28.8",
+   "Seat is 30.9 inches high, against 31.5",
+   "Has two cylinders, against one"
   ],
   "pickB": [
-   "You want the lower price",
-   "You want traction control",
-   "You like a sharp, playful bike"
+   "Traction control is standard",
+   "Has 5.9 inches of front suspension travel, against 4.7",
+   "Warranty runs up to 4 years with service on schedule"
   ],
   "text": [
    [
     "One cylinder or two",
-    "The Kawasaki has a 451cc twin with 51 hp. The KTM has a 399cc single with 44 hp. A twin runs smoother at steady highway speed. The single has only 364 lb to move, and the Z500 weighs 368."
+    "The Kawasaki has a 451cc twin with 51 hp. The KTM has a 399cc single with 44 hp. A twin runs smoother at steady highway speed. The single has 364 lb to move, and the Z500 weighs 368."
    ],
    [
-    "Equipment",
-    "KTM includes traction control, a 5-inch color screen and longer suspension. Kawasaki keeps things simple, with ABS and a basic display. The Z500 seat is 30.9 inches high and the Duke seat 31.5."
+    "Screens, suspension and seat",
+    "KTM includes traction control, a 5-inch color screen and longer suspension. Kawasaki includes ABS and an LCD display, with no traction control. The Z500 seat is 30.9 inches high and the Duke seat 31.5."
    ]
   ]
  },
  {
   "a": "honda-nx500",
   "b": "kawasaki-versys-650",
-  "summary": "The NX500 costs $3,700 less and is 51 lb lighter. The Versys 650 has more power and comes with hard saddlebags.",
+  "summary": "The NX500 costs $3,700 less and is 51 lb lighter. The Versys 650 has 19 more hp and comes with hard saddlebags.",
   "pickA": [
-   "You want the lower price",
-   "You want the lighter bike",
-   "You ride mostly alone and without much luggage"
+   "Weighs 432 lb, against 483 before bags",
+   "Traction control and a 5-inch color screen are standard",
+   "Has 7.1 inches of ground clearance, against 6.7"
   ],
   "pickB": [
-   "You carry a passenger or luggage",
-   "You want 66 hp",
-   "You want a bigger tank"
+   "Makes 66 hp, against 47",
+   "Holds 5.5 gallons, against 4.7",
+   "Warranty lasts 2 years, against 1"
   ],
   "text": [
    [
@@ -494,24 +494,24 @@
     "For 2027 Kawasaki shows the Versys 650 only as the LT, with hard saddlebags and hand guards. Part of the gap is that equipment. Its listed 483 lb does not count about 20 lb of bags and guards.\n\nThe NX500 weighs 432 lb and costs $6,899 before you add any luggage."
    ],
    [
-    "Engines",
-    "The Honda makes 47 hp and the Kawasaki 66. With two people and bags, you will want the larger engine. Both are road bikes with some extra height, not dirt bikes."
+    "Power with a load",
+    "The Honda makes 47 hp and the Kawasaki 66. With two people and bags, the smaller engine has to work harder on hills and when passing. Both are road bikes with some extra height, not dirt bikes."
    ]
   ]
  },
  {
   "a": "harley-davidson-street-bob",
   "b": "harley-davidson-low-rider-s",
-  "summary": "The Low Rider S costs $4,000 more. For that you get 16 more hp, a second front brake disc and a 5-gallon tank.",
+  "summary": "The Low Rider S costs $4,000 more. It has 16 more hp, a second front brake disc and a 5-gallon tank. The Street Bob is 24 lb lighter.",
   "pickA": [
-   "You want the lower price",
-   "You want the lower seat",
-   "You want the lighter of the two"
+   "Costs $14,999, against $18,999",
+   "Seat is 26.8 inches high, against 28.1",
+   "Weighs 646 lb, against 670"
   ],
   "pickB": [
-   "You want more power and stronger brakes",
-   "You ride far between fuel stops",
-   "You take corners with some lean"
+   "Makes 128 lb-ft of torque, against 120",
+   "Leans to 31.3 degrees, against 28.5",
+   "Has 4.4 inches of rear suspension travel, against 3.4"
   ],
   "text": [
    [
@@ -527,24 +527,24 @@
  {
   "a": "harley-davidson-pan-america-1250",
   "b": "bmw-r-1300-gs",
-  "summary": "The GS is 55 lb lighter and has shaft drive and more torque. The Pan America has a little more power and a bigger tank.",
+  "summary": "The GS is 55 lb lighter and has shaft drive and 19 lb-ft more torque. The Pan America has 5 more hp and a bigger tank.",
   "pickA": [
-   "You want 150 hp",
-   "You want 5.6 gallons of fuel",
-   "You want a warranty with unlimited miles"
+   "Holds 5.6 gallons, against 5",
+   "Has a 6.8-inch touchscreen",
+   "Warranty has no limit on miles, for 2 years"
   ],
   "pickB": [
-   "You want the lighter bike",
-   "You want shaft drive",
-   "You want a longer warranty in years"
+   "Weighs 523 lb, against 578",
+   "Heated grips are standard",
+   "Warranty lasts 3 years, up to 36,000 miles"
   ],
   "text": [
    [
-    "On paper",
+    "Weight, seat and engine figures",
     "The Harley weighs 578 lb and the BMW 523. The seats are almost level, at 33.4 and 33.5 inches.\n\nThe Pan America makes 150 hp and 91 lb-ft. The GS makes 145 hp and 110 lb-ft, so it needs fewer revs."
    ],
    [
-    "Ownership",
+    "Warranty and upkeep",
     "Harley covers the bike for 2 years with unlimited miles. BMW covers 3 years or 36,000 miles. The Harley uses a chain. The BMW uses a shaft, which has no chain to clean or adjust."
    ]
   ]
@@ -552,20 +552,20 @@
  {
   "a": "ktm-390-adventure",
   "b": "royal-enfield-himalayan-450",
-  "summary": "The 390 Adventure X is 44 lb lighter. The Himalayan costs $500 less and carries more fuel.",
+  "summary": "The 390 Adventure X is 44 lb lighter and has 5 more hp. The Himalayan costs $500 less and carries 0.8 gallons more fuel.",
   "pickA": [
-   "You want the lighter bike",
-   "You want a little more power",
-   "You ride mostly on pavement"
+   "Weighs 388 lb, against 432",
+   "Makes 44 hp, against 39",
+   "Has a 5-inch LCD screen"
   ],
   "pickB": [
-   "You want the lower price",
-   "You want more range",
-   "You want map navigation on the screen"
+   "Holds 4.5 gallons, against 3.7",
+   "Screen shows full map navigation from a phone",
+   "ABS can be switched off for dirt"
   ],
   "text": [
    [
-    "Light or far",
+    "Weight and fuel",
     "The KTM weighs 388 lb and the Himalayan 432. The seats are the same height, 32.5 inches, and so is the suspension travel, 7.9 inches at both ends.\n\nThe Himalayan holds 4.5 gallons and the KTM 3.7."
    ],
    [
@@ -577,16 +577,16 @@
  {
   "a": "honda-rebel-500",
   "b": "honda-rebel-1100",
-  "summary": "The Rebel 1100 costs $2,900 more and nearly doubles the power. The Rebel 500 is 83 lb lighter.",
+  "summary": "The Rebel 1100 costs $2,900 more and makes 87 hp, against 46. The Rebel 500 is 83 lb lighter.",
   "pickA": [
-   "You are learning or coming back to riding",
-   "You ride mostly in town",
-   "You want the lower price"
+   "Weighs 414 lb, against 497",
+   "Costs $6,799, or $6,999 as the SE",
+   "Has 5.4 inches of ground clearance, against 4.7"
   ],
   "pickB": [
-   "You ride on highways or with a passenger",
-   "You want cruise control and traction control",
-   "You want the option of an automatic"
+   "Cruise control and traction control are standard",
+   "Holds 3.6 gallons, against 3",
+   "Also sold with an automatic gearbox for $10,399"
   ],
   "text": [
    [
@@ -594,7 +594,7 @@
     "The 500 makes 46 hp and the 1100 makes 87. Torque goes from 31.9 to 72.3 lb-ft. The seat hardly changes, from 27.2 to 27.9 inches.\n\nThe 1100 weighs 497 lb and the 500 weighs 414."
    ],
    [
-    "Equipment",
+    "What the 1100 adds",
     "Cruise control, traction control and a color screen are standard on the 1100. For $10,399 Honda sells it with an automatic gearbox."
    ]
   ]
@@ -602,16 +602,16 @@
  {
   "a": "indian-chieftain",
   "b": "indian-challenger",
-  "summary": "Same price, engine and screen. The Chieftain has its fairing on the fork. The Challenger has it on the frame.",
+  "summary": "Same price, engine and screen. The Chieftain has its fairing on the fork. The Challenger has it on the frame and weighs 12 lb more.",
   "pickA": [
-   "You like a classic look",
-   "You prefer a fairing that turns with the bars",
-   "You want the lighter of the two, by a little"
+   "Fairing turns with the handlebar",
+   "Weighs 840 lb, against 852",
+   "Limited version starts at $32,999, as on the Challenger"
   ],
   "pickB": [
-   "You ride long distances on open highways",
-   "You want steering that carries less weight",
-   "You prefer a modern look"
+   "Fairing stays still when the bars turn",
+   "Steering does not carry the weight of the fairing",
+   "Weighs 12 lb more, with the same 5.9-gallon tank"
   ],
   "text": [
    [
@@ -619,32 +619,32 @@
     "Both cost $28,499 and use the 1,834cc PowerPlus 112 with 137 hp and 133 lb-ft. The Challenger keeps the weight of the fairing off the steering. On the Chieftain the fairing turns with the bars."
    ],
    [
-    "Everything else",
-    "The seats are both 26.5 inches high and the tanks both hold 5.9 gallons. The Chieftain weighs 840 lb and the Challenger 852. Choose with a test ride, not with the table."
+    "The numbers they share",
+    "The seats are both 26.5 inches high and the tanks both hold 5.9 gallons. The Chieftain weighs 840 lb and the Challenger 852. The table cannot show how the steering feels. A test ride can."
    ]
   ]
  },
  {
   "a": "royal-enfield-classic-350",
   "b": "triumph-speed-400",
-  "summary": "The Speed 400 costs $496 more, makes nearly twice the power and is 55 lb lighter. The Classic 350 is for riders in no hurry.",
+  "summary": "The Speed 400 costs $496 more, makes 39 hp against 20 and is 55 lb lighter. The Classic 350 has a warranty one year longer.",
   "pickA": [
-   "You love the vintage look",
-   "You ride in town and on back roads",
-   "You want the lower price and a 3-year warranty"
+   "Costs $4,999 in every 2027 color",
+   "Warranty lasts 3 years with unlimited miles",
+   "Has 6.7 inches of ground clearance"
   ],
   "pickB": [
-   "You use the highway",
-   "You want traction control",
-   "You want the lighter bike"
+   "Traction control is standard",
+   "Makes 27.7 lb-ft of torque, against 19.9",
+   "Seat is 31.1 inches high, against 31.7"
   ],
   "text": [
    [
-    "Speed matters here",
-    "The Classic 350 makes 20 hp and the Speed 400 makes 39. The Royal Enfield is happiest on slow roads. If your trips include fast highways, the Triumph is the better tool."
+    "20 hp and 39 hp on the road",
+    "The Classic 350 makes 20 hp and the Speed 400 makes 39. The Royal Enfield's power suits town and back roads. On fast highways the Triumph has more left for hills and passing."
    ],
    [
-    "What you get",
+    "Weight, brakes and warranty",
     "The Triumph weighs 375 lb and the Royal Enfield 430. Both have ABS as standard and 3.4 gallons of fuel. Royal Enfield covers the bike for 3 years with unlimited miles and Triumph for 2."
    ]
   ]
@@ -652,45 +652,45 @@
  {
   "a": "kawasaki-ninja-zx-10r",
   "b": "bmw-s-1000-rr",
-  "summary": "The ZX-10R with ABS lists for $17,999, under the $19,975 S 1000 RR. The BMW has 15 more hp, weighs less and carries a longer warranty.",
+  "summary": "The ZX-10R with ABS lists for $17,999 and the S 1000 RR for $19,975. The BMW has 15 more hp, weighs less and carries a longer warranty.",
   "pickA": [
-   "You want to spend less on a liter bike",
-   "You want cruise control without paying extra",
-   "You want the bigger fuel tank"
+   "Cruise control is standard",
+   "Holds 4.5 gallons, against 4.3",
+   "Starts at $16,999 without ABS"
   ],
   "pickB": [
-   "You want more horsepower",
-   "You want less weight to push around the garage",
-   "You want a longer factory warranty"
+   "Makes 205 hp, against 190",
+   "Weighs 437 lb, against 463.1 for the ZX-10R with ABS",
+   "Warranty runs 3 years or 36,000 miles, against 1 year"
   ],
   "text": [
    [
     "What you pay",
-    "Kawasaki asks $16,999 for the ZX-10R without ABS and $17,999 with it. BMW starts the S 1000 RR at $19,975, with ABS included. Freight is extra on both: $840 for the Kawasaki and $1,060 for the BMW.\n\nSo even with ABS on both, the Kawasaki asks for less money up front, and you'd have cash left toward leathers."
+    "Kawasaki asks $16,999 for the ZX-10R without ABS and $17,999 with it. BMW starts the S 1000 RR at $19,975, with ABS included. Freight is extra on both: $840 for the Kawasaki and $1,060 for the BMW.\n\nSo with ABS on both, the Kawasaki asks for less money up front, before taxes and dealer fees."
    ],
    [
     "Power and weight",
-    "The BMW makes 205 hp from 999cc. The Kawasaki makes 190 hp from 998cc. Torque is almost a tie, 83 lb-ft against 82.5.\n\nThe scale favors the BMW too. It weighs 437 lb ready to ride, while the ZX-10R with ABS weighs 463.1. You'll notice that every time you roll it backward out of a parking spot."
+    "The BMW makes 205 hp from 999cc. The Kawasaki makes 190 hp from 998cc. Torque is almost a tie, 83 lb-ft against 82.5.\n\nThe BMW is also the lighter of the two. It weighs 437 lb ready to ride, while the ZX-10R with ABS weighs 463.1. You'll notice that every time you roll it backward out of a parking spot."
    ],
    [
-    "Living with one",
-    "Cruise control comes on the Kawasaki and costs extra on the BMW, which matters if highway miles stand between you and the good roads. Seats are close, 32.5 inches against 32.7. The tank holds 4.5 gallons on the ZX-10R and 4.3 on the S 1000 RR.\n\nBMW covers its bike for 3 years or 36,000 miles. Kawasaki gives you 1 year."
+    "Cruise control, tank and warranty",
+    "Cruise control comes on the Kawasaki and costs extra on the BMW, which matters on long highway miles. Seats are close, 32.5 inches against 32.7. The tank holds 4.5 gallons on the ZX-10R and 4.3 on the S 1000 RR.\n\nBMW covers its bike for 3 years or 36,000 miles. Kawasaki gives you 1 year."
    ]
   ]
  },
  {
   "a": "kawasaki-ninja-zx-4rr",
   "b": "yamaha-yzf-r7",
-  "summary": "The R7 lists for $600 less and has far more torque. The ZX-4RR brings four cylinders, a lower seat and ABS at $9,999.",
+  "summary": "The R7 lists for $600 less and has 23.7 lb-ft more torque. The ZX-4RR has four cylinders and a lower seat. ABS is standard on both.",
   "pickA": [
-   "You want a small four that likes to rev",
-   "A 31.5-inch seat suits your legs better",
-   "You'd like a 4-gallon tank"
+   "Four cylinders and 399cc, against two and 689cc",
+   "Seat is 31.5 inches high, against 32.7",
+   "Holds 4 gallons, against 3.7"
   ],
   "pickB": [
-   "You want to pay less up front",
-   "Strong pull at street speeds matters to you",
-   "Cruise control would get used on your rides"
+   "Makes 50.2 lb-ft of torque, against 26.5",
+   "Cruise control is standard",
+   "Yamaha rates it at 59 mpg"
   ],
   "text": [
    [
@@ -699,11 +699,11 @@
    ],
    [
     "Four cylinders against two",
-    "This is the real choice. The Kawasaki spins a 399cc inline four, while the Yamaha uses a 689cc parallel twin. Torque is 26.5 lb-ft against 50.2, so the R7 pulls much harder when you roll on the gas without downshifting.\n\nYamaha's 72 hp is converted from its UK figure. Kawasaki's 56 hp comes from the US page, so read that gap as a guide. On the ZX-4RR, expect to work the gearbox more."
+    "The engines are the largest difference. The Kawasaki spins a 399cc inline four, while the Yamaha uses a 689cc parallel twin. Torque is 26.5 lb-ft against 50.2, so the R7 pulls much harder when you roll on the gas without downshifting.\n\nYamaha's 72 hp is converted from its UK figure. Kawasaki's 56 hp comes from the US page, so read that gap as a guide. On the ZX-4RR, expect to work the gearbox more."
    ],
    [
     "Where you sit",
-    "The Kawasaki seat is 31.5 inches high and the Yamaha's is 32.7. If you're short in the leg, that 1.2 inches can decide how calm you feel at a stoplight.\n\nWeight barely separates them, 414.5 lb against 417. Both come with ABS, traction control and a quick shifter. The R7 adds cruise control, which helps on a long freeway stretch."
+    "The Kawasaki seat is 31.5 inches high and the Yamaha's is 32.7. For a rider with short legs, that 1.2 inches can change how much of each foot reaches the ground at a stoplight.\n\nWeight barely separates them, 414.5 lb against 417. Both come with ABS, traction control and a quick shifter. The R7 adds cruise control, which holds your speed on a long freeway stretch."
    ]
   ]
  },
@@ -712,27 +712,27 @@
   "b": "kawasaki-ninja-zx-6r",
   "summary": "The ZX-6R makes 127 hp to the ZX-4RR's 56 and starts $1,600 higher. ABS costs extra on the 6R and comes standard on the 4RR.",
   "pickA": [
-   "You want ABS without paying for another version",
-   "You'd use a quick shifter for downshifts too",
-   "You want a lower, lighter four-cylinder Ninja"
+   "Quick shifter works for upshifts and downshifts",
+   "Seat is 31.5 inches high, against 32.7",
+   "Weighs 414.5 lb, 17.5 less than the ZX-6R"
   ],
   "pickB": [
-   "You already have miles on smaller bikes",
-   "Track days call for much more power",
-   "You want extra rear suspension travel"
+   "Makes 52.1 lb-ft of torque, against 26.5",
+   "Has 5.9 inches of rear suspension travel, against 4.9",
+   "Holds 4.5 gallons, against 4"
   ],
   "text": [
    [
     "What the step up costs",
-    "The ZX-6R starts at $11,599 without ABS, and the version with it is $12,599. The ZX-4RR is $9,999 with ABS included. Freight is $685 on the bigger bike and $650 on the smaller one.\n\nInsurance is worth quoting on both before you decide, since your age and record can change the math."
+    "The ZX-6R starts at $11,599 without ABS, and the version with it is $12,599. The ZX-4RR is $9,999 with ABS included. Freight is $685 on the bigger bike and $650 on the smaller one.\n\nAn insurance quote for each completes the cost, since your age and record can change the math."
    ],
    [
     "How much faster",
     "Kawasaki rates the 636cc engine at 127 hp and the 399cc one at 56. Torque is 52.1 lb-ft against 26.5. Expect a different class of acceleration from the bigger engine, which matters if you're still new to riding."
    ],
    [
-    "What you give up and keep",
-    "The 6R weighs 432 lb ready to ride in its non-ABS form, 17.5 lb more than the 4RR. Its seat is higher too, 32.7 inches against 31.5.\n\nThe smaller Ninja has one neat advantage: its quick shifter works both ways, while the one on the ZX-6R handles upshifts only."
+    "Weight, seat and quick shifter",
+    "The 6R weighs 432 lb ready to ride in its non-ABS form, 17.5 lb more than the 4RR. Its seat is higher too, 32.7 inches against 31.5.\n\nThe quick shifters are not the same. The one on the ZX-4RR works both ways, while the one on the ZX-6R handles upshifts only."
    ]
   ]
  }
