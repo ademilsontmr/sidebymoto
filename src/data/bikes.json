@@ -3399,5 +3399,62 @@
    0.907,
    1.778
   ]
+ },
+ {
+  "id": "kawasaki-ninja-zx-10r",
+  "make": "Kawasaki",
+  "model": "Ninja ZX-10R",
+  "year": 2027,
+  "version": "Non-ABS",
+  "group": "Sport bikes",
+  "power": "gas",
+  "msrp": 16999,
+  "destination": 840,
+  "engine": "998cc liquid-cooled inline four",
+  "cc": 998,
+  "cylinders": 4,
+  "cooling": "Liquid",
+  "hp": 190,
+  "hpFrom": null,
+  "torque": 82.5,
+  "transmission": "6-speed",
+  "finalDrive": "Chain",
+  "seatHeight": 32.5,
+  "weight": 458.6,
+  "weightKind": "ready to ride",
+  "fuelCapacity": 4.5,
+  "mpg": null,
+  "mpgFrom": null,
+  "wheelbase": 57.1,
+  "groundClearance": 5.1,
+  "frontTravel": 4.7,
+  "rearTravel": 4.2,
+  "frontTire": "120/70 ZR17",
+  "rearTire": "190/55 ZR17",
+  "frontBrake": "Dual 330mm discs",
+  "abs": "optional",
+  "tractionControl": "standard",
+  "cruise": "standard",
+  "quickshifter": "standard",
+  "display": "5-inch TFT",
+  "warranty": "1 yr",
+  "notes": [
+   "The ABS version costs $17,999 and weighs 463.1 lb.",
+   "Electronic cruise control and a quick shifter are on Kawasaki's list of standard rider aids."
+  ],
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10107/060c5b10-0eed-4f4d-a3ff-b0c32dda5348.png?w=1400",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "specs": "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "power": "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r"
+  },
+  "photoBox": [
+   0.147,
+   0.12,
+   0.853,
+   0.938,
+   1.778
+  ]
  }
 ]

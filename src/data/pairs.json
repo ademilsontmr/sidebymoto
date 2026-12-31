@@ -648,5 +648,34 @@
     "The Triumph weighs 375 lb and the Royal Enfield 430. Both have ABS as standard and 3.4 gallons of fuel. Royal Enfield covers the bike for 3 years with unlimited miles and Triumph for 2."
    ]
   ]
+ },
+ {
+  "a": "kawasaki-ninja-zx-10r",
+  "b": "bmw-s-1000-rr",
+  "summary": "The ZX-10R with ABS lists for $17,999, under the $19,975 S 1000 RR. The BMW has 15 more hp, weighs less and carries a longer warranty.",
+  "pickA": [
+   "You want to spend less on a liter bike",
+   "You want cruise control without paying extra",
+   "You want the bigger fuel tank"
+  ],
+  "pickB": [
+   "You want more horsepower",
+   "You want less weight to push around the garage",
+   "You want a longer factory warranty"
+  ],
+  "text": [
+   [
+    "What you pay",
+    "Kawasaki asks $16,999 for the ZX-10R without ABS and $17,999 with it. BMW starts the S 1000 RR at $19,975, with ABS included. Freight is extra on both: $840 for the Kawasaki and $1,060 for the BMW.\n\nSo even with ABS on both, the Kawasaki asks for less money up front, and you'd have cash left toward leathers."
+   ],
+   [
+    "Power and weight",
+    "The BMW makes 205 hp from 999cc. The Kawasaki makes 190 hp from 998cc. Torque is almost a tie, 83 lb-ft against 82.5.\n\nThe scale favors the BMW too. It weighs 437 lb ready to ride, while the ZX-10R with ABS weighs 463.1. You'll notice that every time you roll it backward out of a parking spot."
+   ],
+   [
+    "Living with one",
+    "Cruise control comes on the Kawasaki and costs extra on the BMW, which matters if highway miles stand between you and the good roads. Seats are close, 32.5 inches against 32.7. The tank holds 4.5 gallons on the ZX-10R and 4.3 on the S 1000 RR.\n\nBMW covers its bike for 3 years or 36,000 miles. Kawasaki gives you 1 year."
+   ]
+  ]
  }
 ]

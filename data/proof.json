@@ -4710,5 +4710,59 @@
    "https://www.scramblerducati.com/en-us/bikes/icon/",
    "Warranty 24 months unlimited mileage"
   ]
+ },
+ "kawasaki-ninja-zx-10r": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "BASE MSRP NON-ABS $16,999 ‡ BASE MSRP ABS $17,999"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Base MSRP $16,999 ‡ Non-ABS / $17,999 ‡ ABS Destination Charge $840"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Engine 4-stroke, in-line 4-cylinder, DOHC, 16-valve, liquid-cooled Displacement 998cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Engine 4-stroke, in-line 4-cylinder, DOHC, 16-valve, liquid-cooled Displacement 998cc"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Maximum Horsepower 190.0 hp¹ @ 11,500 rpm Maximum Torque 82.5 lb-ft @ 11,300 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Maximum Horsepower 190.0 hp¹ @ 11,500 rpm Maximum Torque 82.5 lb-ft @ 11,300 rpm"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Ground Clearance 5.1 in Seat Height 32.5 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Curb Weight 463.1 lb* (ABS), 458.6 lb* (non-ABS) 49-State Model Fuel Capacity 4.5 gal Wheelbase 57.1 in"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Curb Weight 463.1 lb* (ABS), 458.6 lb* (non-ABS) 49-State Model Fuel Capacity 4.5 gal Wheelbase 57.1 in"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Curb Weight 463.1 lb* (ABS), 458.6 lb* (non-ABS) 49-State Model Fuel Capacity 4.5 gal Wheelbase 57.1 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "Ground Clearance 5.1 in Seat Height 32.5 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "rebound and compression damping, spring preload adjustability/4.7 in Rear Suspension / Wheel Travel"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
+   "spring preload adjustability/4.2 in Front Tire 120/70 ZR17 Rear Tire 190/55 ZR17"
+  ]
  }
 }
