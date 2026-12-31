@@ -270,14 +270,20 @@
    "The SE costs $6,999 and adds a diamond-stitched seat, fork boots and a headlight cowl.",
    "Honda Europe showed a 2027 bike with E-Clutch, not yet announced for the US."
   ],
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://www.honda.co.uk/content/dam/central/motorcycles/colour-picker/street/cmx500_rebel/cmx500_rebel_ec_2027/nh-436m_matte_gunpowder_black_metallic/27YM_CMX500_E-Clutch_NH-436M_MatGunPowderBlackMetallic_SeatDouble_RHS.png/jcr:content/renditions/fb_w.webp",
+  "photoYear": 2027,
   "sources": {
    "price": "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
    "specs": "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html",
    "power": "https://www.honda.co.uk/motorcycles/range/street/cmx500-rebel/specifications-and-price.html"
   },
-  "photoBox": null
+  "photoBox": [
+   0.077,
+   0.151,
+   0.912,
+   0.982,
+   1.778
+  ]
  },
  {
   "id": "honda-rebel-1100",
@@ -377,14 +383,20 @@
    "ABS costs $1,000 more ($12,499) and adds 15 lb.",
    "The US bike is still the 2013 design; the updated version is sold in Europe and Japan."
   ],
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://wieck-honda-production.s3.amazonaws.com/photos/fb206820d0e9d1d2e75894a5bbd2d1987613c7d6/preview-928x522.jpg",
+  "photoYear": 2026,
   "sources": {
    "price": "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
    "specs": "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
    "power": "https://www.webbikeworld.com/honda-cbr600rr/"
   },
-  "photoBox": null
+  "photoBox": [
+   0.01,
+   0.135,
+   0.943,
+   0.899,
+   1.498
+  ]
  },
  {
   "id": "honda-xl750-transalp",
@@ -3027,8 +3039,8 @@
   "mpg": null,
   "mpgFrom": null,
   "groundClearance": null,
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://images.ctfassets.net/x7j9qwvpvr5s/1apocMB7YXevGnSxp68ShT/81b87c06947584ed7ea3e8063f1bc443/Panigale-V2-MY25-Model-Menu-780x430.png?fm=webp",
+  "photoYear": 2025,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -3036,7 +3048,13 @@
    "specs": "https://www.totalmotorcycle.com/motorcycles/2026/2026-ducati-panigale-v2",
    "power": "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html"
   },
-  "photoBox": null
+  "photoBox": [
+   0.185,
+   0.303,
+   0.85,
+   0.973,
+   1.81
+  ]
  },
  {
   "id": "ducati-multistrada-v4",
@@ -3078,8 +3096,8 @@
   "mpg": null,
   "mpgFrom": null,
   "groundClearance": null,
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://images.ctfassets.net/x7j9qwvpvr5s/22Edpx64gI568mZh3IDEmK/68564964bb3afac876114575986fb70c/Multistrada-V4-MY25-Model-Menu-780x430.png?fm=webp",
+  "photoYear": 2025,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -3087,7 +3105,13 @@
    "specs": "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4",
    "power": "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-multistrada-v4"
   },
-  "photoBox": null
+  "photoBox": [
+   0.128,
+   0.136,
+   0.877,
+   0.973,
+   1.81
+  ]
  },
  {
   "id": "ducati-monster",
@@ -3130,8 +3154,8 @@
   "mpg": null,
   "mpgFrom": null,
   "groundClearance": null,
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://images.ctfassets.net/x7j9qwvpvr5s/3KFGGgQBndZNck1t1uMJAR/bf84ea3264e16d869d904d17bf2cecbf/2026-10-28_Monster-Dark-MY27-Model-Menu-780x430.png?fm=webp",
+  "photoYear": 2027,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -3139,7 +3163,13 @@
    "specs": "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark",
    "power": "https://www.totalmotorcycle.com/motorcycles/2027/2027-ducati-monster-dark"
   },
-  "photoBox": null
+  "photoBox": [
+   0.175,
+   0.235,
+   0.853,
+   0.968,
+   1.81
+  ]
  },
  {
   "id": "triumph-speed-400",
@@ -3181,8 +3211,8 @@
   "groundClearance": null,
   "cruise": null,
   "quickshifter": null,
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://media.triumphmotorcycles.co.uk/image/upload/f_auto/q_auto:eco/sitecoremedialibrary/media-library/images/motorcycles/my26%20colours/t%20series/speed-400-my26-pearl-metallic-white-rhs-1080.png",
+  "photoYear": 2026,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -3190,7 +3220,13 @@
    "specs": "https://www.motorcycle.com/specs/triumph/standard/2027/speed-400/base/detail.html",
    "power": "https://www.totalmotorcycle.com/motorcycles/2026/2026-triumph-speed-400"
   },
-  "photoBox": null
+  "photoBox": [
+   0.193,
+   0.298,
+   0.77,
+   0.911,
+   1.778
+  ]
  },
  {
   "id": "triumph-bonneville-t120",
@@ -3233,8 +3269,8 @@
   "mpgFrom": null,
   "groundClearance": null,
   "quickshifter": null,
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://media.triumphmotorcycles.co.uk/image/upload/f_auto/q_auto:eco/sitecoremedialibrary/media-library/images/motorcycles/modern-classics/my25/my25%20colours/du4%20bonneville%20t120/web/1080/bonneville_t120_my25_cranberry_red_rhs_1080px.png",
+  "photoYear": 2025,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -3242,7 +3278,13 @@
    "specs": "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html",
    "power": "https://www.motorcycle.com/specs/triumph/standard/2027/bonneville-t120/base/detail.html"
   },
-  "photoBox": null
+  "photoBox": [
+   0.182,
+   0.253,
+   0.797,
+   0.907,
+   1.778
+  ]
  },
  {
   "id": "triumph-street-triple",
@@ -3283,8 +3325,8 @@
   "mpgFrom": null,
   "groundClearance": null,
   "cruise": null,
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://media.triumphmotorcycles.co.uk/image/upload/f_auto/q_auto:eco/sitecoremedialibrary/media-library/images/motorcycles/my26%20colours/street%20triple/street-triple-rs-my26-granite-rhs-1080.png",
+  "photoYear": 2026,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -3292,7 +3334,13 @@
    "specs": "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html",
    "power": "https://www.motorcycle.com/specs/triumph/standard/2026/street-triple-765/rs/detail.html"
   },
-  "photoBox": null
+  "photoBox": [
+   0.205,
+   0.329,
+   0.777,
+   0.911,
+   1.778
+  ]
  },
  {
   "id": "triumph-tiger-900",
@@ -3335,8 +3383,8 @@
   "hpFrom": null,
   "destination": null,
   "groundClearance": null,
-  "photo": null,
-  "photoYear": null,
+  "photo": "https://media.triumphmotorcycles.co.uk/image/upload/f_auto/q_auto:eco/sitecoremedialibrary/media-library/images/motorcycles/my26%20colours/tiger%20900/tiger-900-gt-pro-my26-snowdonia-white-rhs-1080.png",
+  "photoYear": 2026,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -3344,6 +3392,12 @@
    "specs": "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/",
    "power": "https://www.cyclenews.com/2026/12/article/new-2027-triumph-tiger-900-range-specs-and-prices/"
   },
-  "photoBox": null
+  "photoBox": [
+   0.17,
+   0.213,
+   0.797,
+   0.907,
+   1.778
+  ]
  }
 ]
