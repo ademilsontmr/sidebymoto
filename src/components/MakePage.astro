@@ -3,7 +3,10 @@ import Base from '../layouts/Base.astro';
 import BikeGrid from './BikeGrid.astro';
 import MakeLogo from './MakeLogo.astro';
 import Share from './Share.astro';
+import ArticleCard from './ArticleCard.astro';
+import Reads from './Reads.astro';
 import PairCard from './PairCard.astro';
+import { list as articles, PHONE_NEWS } from '../lib/articles.ts';
 import { byId, pairs, TYPES, typeOf, unbroken, type Make } from '../lib/data.ts';
 import { listSchema } from '../lib/schema.ts';
 import { and, lead, name, usd, type Bike } from '../lib/specs.ts';
@@ -19,6 +22,7 @@ const facts = ([
   [`Which ${make} is the lightest?`, light, `${many(light.who, 'weighs', 'weigh')} ${light.best} lb ready to ride.`],
   [`Which ${make} is the most powerful?`, power, `${many(power.who, 'makes', 'make')} ${power.best} hp.`],
 ] as [string, ReturnType<typeof lead>, string][]).filter(([, l]) => l.of > 1 && l.who.length < l.of);
+const news = (await articles('news')).filter((a) => !a.data.photo && byId(a.data.bikes[0]).make === make).slice(0, 3);
 ---
 <Base title={`${make} Motorcycles: Prices, Seat Height and Specs`.length > 60 ? `${make} Motorcycles: Prices and Specs` : `${make} Motorcycles: Prices, Seat Height and Specs`} description={`${intro} See photos, specs and rivals.`} image={low.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(`${make} motorcycles`, bikes.map((c) => [name(c), `/bikes/${c.id}/`])) }} crumbs={[['All bikes', '/bikes/'], [make, m.path]]}>
   <div class="wrap"><div class="make-top"><MakeLogo make={make} /><div><h1>{make} motorcycles</h1><p class="lead" set:html={unbroken(intro)} /></div></div>
@@ -26,6 +30,8 @@ const facts = ([
   <section class="block" style="padding-top:1.25rem"><h2 class="sr">{make} motorcycles by price</h2><BikeGrid bikes={bikes} /></section>
   {mine.length > 0 && <section class="block"><h2>{make} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {facts.length > 0 && <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, l, rest]) => <div class="card"><h3>{q}</h3><p>The {and(l.who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {bikes.length} {make} motorcycles on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>}
+  {news.length > 0 && <section class="block"><div class="sec-h"><h2>{make} news</h2><a href="/news/">All news</a></div><div class={`grid rail phone-${PHONE_NEWS}`}>{news.map((a) => <ArticleCard a={a} />)}</div></section>}
   <section class="block"><h2>Compare with other brands</h2><div class="sort" style="margin:0">{types.map((t) => <a class="chip" href={t.path}>All {t.name.toLowerCase()}</a>)}<a class="chip" href="/compare/">Compare any bikes</a></div></section>
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared. SideByMoto is not affiliated with {make}.</p></div>
+  <Reads bikes={bikes} skip={news} />
 </Base>

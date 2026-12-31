@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
 import Photo from '../../components/Photo.astro';
+import Reads from '../../components/Reads.astro';
 import PairCard from '../../components/PairCard.astro';
 import Table from '../../components/Table.astro';
 import Swap from '../../components/Swap.astro';
@@ -40,6 +41,7 @@ const photoNote = two.filter((c) => c.photoYear && c.photoYear !== c.year).map((
   <section class="block"><h2>More comparisons</h2><div class="grid rail">{more.map((x) => <PairCard p={x} />)}</div></section>
   {recalls.every(Boolean) && <section class="block" id="recalls"><h2>Recalls</h2><div class="picks">{two.map((c, i) => <div class="card"><h3>{c.year} {name(c)}</h3><p>NHTSA lists {many(recalls[i]!.length)}.{recalls[i]!.length > 0 && ` The latest is from ${day(recalls[i]![0].date)}: ${recalls[i]![0].what}.`}</p>{recalls[i]!.length > 0 && <p><a href={`/bikes/${c.id}/#recalls`}>See {recalls[i]!.length > 1 ? `all ${recalls[i]!.length}` : 'the recall'}</a></p>}</div>)}</div><p class="checked">Checked on {CHECKED}.</p></section>}
   </div>
+  <Reads bikes={two} />
 </Base>
 <script>
 // Marks the part of the page being read.

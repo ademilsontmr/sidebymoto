@@ -4,7 +4,9 @@ import Picker from '../components/Picker.astro';
 import Icon from '../components/Icon.astro';
 import Makes from '../components/Makes.astro';
 import Photo from '../components/Photo.astro';
+import ArticleCard from '../components/ArticleCard.astro';
 import PairCard from '../components/PairCard.astro';
+import { list } from '../lib/articles.ts';
 import { bikes, byId, HERO, pairs, slug, TYPES } from '../lib/data.ts';
 import { name, photoHtml, usd, type Bike } from '../lib/specs.ts';
 const top = (l: Bike[], f: (c: Bike) => number | null, low = true) => l.filter((c) => f(c) != null).sort((a, b) => (low ? f(a)! - f(b)! : f(b)! - f(a)!)).slice(0, 5);
@@ -15,6 +17,7 @@ const lists: [string, Bike[], (c: Bike) => string][] = [
 ];
 // The bikes that take turns on the type cards: the first of each brand.
 const faces = TYPES.map((t) => { const l = bikes.filter((c) => c.group === t.group && c.photo); return l.filter((c, i) => l.findIndex((x) => x.make === c.make) === i).slice(0, 10).map((c) => ({ id: c.id, make: c.make, html: photoHtml(c) })); });
+const news = await list('news'), guides = await list('guides'), reads = [news[0], guides[0], news[1]].filter((a) => !!a);
 const show = pairs.slice(0, 9);
 ---
 <Base title="Compare Motorcycles Side by Side: Price, Seat and Weight" description={`Compare ${bikes.length} new motorcycles side by side. See price, seat height, weight, power, fuel tank and ABS for up to four bikes at once.`} image={HERO[0]?.[0].photo}>
@@ -34,4 +37,5 @@ const show = pairs.slice(0, 9);
 </script><Makes /></div></section>
   {show.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>Popular comparisons</h2><a href="/compare/#ready">See all</a></div><div class="grid rail">{show.map((p) => <PairCard p={p} />)}</div></div></section>}
   <section class="sec"><div class="wrap"><div class="sec-h"><h2>The numbers at a glance</h2></div><div class="tops">{lists.map(([h, l, f]) => <div class="card"><h3>{h}</h3><ol>{l.map((c) => <li><a href={`/bikes/${c.id}/`}><Photo bike={c} />{name(c)}<b>{f(c)}</b></a></li>)}</ol></div>)}</div><p class="credit">Among the {bikes.length} motorcycles on this site, in the version we compare. Photos: manufacturers.</p></div></section>
+  {reads.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>News and guides</h2><span class="all wide"><a href="/news/">All news</a><a href="/guides/">All guides</a></span></div><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></div></section>}
 </Base>

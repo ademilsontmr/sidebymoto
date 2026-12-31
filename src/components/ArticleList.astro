@@ -1,0 +1,25 @@
+---
+// One page of News or Guides. /news/ is page 1 and the older ones live at /news/page/2/ and on.
+import Base from '../layouts/Base.astro';
+import ArticleCard from './ArticleCard.astro';
+import { KINDS, list, pagePath, pages, path, PER_PAGE, type Kind } from '../lib/articles.ts';
+import { listSchema } from '../lib/schema.ts';
+const { kind, n = 1 } = Astro.props as { kind: Kind; n?: number };
+const text = {
+  news: { title: 'Motorcycle News: Launches, Prices and Recalls', about: 'New motorcycle launches, price changes, recalls and US sales figures, checked against the manufacturer or the original report.', h1: 'Motorcycle news', lead: 'Launches, price changes and recalls that matter if you are buying a bike in the US.' },
+  guides: { title: 'Motorcycle Guides: First Bike, Fit, Costs, Safety', about: 'Plain guides to buying and riding a motorcycle: your first bike, seat height, real costs, ABS, helmets and checks before a ride.', h1: 'Motorcycle guides', lead: 'How to pick a bike that fits you, what it really costs and how to ride it safely.' },
+}[kind];
+const all = await list(kind), last = pages(all.length), shown = all.slice((n - 1) * PER_PAGE, n * PER_PAGE);
+const near = [...new Set([1, n - 1, n, n + 1, last])].filter((x) => x >= 1 && x <= last).sort((a, b) => a - b);
+const name = KINDS[kind].name, first = n === 1;
+---
+<Base title={first ? text.title : `${text.h1}, page ${n} of ${last}`} description={first ? text.about : `Page ${n} of ${last}. ${text.lead}`} page={{ '@type': 'CollectionPage', mainEntity: listSchema(name, shown.map((a) => [a.data.title, path(a)])) }} crumbs={[[name, `/${kind}/`], ...(first ? [] : [[`Page ${n}`, pagePath(kind, n)] as [string, string]])]}>
+  <div class="wrap"><h1 style="margin-top:1rem">{text.h1}{!first && <span class="sr">, page {n}</span>}</h1><p class="lead">{text.lead}</p><h2 class="sr">{first ? 'Latest' : 'Older'}</h2><div class="grid" style="margin-top:1.5rem">{shown.map((a) => <ArticleCard a={a} />)}</div>
+  {last > 1 && <nav class="pager" aria-label={`${name} pages`}>
+    {first ? <span /> : <a href={pagePath(kind, n - 1)} rel="prev">Newer</a>}
+    <ol>{near.map((x, i) => <>{i > 0 && x - near[i - 1] > 1 && <li aria-hidden="true">…</li>}<li><a href={pagePath(kind, x)} aria-label={`Page ${x}`} aria-current={x === n ? 'page' : undefined}>{x}</a></li></>)}</ol>
+    <p>Page {n} of {last}</p>
+    {n < last ? <a href={pagePath(kind, n + 1)} rel="next">Older</a> : <span />}
+  </nav>}
+  <p class="credit" style="margin-top:1.5rem">Photos: manufacturers.</p></div>
+</Base>

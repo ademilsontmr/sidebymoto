@@ -1,1 +1,85 @@
-{"checked":"2026-12-31","bikes":{}}
+{
+ "checked": "2026-12-31",
+ "bikes": {
+  "honda-cb650r": [],
+  "honda-cbr500r": [],
+  "honda-nx500": [],
+  "honda-cb1000-hornet-sp": [],
+  "honda-rebel-500": [],
+  "honda-rebel-1100": [],
+  "honda-cbr600rr": [
+   {
+    "id": "25V891000",
+    "date": "2025-12-18",
+    "what": "Engine rod bearing failure",
+    "risk": "Rear wheel lockup increases the risk of a crash or injury. Engine oil that leaks onto hot exhaust components increases the risk of a fire."
+   }
+  ],
+  "honda-xl750-transalp": [],
+  "honda-africa-twin": [],
+  "honda-gold-wing": [],
+  "suzuki-gsx-8r": [],
+  "suzuki-gsx-8s": [],
+  "suzuki-hayabusa": [],
+  "suzuki-v-strom-800": [],
+  "kawasaki-ninja-500": [],
+  "kawasaki-ninja-650": [],
+  "kawasaki-ninja-zx-6r": [],
+  "kawasaki-z500": [],
+  "kawasaki-z900": [],
+  "kawasaki-vulcan-s": [],
+  "kawasaki-versys-650": [],
+  "kawasaki-klr650": [],
+  "yamaha-yzf-r3": [],
+  "yamaha-yzf-r7": [],
+  "yamaha-yzf-r9": [],
+  "yamaha-mt-07": [],
+  "yamaha-mt-09": [],
+  "yamaha-tenere-700": [],
+  "yamaha-tracer-9": [],
+  "yamaha-bolt-r-spec": [],
+  "harley-davidson-nightster": [],
+  "harley-davidson-sportster-s": [
+   {
+    "id": "26V075000",
+    "date": "2026-02-09",
+    "what": "Upper triple clamp may fracture",
+    "risk": "An upper triple clamp that fractures can lead to a loss of control, increasing the risk of a crash."
+   }
+  ],
+  "harley-davidson-street-bob": [],
+  "harley-davidson-low-rider-s": [],
+  "harley-davidson-fat-boy": [],
+  "harley-davidson-heritage-classic": [],
+  "harley-davidson-street-glide": [],
+  "harley-davidson-road-glide": [],
+  "harley-davidson-pan-america-1250": [],
+  "indian-scout-bobber": [],
+  "indian-chief": [
+   {
+    "id": "26V742000",
+    "date": "2026-11-11",
+    "what": "ABS warning light may fail",
+    "risk": "Failure of the ABS warning light to notify the rider of a disabled system can result in a loss of stability, increasing the risk of injury."
+   }
+  ],
+  "indian-chieftain": [],
+  "indian-challenger": [],
+  "bmw-s-1000-rr": [],
+  "bmw-r-1300-gs": [],
+  "bmw-f-900-gs": [],
+  "bmw-r-1300-rt": [],
+  "ktm-390-duke": [],
+  "ktm-390-adventure": [],
+  "ktm-990-duke": [],
+  "royal-enfield-classic-350": [],
+  "royal-enfield-himalayan-450": [],
+  "ducati-panigale-v2": [],
+  "ducati-multistrada-v4": [],
+  "ducati-monster": [],
+  "triumph-speed-400": [],
+  "triumph-bonneville-t120": [],
+  "triumph-street-triple": [],
+  "triumph-tiger-900": []
+ }
+}

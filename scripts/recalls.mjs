@@ -5,17 +5,18 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { createInterface } from 'node:readline';
 const FILE = 'https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip';
-/** Bikes the government files under the engine or body, not the model. */
+/** Names the government uses that are not the model's: Harley-Davidson files its bikes by code, and some brands by version. */
 const ALSO = {
-  'bmw-3-series': ['330i'], 'bmw-4-series': ['430i'], 'bmw-5-series': ['530i'], 'bmw-i4': ['i4 eDrive40'],
-  'mercedes-benz-c-class': ['C 300'], 'mercedes-benz-e-class': ['E 350'], 'mercedes-benz-cla': ['CLA 250+ (EV)'], 'mercedes-benz-gla': ['GLA 250'],
-  'mercedes-benz-glc': ['GLC 300'], 'mercedes-benz-gle': ['GLE 350 4MATIC'], 'mercedes-benz-gls': ['GLS 450 4MATIC'],
-  'volvo-xc40': ['XC40MHEV'], 'volvo-xc60': ['XC60MHEV'], 'volvo-xc90': ['XC90MHEV', 'redundant XC90MHEV'],
-  'gmc-hummer-ev': ['Hummer EV Pickup'], 'gmc-sierra-2500hd': ['Sierra 2500'], 'mini-countryman': ['Countryman S ALL4'], 'mini-countryman-electric': ['Countryman SE ALL4'],
+  'harley-davidson-nightster': ['RH975'], 'harley-davidson-sportster-s': ['RH1250S'], 'harley-davidson-street-bob': ['FXBB'], 'harley-davidson-low-rider-s': ['FXLRS'], 'harley-davidson-fat-boy': ['FLFB'],
+  'harley-davidson-heritage-classic': ['FLHC'], 'harley-davidson-street-glide': ['FLHX'], 'harley-davidson-road-glide': ['FLTRX'], 'harley-davidson-pan-america-1250': ['RA1250S'],
+  'honda-africa-twin': ['CRF1100L', 'CRF1100', 'CRF1100A', 'AFRICA TWIN'], 'honda-gold-wing': ['GL1800', 'GL1800B', 'GOLD WING', 'GOLDWING'], 'honda-rebel-500': ['CMX500', 'CMX500A'], 'honda-rebel-1100': ['CMX1100', 'CMX1100A'],
+  'honda-xl750-transalp': ['XL750', 'TRANSALP'], 'honda-cb1000-hornet-sp': ['CB1000', 'CB1000 HORNET', 'CB1000SP'], 'honda-cbr600rr': ['CBR600', 'CBR600RA'], 'honda-cbr500r': ['CBR500RA'], 'honda-cb650r': ['CB650', 'CB650RA'], 'honda-nx500': ['NX500A'],
+  'suzuki-hayabusa': ['GSX1300R', 'GSX1300RR', 'GSX-1300R'], 'suzuki-v-strom-800': ['DL800', 'V-STROM 800DE'], 'ktm-390-adventure': ['390 ADVENTURE X'], 'triumph-street-triple': ['STREET TRIPLE 765 RS', 'STREET TRIPLE RS', 'STREET TRIPLE 765'], 'triumph-tiger-900': ['TIGER 900 GT PRO', 'TIGER 900 GT'],
+  'yamaha-bolt-r-spec': ['BOLT'], 'yamaha-yzf-r3': ['YZFR3'], 'yamaha-yzf-r7': ['YZFR7'], 'yamaha-yzf-r9': ['YZFR9'], 'ducati-monster': ['MONSTER+'], 'royal-enfield-himalayan-450': ['HIMALAYAN'],
 };
-/** The names one of our bikes can have there. A hybrid has a name of its own, so a gas bike does not get the hybrid's recalls. Some names lose the hyphen ("Mustang Mach E"). */
-export const names = (c) => [c.model, ...(ALSO[c.id] ?? []), ...(c.model.includes('-') ? [c.model.replaceAll('-', ' ')] : []), ...(/gas|electric/.test(c.powertrain) ? [] : [`${c.model} Hybrid`])].flatMap((m) => ['', ' Sedan', ' 4DR', ' Gas', ' Crew Cab'].map((x) => (m + x).toUpperCase()));
-export const plain = (s) => s.replace(/\s*\/?\s*FMVSS.*$/i, '').replace(/^do not drive:\s*/i, '').trim().toLowerCase().replace(/^./, (x) => x.toUpperCase());
+/** The names one of our bikes can have there. The version counts too, and spaces and hyphens change from one recall to the next. */
+export const names = (c) => [...new Set([c.model, ...(ALSO[c.id] ?? [])].flatMap((m) => [m, `${m} ABS`, m.replaceAll('-', ' '), m.replaceAll(' ', ''), m.replace(/^([A-Z]) (\d)/, '$1$2')]).map((x) => x.toUpperCase()))];
+export const plain = (s) => s.replace(/\s*\/?\s*FMVSS.*$/i, '').replace(/^do not drive:\s*/i, '').trim().toLowerCase().replace(/^./, (x) => x.toUpperCase()).replace(/\babs\b/i, 'ABS');
 if (import.meta.main) {
   const bikes = JSON.parse(readFileSync(new URL('../src/data/bikes.json', import.meta.url))), dir = mkdtempSync(`${tmpdir()}/recalls-`), ids = Object.fromEntries(bikes.map((c) => [c.id, new Set()]));
   try {
@@ -26,7 +27,7 @@ if (import.meta.main) {
     if (lines < 200000) throw new Error(`The file has only ${lines} lines`);
   } finally { rmSync(dir, { recursive: true, force: true }); }
   const wanted = [...new Set(Object.values(ids).flatMap((s) => [...s]))];
-  if (wanted.length < 30) throw new Error(`Only ${wanted.length} recalls for all bikes: the file must have changed`);
+  if (!wanted.length) throw new Error(`No recall for any bike: the file must have changed`);
   const where = encodeURIComponent(`nhtsa_id in (${wanted.map((x) => `'${x}'`).join(',')})`);
   const r = await fetch(`https://data.transportation.gov/resource/6axg-epim.json?$limit=5000&$where=${where}`, { signal: AbortSignal.timeout(60000) });
   if (!r.ok) throw new Error(`Titles: answers ${r.status}`);

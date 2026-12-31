@@ -21,7 +21,7 @@ const graph = [
   ...schema,
 ];
 const here = Astro.url.pathname;
-const cur = (u: string) => (here === u || (u === '/compare/' && here.startsWith(u)) ? 'page' : undefined);
+const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].includes(u) && here.startsWith(u)) ? 'page' : undefined);
 ---
 <!doctype html>
 <html lang="en-US">
@@ -40,8 +40,8 @@ const cur = (u: string) => (here === u || (u === '/compare/' && here.startsWith(
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="SideByMoto home"><Logo /><span>SideBy<b>Moto</b></span></a>
-<nav class="main-nav" aria-label="Main"><a href="/compare/" aria-current={cur('/compare/')}>Compare</a>{TYPES.map((t) => <a href={t.path} aria-current={cur(t.path)}>{t.short}</a>)}<a href="/bikes/" aria-current={cur('/bikes/')}>All bikes</a></nav>
-<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/compare/"><Icon name="compare" />Compare bikes</a>{TYPES.map((t) => <a href={t.path}><Icon name={t.icon} />{t.name}</a>)}<a href="/bikes/"><Icon name="list" />All bikes</a></nav></details>
+<nav class="main-nav" aria-label="Main"><a href="/compare/" aria-current={cur('/compare/')}>Compare</a>{TYPES.map((t) => <a href={t.path} aria-current={cur(t.path)}>{t.short}</a>)}<a href="/bikes/" aria-current={cur('/bikes/')}>All bikes</a><a href="/news/" aria-current={cur('/news/')}>News</a><a href="/guides/" aria-current={cur('/guides/')}>Guides</a></nav>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/compare/"><Icon name="compare" />Compare bikes</a>{TYPES.map((t) => <a href={t.path}><Icon name={t.icon} />{t.name}</a>)}<a href="/bikes/"><Icon name="list" />All bikes</a><a href="/news/"><Icon name="news" />News</a><a href="/guides/"><Icon name="book" />Guides</a></nav></details>
 </div></header>
 <main id="main">
 {crumbs.length > 0 && <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{crumbs.map(([n, u], i) => <> / {i < crumbs.length - 1 ? <a href={u}>{n}</a> : <span aria-current="page">{n}</span>}</>)}</nav></div>}
@@ -51,7 +51,7 @@ const cur = (u: string) => (here === u || (u === '/compare/' && here.startsWith(
 <div class="fcols"><div><a class="brand" href="/"><Logo /><span>SideBy<b>Moto</b></span></a><p style="margin-top:.6rem;max-width:22rem">Prices, seat height, weight and power of new motorcycles sold in the United States, side by side.</p></div>
 <div><h2>Compare</h2><ul><li><a href="/compare/">Compare any bikes</a></li>{TYPES.map((t) => <li><a href={t.path}>{t.name}</a></li>)}</ul></div>
 <div><h2>Popular</h2><ul>{pairs.slice(0, 5).map((p) => <li><a href={`/compare/${slug(p)}/`}>{byId(p.a).model} vs {byId(p.b).model}</a></li>)}</ul></div>
-<div><h2>SideByMoto</h2><ul><li><a href="/bikes/">All bikes</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/methodology/">Where the data comes from</a></li></ul></div></div>
+<div><h2>SideByMoto</h2><ul><li><a href="/bikes/">All bikes</a></li><li><a href="/news/">News</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/methodology/">Where the data comes from</a></li></ul></div></div>
 <div class="fine"><p>Figures come from the manufacturers and from motorcycle publications. <a href="/methodology/">How we check them</a>.</p><p>SideByMoto is independent. It does not sell bikes and is not affiliated with any manufacturer. Photos and model names belong to their manufacturers. Prices are the manufacturer's suggested price and can change, so confirm them with the dealer.</p></div>
 <nav class="legal" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/advertising-disclosure/">Ad disclosure</a><a href="#main">Back to top</a></nav>
 </div></footer>

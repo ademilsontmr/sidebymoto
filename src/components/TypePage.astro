@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import BikeGrid from './BikeGrid.astro';
+import ArticleCard from './ArticleCard.astro';
 import PairCard from './PairCard.astro';
+import { list as articles, some } from '../lib/articles.ts';
 import { bikes, byId, pairs, type Type } from '../lib/data.ts';
 import { listSchema } from '../lib/schema.ts';
 import { and, lead as leaders, name, usd, type Bike } from '../lib/specs.ts';
@@ -17,6 +19,7 @@ const facts = ([
   [`Which ${t.one} is the most powerful?`, power, `${many(power.who, 'makes', 'make')} ${power.best} hp.`],
 ] as [string, ReturnType<typeof leaders>, string][]).filter(([, l]) => l.of > 1);
 const sorts = [['price', 'Lowest price'], ['seat', 'Lowest seat'], ['weight', 'Lightest'], ['hp', 'Most power']];
+const reads = some((await articles('guides')).filter((a) => a.data.types.includes(t.path)));
 ---
 <Base title={t.title} description={`${t.intro} ${list.length} models with photos, prices and specs.`} image={list[0]?.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/bikes/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
   <div class="wrap"><h1 style="margin-top:1rem">Compare {say}</h1><p class="lead">{t.intro}</p>
@@ -24,6 +27,7 @@ const sorts = [['price', 'Lowest price'], ['seat', 'Lowest seat'], ['weight', 'L
   <section class="block" style="padding-top:.25rem"><h2 class="sr">{t.name}</h2><BikeGrid bikes={list} /></section>
   {mine.length > 0 && <section class="block" id="compared"><h2>{t.name} compared</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {facts.length > 0 && <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, l, rest]) => <div class="card"><h3>{q}</h3><p>The {and(l.who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {list.length} {say} on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>}
+  {reads.length > 0 && <section class="block"><div class="sec-h"><h2>Guides for {say}</h2><a href="/guides/">All guides</a></div><div class="grid rail phone-3">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
 </Base>
 <script>
