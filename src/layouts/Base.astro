@@ -50,7 +50,7 @@ const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].i
 <footer><div class="wrap">
 <div class="fcols"><div><a class="brand" href="/"><Logo /><span>SideBy<b>Moto</b></span></a><p style="margin-top:.6rem;max-width:22rem">Prices, seat height, weight and power of new motorcycles sold in the United States, side by side.</p></div>
 <div><h2>Compare</h2><ul><li><a href="/compare/">Compare any bikes</a></li>{TYPES.map((t) => <li><a href={t.path}>{t.name}</a></li>)}</ul></div>
-<div><h2>Popular</h2><ul>{pairs.slice(0, 5).map((p) => <li><a href={`/compare/${slug(p)}/`}>{byId(p.a).model} vs {byId(p.b).model}</a></li>)}</ul></div>
+<div><h2>Popular</h2><ul>{pairs.slice(0, 6).map((p) => <li><a href={`/compare/${slug(p)}/`}>{byId(p.a).model} vs {byId(p.b).model}</a></li>)}</ul></div>
 <div><h2>SideByMoto</h2><ul><li><a href="/bikes/">All bikes</a></li><li><a href="/news/">News</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/methodology/">Where the data comes from</a></li></ul></div></div>
 <div class="fine"><p>Figures come from the manufacturers and from motorcycle publications. <a href="/methodology/">How we check them</a>.</p><p>SideByMoto is independent. It does not sell bikes and is not affiliated with any manufacturer. Photos and model names belong to their manufacturers. Prices are the manufacturer's suggested price and can change, so confirm them with the dealer.</p></div>
 <nav class="legal" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/advertising-disclosure/">Ad disclosure</a><a href="#main">Back to top</a></nav>
