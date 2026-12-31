@@ -33,5 +33,25 @@
    "https://www.motorcycle.com/specs/kawasaki/sport/2027/ninja-zx-4rr/abs/detail.html",
    "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4r-abs"
   ]
+ },
+ {
+  "t": "2026-12-31T17:22:43.591Z",
+  "date": "2026-12-31",
+  "kind": "news",
+  "path": "/news/2027-bmw-m-1000-rs-us-price/",
+  "title": "2027 BMW M 1000 RS Costs $38,395, Limited to 1,000",
+  "new": true,
+  "changed": true,
+  "facts": 35,
+  "what": [],
+  "sources": [
+   "https://newsroom.bmwgroup.com/americas/the-new-2027-bmw-m-1000-rs-limited-edition/",
+   "https://www.motorcycle.com/bikes/new-model-preview/eicma-2027-bmw-m-1000-rs-quick-look-44673454",
+   "https://www.press.bmwgroup.com/usa/article/detail/T0459007EN_US/bmw-motorrad-usa-2027-model-year-update",
+   "https://www.motorcycle.com/specs/bmw/sport/2027/s/1000-rr/detail.html",
+   "https://www.motorcycle.com/specs/honda/standard/2026/cb1000-hornet/sp/detail.html",
+   "https://www.honda.co.uk/motorcycles/range/street/cb1000-hornet/specifications-and-price.html",
+   "https://powersportsbusiness.com/news/bmw/2026/12/16/bmw-unveils-limited-edition-hyper-naked-m-1000-rs/"
+  ]
  }
 ]

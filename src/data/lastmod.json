@@ -260,7 +260,7 @@
   "date": "2026-12-31"
  },
  "/bmw/": {
-  "hash": "7b1f8c696d6d",
+  "hash": "141b04dd00ce",
   "date": "2026-12-31"
  },
  "/compare/bmw-r-1300-gs-vs-ducati-multistrada-v4/": {
@@ -436,7 +436,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "bbead7406e7c",
+  "hash": "5e3e5afdf6b2",
   "date": "2026-12-31"
  },
  "/indian/": {
@@ -459,6 +459,10 @@
   "hash": "c473c1ef2947",
   "date": "2026-12-31"
  },
+ "/news/2027-bmw-m-1000-rs-us-price/": {
+  "hash": "f135e1d7da6a",
+  "date": "2026-12-31"
+ },
  "/news/2027-indian-challenger-chieftain-changes/": {
   "hash": "ebc2831c51f1",
   "date": "2026-12-31"
@@ -476,7 +480,7 @@
   "date": "2026-12-31"
  },
  "/news/": {
-  "hash": "2c343538e2b4",
+  "hash": "b0d8344b177d",
   "date": "2026-12-31"
  },
  "/news/us-motorcycle-sales-2026-cruisers/": {
