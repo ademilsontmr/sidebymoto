@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "a38d48e16d4d",
+  "hash": "cede4aa505c7",
   "date": "2026-12-31"
  },
  "/adventure-bikes/": {
@@ -12,11 +12,11 @@
   "date": "2026-12-31"
  },
  "/bikes/bmw-f-900-gs/": {
-  "hash": "f0efc6e0d4c1",
+  "hash": "0a12f996ecee",
   "date": "2026-12-31"
  },
  "/bikes/bmw-r-1300-gs/": {
-  "hash": "d98394a42834",
+  "hash": "e608601ccfb5",
   "date": "2026-12-31"
  },
  "/bikes/bmw-r-1300-rt/": {
@@ -24,15 +24,15 @@
   "date": "2026-12-31"
  },
  "/bikes/bmw-s-1000-rr/": {
-  "hash": "1fdef91f6c46",
+  "hash": "c7691a445357",
   "date": "2026-12-31"
  },
  "/bikes/ducati-monster/": {
-  "hash": "83fbfc3a7637",
+  "hash": "f2d7c3c4f383",
   "date": "2026-12-31"
  },
  "/bikes/ducati-multistrada-v4/": {
-  "hash": "cf21cd97f930",
+  "hash": "b591b6740615",
   "date": "2026-12-31"
  },
  "/bikes/ducati-panigale-v2/": {
@@ -48,19 +48,19 @@
   "date": "2026-12-31"
  },
  "/bikes/harley-davidson-low-rider-s/": {
-  "hash": "52c18d7986ec",
+  "hash": "01352409db18",
   "date": "2026-12-31"
  },
  "/bikes/harley-davidson-nightster/": {
-  "hash": "a812aad2f1a3",
+  "hash": "09a22ea28ebd",
   "date": "2026-12-31"
  },
  "/bikes/harley-davidson-pan-america-1250/": {
-  "hash": "b796e6708d14",
+  "hash": "4c3206892f67",
   "date": "2026-12-31"
  },
  "/bikes/harley-davidson-road-glide/": {
-  "hash": "7bcf0d51cd3f",
+  "hash": "7484d8e78bac",
   "date": "2026-12-31"
  },
  "/bikes/harley-davidson-sportster-s/": {
@@ -68,15 +68,15 @@
   "date": "2026-12-31"
  },
  "/bikes/harley-davidson-street-bob/": {
-  "hash": "2042d236ceab",
+  "hash": "02d783fbf1b1",
   "date": "2026-12-31"
  },
  "/bikes/harley-davidson-street-glide/": {
-  "hash": "23ac9d504971",
+  "hash": "8edfcefffc1c",
   "date": "2026-12-31"
  },
  "/bikes/honda-africa-twin/": {
-  "hash": "a9cfc3e5f82e",
+  "hash": "f3548b8e560d",
   "date": "2026-12-31"
  },
  "/bikes/honda-cb1000-hornet-sp/": {
@@ -84,111 +84,115 @@
   "date": "2026-12-31"
  },
  "/bikes/honda-cb650r/": {
-  "hash": "14144ba6874d",
+  "hash": "487f62b6961a",
   "date": "2026-12-31"
  },
  "/bikes/honda-cbr500r/": {
-  "hash": "6e892a267b04",
+  "hash": "d22b4522e0dc",
   "date": "2026-12-31"
  },
  "/bikes/honda-cbr600rr/": {
-  "hash": "7125806bbba6",
+  "hash": "37a51579de9a",
   "date": "2026-12-31"
  },
  "/bikes/honda-gold-wing/": {
-  "hash": "62da1eeb9d70",
+  "hash": "db4f893b130a",
   "date": "2026-12-31"
  },
  "/bikes/honda-nx500/": {
-  "hash": "95f60d6437f4",
+  "hash": "dc1d7038b31f",
   "date": "2026-12-31"
  },
  "/bikes/honda-rebel-1100/": {
-  "hash": "0613a1071eaa",
+  "hash": "6305bee537d3",
   "date": "2026-12-31"
  },
  "/bikes/honda-rebel-500/": {
-  "hash": "5a541c293383",
+  "hash": "eb1055276b7a",
   "date": "2026-12-31"
  },
  "/bikes/honda-xl750-transalp/": {
-  "hash": "2f25050d2dbd",
+  "hash": "b6b24900f398",
   "date": "2026-12-31"
  },
  "/bikes/": {
-  "hash": "bec247eada3c",
+  "hash": "f2d7d535562a",
   "date": "2026-12-31"
  },
  "/bikes/indian-challenger/": {
-  "hash": "07c87cede54c",
+  "hash": "442568b69254",
   "date": "2026-12-31"
  },
  "/bikes/indian-chief/": {
-  "hash": "220d1bcdaf3a",
+  "hash": "669d628c0244",
   "date": "2026-12-31"
  },
  "/bikes/indian-chieftain/": {
-  "hash": "32be3ec985aa",
+  "hash": "5631ed460403",
   "date": "2026-12-31"
  },
  "/bikes/indian-scout-bobber/": {
-  "hash": "412aea6af18d",
+  "hash": "8b9ede1d393f",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-klr650/": {
-  "hash": "70b7b416e204",
+  "hash": "67f870a621f8",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-ninja-500/": {
-  "hash": "02d83c148485",
+  "hash": "281191416f7f",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-ninja-650/": {
-  "hash": "39d373c00ad9",
+  "hash": "038f3791148d",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-ninja-zx-10r/": {
-  "hash": "b19218b3eb79",
+  "hash": "9a3fc9fd7326",
+  "date": "2026-12-31"
+ },
+ "/bikes/kawasaki-ninja-zx-4rr/": {
+  "hash": "bfbcd2318705",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-ninja-zx-6r/": {
-  "hash": "203e35f18925",
+  "hash": "e0cbad7b56da",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-versys-650/": {
-  "hash": "22bd7bc8f3cf",
+  "hash": "7ab30e02c36d",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-vulcan-s/": {
-  "hash": "9be12c84d323",
+  "hash": "ebb139d78f11",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-z500/": {
-  "hash": "f6537d42b080",
+  "hash": "90a89a4ebdac",
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-z900/": {
-  "hash": "c1cf6114c8c3",
+  "hash": "0e9ad235ad40",
   "date": "2026-12-31"
  },
  "/bikes/ktm-390-adventure/": {
-  "hash": "95cd19735cfd",
+  "hash": "80f9f7e89c8c",
   "date": "2026-12-31"
  },
  "/bikes/ktm-390-duke/": {
-  "hash": "64cd47ea1dda",
+  "hash": "cbfe8c2edba5",
   "date": "2026-12-31"
  },
  "/bikes/ktm-990-duke/": {
-  "hash": "a8d10c1a02d6",
+  "hash": "f6fa0b33b549",
   "date": "2026-12-31"
  },
  "/bikes/royal-enfield-classic-350/": {
-  "hash": "58fac9c9504f",
+  "hash": "c73a783eb880",
   "date": "2026-12-31"
  },
  "/bikes/royal-enfield-himalayan-450/": {
-  "hash": "7bc169f740e4",
+  "hash": "a795345378d0",
   "date": "2026-12-31"
  },
  "/bikes/suzuki-gsx-8r/": {
@@ -196,7 +200,7 @@
   "date": "2026-12-31"
  },
  "/bikes/suzuki-gsx-8s/": {
-  "hash": "5fecfbd58bf0",
+  "hash": "8fd383cfa11c",
   "date": "2026-12-31"
  },
  "/bikes/suzuki-hayabusa/": {
@@ -212,7 +216,7 @@
   "date": "2026-12-31"
  },
  "/bikes/triumph-speed-400/": {
-  "hash": "f06d160e64d7",
+  "hash": "6886345b98d8",
   "date": "2026-12-31"
  },
  "/bikes/triumph-street-triple/": {
@@ -228,15 +232,15 @@
   "date": "2026-12-31"
  },
  "/bikes/yamaha-mt-07/": {
-  "hash": "9d0b92bb9fdf",
+  "hash": "0ae9f78167bb",
   "date": "2026-12-31"
  },
  "/bikes/yamaha-mt-09/": {
-  "hash": "43d63071964a",
+  "hash": "588ad29dab52",
   "date": "2026-12-31"
  },
  "/bikes/yamaha-tenere-700/": {
-  "hash": "f5496c0fe6dd",
+  "hash": "cdd36e86b02b",
   "date": "2026-12-31"
  },
  "/bikes/yamaha-tracer-9/": {
@@ -244,15 +248,15 @@
   "date": "2026-12-31"
  },
  "/bikes/yamaha-yzf-r3/": {
-  "hash": "d642eadd5ee1",
+  "hash": "9dff61a0e250",
   "date": "2026-12-31"
  },
  "/bikes/yamaha-yzf-r7/": {
-  "hash": "7f84f44a606d",
+  "hash": "4c960633615c",
   "date": "2026-12-31"
  },
  "/bikes/yamaha-yzf-r9/": {
-  "hash": "b3f52a99d86f",
+  "hash": "b4f3a26aa9b0",
   "date": "2026-12-31"
  },
  "/bmw/": {
@@ -288,7 +292,7 @@
   "date": "2026-12-31"
  },
  "/compare/honda-cbr600rr-vs-kawasaki-ninja-zx-6r/": {
-  "hash": "63c65f13991b",
+  "hash": "c02fd81f13b4",
   "date": "2026-12-31"
  },
  "/compare/honda-gold-wing-vs-harley-davidson-road-glide/": {
@@ -308,7 +312,7 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "2c25e25eba8a",
+  "hash": "143b05ddd229",
   "date": "2026-12-31"
  },
  "/compare/indian-chieftain-vs-indian-challenger/": {
@@ -324,19 +328,27 @@
   "date": "2026-12-31"
  },
  "/compare/kawasaki-ninja-500-vs-honda-cbr500r/": {
-  "hash": "654c10d0deca",
+  "hash": "4c2a5a5dece2",
   "date": "2026-12-31"
  },
  "/compare/kawasaki-ninja-500-vs-yamaha-yzf-r3/": {
-  "hash": "5d406c8a00a3",
+  "hash": "f7d6f7054e7a",
   "date": "2026-12-31"
  },
  "/compare/kawasaki-ninja-zx-10r-vs-bmw-s-1000-rr/": {
-  "hash": "7c830bcd0ce4",
+  "hash": "84380eb6b702",
+  "date": "2026-12-31"
+ },
+ "/compare/kawasaki-ninja-zx-4rr-vs-kawasaki-ninja-zx-6r/": {
+  "hash": "ff061674d3e0",
+  "date": "2026-12-31"
+ },
+ "/compare/kawasaki-ninja-zx-4rr-vs-yamaha-yzf-r7/": {
+  "hash": "09b534ff5753",
   "date": "2026-12-31"
  },
  "/compare/kawasaki-ninja-zx-6r-vs-yamaha-yzf-r9/": {
-  "hash": "a9455a74b326",
+  "hash": "6cb72282ae89",
   "date": "2026-12-31"
  },
  "/compare/kawasaki-z500-vs-ktm-390-duke/": {
@@ -368,7 +380,7 @@
   "date": "2026-12-31"
  },
  "/compare/yamaha-yzf-r7-vs-kawasaki-ninja-650/": {
-  "hash": "b06e1c70829e",
+  "hash": "4a88baaf2188",
   "date": "2026-12-31"
  },
  "/contact/": {
@@ -424,7 +436,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "bd528ac7fcff",
+  "hash": "bbead7406e7c",
   "date": "2026-12-31"
  },
  "/indian/": {
@@ -432,7 +444,7 @@
   "date": "2026-12-31"
  },
  "/kawasaki/": {
-  "hash": "c0f778031d7c",
+  "hash": "6c42d74162e4",
   "date": "2026-12-31"
  },
  "/ktm/": {
@@ -480,7 +492,7 @@
   "date": "2026-12-31"
  },
  "/sport-bikes/": {
-  "hash": "afb7204a72f9",
+  "hash": "c1b895579686",
   "date": "2026-12-31"
  },
  "/suzuki/": {
@@ -500,7 +512,7 @@
   "date": "2026-12-31"
  },
  "/yamaha/": {
-  "hash": "d1d4e04b5ef4",
+  "hash": "89e8414c4b50",
   "date": "2026-12-31"
  }
 }

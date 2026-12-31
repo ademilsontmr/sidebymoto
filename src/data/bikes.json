@@ -3456,5 +3456,62 @@
    0.938,
    1.778
   ]
+ },
+ {
+  "id": "kawasaki-ninja-zx-4rr",
+  "make": "Kawasaki",
+  "model": "Ninja ZX-4RR",
+  "year": 2027,
+  "version": "ABS",
+  "group": "Sport bikes",
+  "power": "gas",
+  "msrp": 9999,
+  "destination": 650,
+  "engine": "399cc liquid-cooled inline four",
+  "cc": 399,
+  "cylinders": 4,
+  "cooling": "Liquid",
+  "hp": 56,
+  "hpFrom": null,
+  "torque": 26.5,
+  "transmission": "6-speed",
+  "finalDrive": "Chain",
+  "seatHeight": 31.5,
+  "weight": 414.5,
+  "weightKind": "ready to ride",
+  "fuelCapacity": 4,
+  "mpg": null,
+  "mpgFrom": null,
+  "wheelbase": 54.3,
+  "groundClearance": 5.3,
+  "frontTravel": 4.7,
+  "rearTravel": 4.9,
+  "frontTire": "120/70-17",
+  "rearTire": "160/60-17",
+  "frontBrake": "Dual 290mm discs",
+  "abs": "standard",
+  "tractionControl": "standard",
+  "cruise": null,
+  "quickshifter": "standard",
+  "display": "4.3-inch TFT",
+  "warranty": "1 yr",
+  "notes": [
+   "The ZX-4R ABS starts at $9,299, and its list of rider aids has no quick shifter.",
+   "The quick shifter works for upshifts and downshifts."
+  ],
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10136/6c7e9701-d31f-41dc-8553-b2f67f58fb76.webp?w=1400",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "specs": "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "power": "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs"
+  },
+  "photoBox": [
+   0.113,
+   0.173,
+   0.885,
+   0.831,
+   1.504
+  ]
  }
 ]

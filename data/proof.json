@@ -4764,5 +4764,59 @@
    "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
    "spring preload adjustability/4.2 in Front Tire 120/70 ZR17 Rear Tire 190/55 ZR17"
   ]
+ },
+ "kawasaki-ninja-zx-4rr": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Base MSRP $9,999 ‡ Destination Charge $650"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Base MSRP $9,999 ‡ Destination Charge $650"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "4-stroke, in-line 4-cylinder, DOHC, 16-valve, liquid-cooled Displacement 399cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "4-stroke, in-line 4-cylinder, DOHC, 16-valve, liquid-cooled Displacement 399cc"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Maximum Horsepower 56.0 hp¹ @ 11,500 rpm Maximum Torque 26.5 lb-ft @ 11,000 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Maximum Horsepower 56.0 hp¹ @ 11,500 rpm Maximum Torque 26.5 lb-ft @ 11,000 rpm"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Ground Clearance 5.3 in Seat Height 31.5 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Curb Weight 414.5 lb* Fuel Capacity 4.0 gal Wheelbase 54.3 in"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Curb Weight 414.5 lb* Fuel Capacity 4.0 gal Wheelbase 54.3 in"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Curb Weight 414.5 lb* Fuel Capacity 4.0 gal Wheelbase 54.3 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "Ground Clearance 5.3 in Seat Height 31.5 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "spring preload adjustability/4.7 in Rear Suspension"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "adjustable compression, rebound and spring preload/4.9 in"
+  ]
  }
 }

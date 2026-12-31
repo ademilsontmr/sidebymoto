@@ -15,5 +15,23 @@
    "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
    "https://www.motorcycle.com/specs/kawasaki/sport/2027/ninja-zx-10r/base/detail.html"
   ]
+ },
+ {
+  "t": "2026-12-31T17:16:32.323Z",
+  "date": "2026-12-31",
+  "kind": "bike",
+  "path": "/bikes/kawasaki-ninja-zx-4rr/",
+  "title": "2027 Kawasaki Ninja ZX-4RR",
+  "new": true,
+  "changed": true,
+  "facts": 13,
+  "what": [
+   "ABS, comparada com Yamaha YZF-R7 e Kawasaki Ninja ZX-6R"
+  ],
+  "sources": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
+   "https://www.motorcycle.com/specs/kawasaki/sport/2027/ninja-zx-4rr/abs/detail.html",
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4r-abs"
+  ]
  }
 ]
