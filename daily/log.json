@@ -73,5 +73,28 @@
    "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r/2027-ninja-zx-10r",
    "https://www.motorcycle.com/specs/honda/cruiser/2026/rebel-500/base/detail.html"
   ]
+ },
+ {
+  "t": "2026-12-31T17:31:42.890Z",
+  "date": "2026-12-31",
+  "kind": "fix",
+  "path": "/bikes/honda-cbr600rr/",
+  "title": "2026 Honda CBR600RR",
+  "new": false,
+  "changed": true,
+  "facts": 12,
+  "what": [
+   "A página agora avisa que os 113 hp vêm da Webbikeworld, que os atribui à Honda; a ficha oficial americana não traz potência",
+   "hpFrom: vazio → Webbikeworld, which calls it Honda's claim; Honda's US spec sheet lists none"
+  ],
+  "open": [
+   "destination"
+  ],
+  "sources": [
+   "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-honda-cbr600rr",
+   "https://www.webbikeworld.com/honda-cbr600rr/",
+   "https://hondanews.com/en-US/powersports/releases/2026-honda-cbr600rr-specifications"
+  ]
  }
 ]

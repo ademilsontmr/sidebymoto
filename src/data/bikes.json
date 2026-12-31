@@ -356,7 +356,7 @@
   "cylinders": 4,
   "cooling": "Liquid",
   "hp": 113,
-  "hpFrom": null,
+  "hpFrom": "Webbikeworld, which calls it Honda's claim; Honda's US spec sheet lists none",
   "torque": 48.7,
   "transmission": "6-speed",
   "finalDrive": "Chain",
@@ -387,7 +387,7 @@
   "photoYear": 2026,
   "sources": {
    "price": "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
-   "specs": "https://www.motorcycle.com/specs/honda/sport/2026/cbr600rr/base/detail.html",
+   "specs": "https://hondanews.com/en-US/powersports/releases/2026-honda-cbr600rr-specifications",
    "power": "https://www.webbikeworld.com/honda-cbr600rr/"
   },
   "photoBox": [
