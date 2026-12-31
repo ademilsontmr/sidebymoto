@@ -1,0 +1,37 @@
+# Every Monday: brings the recalls of every bike up to date from the government (NHTSA).
+# If the service fails nothing is written and the run turns red. The pages keep the last list and its date.
+name: Recalls
+on:
+  schedule:
+    - cron: "10 7 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: recalls
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Read the sources
+        id: read
+        continue-on-error: true
+        run: node scripts/recalls.mjs
+      - name: Build, test and publish
+        run: |
+          if git diff --quiet -- src/data/recalls.json; then echo "Nothing changed"; exit 0; fi
+          npm run -s build
+          npm test
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Recalls: checked this week" -- src/data/recalls.json
+          git pull -q --rebase origin main && git push origin HEAD:main
+      - name: Say so when a source failed
+        if: steps.read.outcome == 'failure'
+        run: exit 1
