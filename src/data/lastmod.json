@@ -388,7 +388,7 @@
   "date": "2026-12-31"
  },
  "/cruisers/": {
-  "hash": "4c5ea153d89e",
+  "hash": "b7296aef7e0e",
   "date": "2026-12-31"
  },
  "/disclaimer/": {
@@ -408,7 +408,7 @@
   "date": "2026-12-31"
  },
  "/guides/": {
-  "hash": "56a0f7bb7e0c",
+  "hash": "753891ff4c50",
   "date": "2026-12-31"
  },
  "/guides/motorcycle-abs/": {
@@ -425,6 +425,10 @@
  },
  "/guides/what-a-new-motorcycle-really-costs/": {
   "hash": "532b9f3236db",
+  "date": "2026-12-31"
+ },
+ "/guides/when-to-replace-motorcycle-tires/": {
+  "hash": "abdfd5e9172b",
   "date": "2026-12-31"
  },
  "/harley-davidson/": {
@@ -496,7 +500,7 @@
   "date": "2026-12-31"
  },
  "/sport-bikes/": {
-  "hash": "c1b895579686",
+  "hash": "bc30040fead6",
   "date": "2026-12-31"
  },
  "/suzuki/": {
