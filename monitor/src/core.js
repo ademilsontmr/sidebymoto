@@ -1,7 +1,7 @@
 // Decisions of the monitor, free of Cloudflare specifics so they can be tested anywhere (monitor/monitor.test.mjs).
 const MIN = 6e4, H = 60 * MIN;
 export const KEEP = 60;
-export const HOUR = 12; // New York, as in the scheduled task: the first publication; the others come one hour apart
+export const HOUR = 6; // New York, as in the scheduled task: the first publication; the others come one hour apart
 export const LATE = 90 * MIN; // writing, checks and publishing take less than this
 /** The publications of a day, in the order of their hours (scripts/daily.mjs). */
 export const PLAN = [['bike', 'Moto nova 1'], ['bike', 'Moto nova 2'], ['news', 'Notícia'], ['guide', 'Guia'], ['fix', 'Correção']];

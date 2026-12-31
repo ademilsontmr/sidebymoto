@@ -5,11 +5,11 @@ import { converts, maker, photoHost } from '../scripts/sources.mjs';
 
 test('each hour has its job, and the last run makes up for one that failed', () => {
   const d = '2027-01-05', x = (kind) => ({ date: d, kind });
-  assert.equal(plan([], d, '12').job, 'bike');
-  assert.equal(plan([x('bike')], d, '13').job, 'bike');
-  assert.equal(plan([x('bike'), x('bike')], d, '13').job, null);
-  assert.equal(plan([x('bike'), x('bike'), x('guide'), x('fix')], d, '17').job, 'news');
-  assert.equal(plan(PLAN.map(([, k]) => x(k)), d, '17').job, null);
+  assert.equal(plan([], d, '06').job, 'bike');
+  assert.equal(plan([x('bike')], d, '07').job, 'bike');
+  assert.equal(plan([x('bike'), x('bike')], d, '07').job, null);
+  assert.equal(plan([x('bike'), x('bike'), x('guide'), x('fix')], d, '11').job, 'news');
+  assert.equal(plan(PLAN.map(([, k]) => x(k)), d, '11').job, null);
 });
 test('a metric figure proves only its own field and only the right value', () => {
   assert.ok(converts('hp', 72, '54 kW', 'Maximum power 54.0 kW @ 8,750 rpm') === false); // written as 54.0, so from must say 54.0

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { registerHooks } from 'node:module';
 import { readFileSync, readdirSync } from 'node:fs';
+import { strange } from '../scripts/pair-numbers.mjs';
 registerHooks({ load: (url, ctx, next) => (url.endsWith('.json') ? { format: 'json', source: readFileSync(new URL(url)), shortCircuit: true } : next(url, ctx)) });
 const { bikes, byId, pairs, HERO } = await import('../src/lib/data.ts');
 const { LOGOS, SECTIONS, tableHtml, winners } = await import('../src/lib/specs.ts');
@@ -9,19 +10,8 @@ const { FILTERS, counts, matches } = await import('../src/lib/find.ts');
 const { faq } = await import('../src/lib/faq.ts');
 const { match, wordsOf } = await import('../src/lib/words.ts');
 const row = (k) => SECTIONS.flatMap((s) => s.rows).find((r) => r.key === k), bike = (o) => ({ id: 'x', make: 'M', model: 'X', year: 2026, version: 'V', weightKind: 'ready to ride', ...o });
-const nums = (t) => (t.match(/\d[\d,]*(\.\d+)?/g) ?? []).map((x) => +x.replace(/,/g, ''));
 test('every number in a comparison comes from the records of its two bikes', () => {
-  const bad = [];
-  for (const p of pairs) {
-    const two = [byId(p.a), byId(p.b)], ok = new Set(two.flatMap((c) => nums(JSON.stringify({ ...c, photo: '', sources: '', photoBox: '' }))));
-    for (const k of Object.keys(two[0])) if (typeof two[0][k] === 'number' && typeof two[1][k] === 'number') ok.add(+Math.abs(two[0][k] - two[1][k]).toFixed(1));
-    // The gap between two prices of the records, such as two versions with ABS, and what a note of the same brand says.
-    const big = [...ok].filter((n) => n > 4000); for (const x of big) for (const y of big) ok.add(Math.abs(x - y));
-    for (const c of bikes) if (two.some((x) => x.make === c.make)) nums(c.notes.join(' ')).forEach((n) => ok.add(n));
-    const t = [p.summary, ...p.pickA, ...p.pickB, ...p.text.flat()].join(' ').replace(/(under|a little over) \$?[\d,]+/g, '').replace(/MT-\d+|R\d\b|E-Clutch|ZX-6R|Z\d+|[A-Z]+\d+\w*|\b(390|990|400|500|650|1100|350|450|117|112|900|1300|1250|600s)\b/g, '');
-    for (const n of nums(t)) if (!ok.has(n) && n > 4) bad.push(`${p.a} vs ${p.b}: ${n}`);
-  }
-  assert.deepEqual(bad, []);
+  assert.deepEqual(pairs.flatMap((p) => strange(p, bikes).map((n) => `${p.a} vs ${p.b}: ${n}`)), []);
 });
 test('a weight without fuel is never ranked against a full one', () => { assert.deepEqual(winners(row('weight'), [bike({ weight: 400 }), bike({ weight: 380, weightKind: 'no fuel' })]), []); assert.deepEqual(winners(row('weight'), [bike({ weight: 400 }), bike({ weight: 380 })]), [1]); });
 test('a seat height never wins', () => assert.deepEqual(winners(row('seatHeight'), [bike({ seatHeight: 30 }), bike({ seatHeight: 34 })]), []));

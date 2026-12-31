@@ -8,17 +8,17 @@ const item = (t, kind = 'bike', o = {}) => ({ t, kind, path: '/bikes/a/', title:
 const status = (o = {}) => ({ built: '2027-01-05T11:00:00Z', sections: { motos: 50, comparacoes: 24, news: 5, guias: 6 }, events: [{ t: '2027-01-05T11:30:00Z', new: true, n: 1, pages: [['/bikes/a/', '<b>A</b>']] }], diario: [], ...o });
 const memory = () => { const kv = { state: null, get: async () => kv.state, put: async (_, v) => { kv.state = JSON.parse(v); } }; return kv; };
 const site = (o = {}) => async (u) => o.down ? new Response('x', { status: 500 }) : u.includes('status.json') ? Response.json(status(o)) : new Response(u.endsWith('.xml') ? '<urlset>' : 'SideByMoto');
-test('hours of New York in both seasons', () => { assert.equal(start(T('2027-01-05T21:00:00Z')), T('2027-01-05T17:00:00Z')); assert.equal(start(T('2027-07-01T21:00:00Z')), T('2027-07-01T16:00:00Z')); assert.equal(day(T('2027-01-05T02:30:00Z')), '2027-01-04'); });
+test('hours of New York in both seasons', () => { assert.equal(start(T('2027-01-05T15:00:00Z')), T('2027-01-05T11:00:00Z')); assert.equal(start(T('2027-07-01T15:00:00Z')), T('2027-07-01T10:00:00Z')); assert.equal(day(T('2027-01-05T02:30:00Z')), '2027-01-04'); });
 test('state of the five publications', () => {
   const s = (t, d = []) => today(d, T(t)).map((x) => x.state).join();
-  assert.equal(s('2027-01-05T16:00:00Z'), 'waiting,waiting,waiting,waiting,waiting');
-  assert.equal(s('2027-01-05T18:10:00Z', [item('2027-01-05T17:20:00Z')]), 'published,writing,waiting,waiting,waiting');
-  assert.equal(s('2027-01-05T23:30:00Z', ['bike', 'bike', 'guide', 'fix'].map((k) => item('2027-01-05T21:30:00Z', k))), 'published,published,late,published,published');
-  assert.equal(nextRun(T('2027-01-05T21:10:00Z')), T('2027-01-06T17:00:00Z'));
+  assert.equal(s('2027-01-05T10:00:00Z'), 'waiting,waiting,waiting,waiting,waiting');
+  assert.equal(s('2027-01-05T12:10:00Z', [item('2027-01-05T11:20:00Z')]), 'published,writing,waiting,waiting,waiting');
+  assert.equal(s('2027-01-05T17:30:00Z', ['bike', 'bike', 'guide', 'fix'].map((k) => item('2027-01-05T15:30:00Z', k))), 'published,published,late,published,published');
+  assert.equal(nextRun(T('2027-01-05T15:10:00Z')), T('2027-01-06T11:00:00Z'));
 });
 test('a check records errors', async () => { const kv = memory(); assert.ok((await run({ kv, site: 'https://x.test', fetcher: site({ down: true }) })).log.errors.length >= 3); assert.equal((await run({ kv, site: 'https://x.test', fetcher: site() })).log.errors.length, 0); assert.equal(kv.state.runs.length, 2); });
 test('the panel escapes text and works without data', () => {
-  const base = { t: T('2027-01-05T22:00:00Z'), site: 'https://x.test' }, d = [item('2027-01-05T21:20:00Z', 'fix'), item('2027-01-05T18:20:00Z'), item('2027-01-05T17:20:00Z')];
+  const base = { t: T('2027-01-05T16:00:00Z'), site: 'https://x.test' }, d = [item('2027-01-05T15:20:00Z', 'fix'), item('2027-01-05T12:20:00Z'), item('2027-01-05T11:20:00Z')];
   const html = panel({ ...base, S: { runs: [{ t: base.t - 6e5, kind: 'hora', errors: [], action: 'Site no ar' }] }, status: status({ diario: d }) });
   assert.ok(!html.includes('<b>A</b>') && !html.includes('<i>2') && html.includes('3 de 5') && html.includes('>63<'));
   assert.ok(panel({ ...base, S: { runs: [] }, status: null, error: 'HTTP 500' }).includes('Não consegui ler o site'));

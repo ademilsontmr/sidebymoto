@@ -7,13 +7,14 @@
 //   register           puts them into the site and writes daily/log.json
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
+import { strange } from './pair-numbers.mjs';
 import { box } from './photo-box.mjs';
 import { converts, maker, official, open, photoHost, plain } from './sources.mjs';
 
 const root = new URL('..', import.meta.url).pathname, at = (f) => root + f;
 const json = (f) => JSON.parse(readFileSync(at(f), 'utf8')), save = (f, v) => writeFileSync(at(f), JSON.stringify(v, null, 1) + '\n');
 const NY = (o) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York', ...o }).format(process.env.NOW ? new Date(process.env.NOW) : new Date());
-export const PLAN = [['12', 'bike'], ['13', 'bike'], ['14', 'news'], ['15', 'guide'], ['16', 'fix']];
+export const PLAN = [['06', 'bike'], ['07', 'bike'], ['08', 'news'], ['09', 'guide'], ['10', 'fix']];
 const GROUPS = ['Sport bikes', 'Naked bikes', 'Cruisers', 'Adventure bikes', 'Touring bikes'];
 const NUMBERS = ['msrp', 'destination', 'cc', 'cylinders', 'hp', 'torque', 'seatHeight', 'weight', 'fuelCapacity', 'mpg', 'wheelbase', 'groundClearance', 'frontTravel', 'rearTravel'];
 const OFFERED = ['abs', 'tractionControl', 'cruise', 'quickshifter'], WORDS = ['version', 'engine', 'cooling', 'hpFrom', 'transmission', 'finalDrive', 'mpgFrom', 'frontTire', 'rearTire', 'frontBrake', 'display', 'warranty'];
@@ -149,6 +150,7 @@ function checkPair(p, S, bikes, bad, others, texts = [], was = null) {
   for (const k of NUMBERS) if (a[k] != null && b[k] != null) known.add(String(+Math.abs(a[k] - b[k]).toFixed(1)));
   known.add(String(Math.abs(a.msrp + (a.destination ?? NaN) - b.msrp - b.destination)));
   for (const n of missing(t, known)) bad.push(`${name}: ${n} is not in the records of the two bikes`);
+  for (const n of strange(p, bikes)) bad.push(`${name}: the test of the site refuses ${n}, because no record of the two bikes has it. Say it with the numbers of the records`);
   if (words(t).length < Math.min(130, was ? words(pairText(was)).length * 0.9 : 130)) bad.push(`${name}: too short`);
   style(name, t, bad); original(name, t, others, texts, bad);
 }
