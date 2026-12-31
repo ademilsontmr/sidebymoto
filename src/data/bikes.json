@@ -826,7 +826,7 @@
    "The SE ABS version is sold as a separate, dearer trim.",
    "ABS is included in the $5,899 price."
   ],
-  "photo": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/10109/56899cf9-4d88-4cb1-8d2e-5160dfb8c294.png?w=800&format=webp",
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10109/56899cf9-4d88-4cb1-8d2e-5160dfb8c294.png?w=1400&format=webp",
   "photoYear": 2027,
   "sources": {
    "price": "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-500/2027-ninja-500-abs",
@@ -835,10 +835,10 @@
   },
   "photoBox": [
    0.138,
-   0.054,
+   0.053,
    0.865,
-   0.946,
-   1.786
+   0.947,
+   1.778
   ]
  },
  {
@@ -883,7 +883,7 @@
    "The base price depends on the color: $8,099 for the cheapest and $8,299 for the others.",
    "A quick shifter is available as an accessory."
   ],
-  "photo": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/10111/c04e7cb6-421e-41c5-907e-042707cd1a0c.png?w=800&format=webp",
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10111/c04e7cb6-421e-41c5-907e-042707cd1a0c.png?w=1400&format=webp",
   "photoYear": 2027,
   "sources": {
    "price": "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650/2027-ninja-650-abs",
@@ -895,7 +895,7 @@
    0.076,
    0.873,
    0.938,
-   1.786
+   1.778
   ]
  },
  {
@@ -940,7 +940,7 @@
    "The ABS version costs $12,599, which is $1,000 more.",
    "The quick shifter works for upshifts only."
   ],
-  "photo": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/10039/5f6996cc-67c8-411d-a48b-9ef2ace1309a.png?w=800&format=webp",
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10039/5f6996cc-67c8-411d-a48b-9ef2ace1309a.png?w=1400&format=webp",
   "photoYear": 2027,
   "sources": {
    "price": "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r",
@@ -948,11 +948,11 @@
    "power": "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r/2027-ninja-zx-6r"
   },
   "photoBox": [
-   0.13,
-   0.103,
+   0.133,
+   0.102,
    0.87,
    0.938,
-   1.786
+   1.778
   ]
  },
  {
@@ -997,7 +997,7 @@
    "ABS is included in the base price.",
    "A Z500 SE ABS is sold as a separate trim."
   ],
-  "photo": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/10115/97b5e451-6cc5-4702-9f96-50c06dbc6f6f.png?w=800&format=webp",
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10115/97b5e451-6cc5-4702-9f96-50c06dbc6f6f.png?w=1400&format=webp",
   "photoYear": 2027,
   "sources": {
    "price": "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z500/2027-z500-abs",
@@ -1008,8 +1008,8 @@
    0.16,
    0.049,
    0.843,
-   0.946,
-   1.786
+   0.947,
+   1.778
   ]
  },
  {
@@ -1054,7 +1054,7 @@
    "The base price depends on the color: $10,199 or $10,399.",
    "Cruise control, a quick shifter and lean-sensitive rider aids are included."
   ],
-  "photo": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/10119/a23a94b9-eb94-465f-9bc4-4c343a6b9c65.png?w=800&format=webp",
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10119/a23a94b9-eb94-465f-9bc4-4c343a6b9c65.png?w=1400&format=webp",
   "photoYear": 2027,
   "sources": {
    "price": "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900/2027-z900-abs",
@@ -1066,7 +1066,7 @@
    0.049,
    0.843,
    0.938,
-   1.786
+   1.778
   ]
  },
  {
@@ -1111,7 +1111,7 @@
    "The base price depends on the color: $8,099 or $8,299.",
    "A Vulcan S Cafe ABS is sold as a separate trim."
   ],
-  "photo": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/10132/513bc614-4720-4e71-8974-6783c0eef9e2.png?w=800&format=webp",
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10132/513bc614-4720-4e71-8974-6783c0eef9e2.png?w=1400&format=webp",
   "photoYear": 2027,
   "sources": {
    "price": "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s/2027-vulcan-s-abs",
@@ -1120,10 +1120,10 @@
   },
   "photoBox": [
    0.138,
-   0.054,
+   0.053,
    0.865,
    0.951,
-   1.786
+   1.778
   ]
  },
  {
@@ -1168,7 +1168,7 @@
    "For 2027 the model page links only to the LT version, which comes with hard saddlebags and hand guards.",
    "The saddlebags and hand guards add about 20 lb to the listed 483 lb."
   ],
-  "photo": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/10124/4a3c6bdb-d300-433c-b785-a55fe370a422.png?w=800&format=webp",
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10124/4a3c6bdb-d300-433c-b785-a55fe370a422.png?w=1400&format=webp",
   "photoYear": 2027,
   "sources": {
    "price": "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650/2027-versys-650-lt-abs",
@@ -1177,10 +1177,10 @@
   },
   "photoBox": [
    0.16,
-   0.049,
+   0.053,
    0.843,
-   0.946,
-   1.786
+   0.947,
+   1.778
   ]
  },
  {
@@ -1225,7 +1225,7 @@
    "The ABS version costs $7,299, which is $300 more.",
    "The KLR650 S and the KLR650 Adventure ABS are sold as separate trims."
   ],
-  "photo": "https://kawasaki-global-admin.com/ContentStorage/KMC/Products/9760/03d2d2d2-f247-4443-b0f0-c46e7e085931.png?w=800&format=webp",
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/9760/03d2d2d2-f247-4443-b0f0-c46e7e085931.png?w=1400&format=webp",
   "photoYear": 2027,
   "sources": {
    "price": "https://www.kawasaki.com/en-us/motorcycle/klr/dual-sport/klr650/2027-klr650",
@@ -1236,8 +1236,8 @@
    0.168,
    0.049,
    0.833,
-   0.946,
-   1.786
+   0.947,
+   1.778
   ]
  },
  {
@@ -2507,7 +2507,7 @@
   "mpg": null,
   "mpgFrom": null,
   "groundClearance": null,
-  "photo": "https://www.bmwmotorcycles.com/content/dam/bmwmotorradnsc/common/images/models/sport/s1000rr/2027/softconfigurator/nsc-s1000rr-P0ND2-softconfigurator.jpg.asset.1781167587511.jpg",
+  "photo": "https://content.presspage.com/uploads/3243/c74d6286-05b1-4b8f-b4c7-d6b1cd714306/1920_P90646339_highRes_bmw-s-1000-rr-editio.jpg?10000",
   "photoYear": 2027,
   "power": "gas",
   "abs": "standard",
@@ -2517,11 +2517,11 @@
    "power": "https://www.bmwmotorcycles.com/en/models/sport/s1000rr/technicaldata.html"
   },
   "photoBox": [
-   0.247,
-   0.217,
-   0.75,
-   0.863,
-   2.286
+   0.22,
+   0.178,
+   0.785,
+   0.751,
+   1.778
   ]
  },
  {
@@ -2565,8 +2565,8 @@
   "mpg": null,
   "mpgFrom": null,
   "groundClearance": null,
-  "photo": "https://www.bmwmotorcycles.com/content/dam/bmwmotorradnsc/common/images/models/adventure/r1300gs/2026/softconfigurator/nsc-r1300gs-P0NA5-softconfigurator.jpg.asset.1750942784421.jpg",
-  "photoYear": 2026,
+  "photo": "https://content.presspage.com/uploads/3228/bec43709-c5ed-4ecb-90c2-391a28101bd0/1920_P90521463_highRes_the-new-bmw-r-1300-g.jpg?10000",
+  "photoYear": 2024,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -2575,11 +2575,11 @@
    "power": "https://www.bmwmotorcycles.com/en/models/adventure/r1300gs/technicaldata.html"
   },
   "photoBox": [
-   0.233,
-   0.091,
-   0.767,
-   0.88,
-   2.286
+   0.207,
+   0.129,
+   0.838,
+   0.84,
+   1.778
   ]
  },
  {
@@ -2681,8 +2681,8 @@
   "mpg": null,
   "mpgFrom": null,
   "groundClearance": null,
-  "photo": "https://www.bmwmotorcycles.com/content/dam/bmwmotorradnsc/common/images/models/tour/r1300rt/2027/softconfigurator/nsc-r1300rt-P0ND2-softconfigurator.jpg.asset.1779350472949.jpg",
-  "photoYear": 2027,
+  "photo": "https://content.presspage.com/uploads/3228/c1bc41c1-120c-4dc7-bd86-7eac81dcd8e4/1920_P90596301_highRes_the-new-bmw-r-1300-r.jpg?10000",
+  "photoYear": 2026,
   "power": "gas",
   "abs": "standard",
   "sources": {
@@ -2691,11 +2691,11 @@
    "power": "https://www.bmwmotorcycles.com/en/models/tour/r1300rt/technicaldata.html"
   },
   "photoBox": [
-   0.235,
-   0.223,
-   0.762,
-   0.891,
-   2.286
+   0.193,
+   0.244,
+   0.82,
+   0.84,
+   1.778
   ]
  },
  {
