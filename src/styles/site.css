@@ -232,3 +232,8 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 @media(min-width:48rem){.pick{inset:auto;height:auto;border:1px solid var(--line);border-radius:16px;box-shadow:var(--lift)}.pick::backdrop{background:#0b2d5b1f}.pick-makes{padding-inline:.25rem}.pick-go{display:grid;place-items:center;width:2rem;height:2.75rem;flex:none;border:0;background:none;color:var(--navy);cursor:pointer}.pick-go svg{width:1.1rem}}
 /* A wide table in an article scrolls inside itself on a phone, so the page never does. */
 @media(max-width:47.99rem){.article table{display:block;overflow-x:auto}.article th,.article td{padding:.6rem .55rem}}
+/* Before the script starts: the places keep their size and show nothing that would change. */
+.wait .slot .face,.wait .slot select,.wait #full,.wait #send,.wait #result{visibility:hidden}
+/* A long name takes more lines: "Samsung G..." could be any of them. Both sides keep the same height. */
+.duel .pickb span,.slot .pickb span{white-space:normal;line-height:1.2}
+@media(max-width:47.99rem){.duel .pickb,.slot .pickb,.duel select,.slot select{min-height:4rem;padding-top:.3rem;padding-bottom:.3rem;font-size:.93rem;line-height:1.2}.duel dl{grid-template-columns:minmax(0,1fr)}.duel dl div{gap:.25rem;padding-inline:.3rem}.duel dt{font-size:.8rem}.duel dd{font-size:.9rem;letter-spacing:-.01em;white-space:normal;text-align:right}}
