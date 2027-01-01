@@ -41,7 +41,7 @@ const title = `${c.year} ${name(c)}: Price, Seat Height and Specs`;
   {rivals.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="grid rail">{rivals.slice(0, 6).map((r) => <PairCard two={[c, r]} />)}</div></section>}
   {family.length > 0 && <section class="block"><div class="sec-h"><h2>More {c.make} motorcycles</h2><a href={`/${makeSlug(c.make)}/`}>All {c.make}</a></div><div class="bikes same-make">{family.map((x) => <BikeCard c={x} />)}</div></section>}
   {recallsOf(c.id) && <section class="block" id="recalls"><h2>{c.model} recalls</h2><Recalls bike={c} /></section>}
-  <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
+  <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} target="_blank" rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
   </div>
   <Reads bikes={[c]} />
 <script>
