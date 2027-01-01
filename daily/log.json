@@ -114,5 +114,23 @@
    "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2026-z650-s-abs",
    "https://www.motorcycle.com/specs/kawasaki/standard/2027/z650/s-abs/detail.html"
   ]
+ },
+ {
+  "t": "2027-01-01T12:07:31.665Z",
+  "date": "2027-01-01",
+  "kind": "bike",
+  "path": "/bikes/kawasaki-eliminator/",
+  "title": "2027 Kawasaki Eliminator",
+  "new": true,
+  "changed": true,
+  "facts": 13,
+  "what": [
+   "ABS, comparada com Honda Rebel 500"
+  ],
+  "sources": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/cruiser/eliminator-500",
+   "https://www.motorcycle.com/specs/kawasaki/cruiser/2027/eliminator/500-abs/detail.html"
+  ]
  }
 ]

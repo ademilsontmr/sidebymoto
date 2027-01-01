@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "05fc7ae7173b",
+  "hash": "d238ed7c8329",
   "date": "2027-01-01"
  },
  "/adventure-bikes/": {
@@ -108,15 +108,15 @@
   "date": "2026-12-31"
  },
  "/bikes/honda-rebel-500/": {
-  "hash": "cde7ff60dfb8",
-  "date": "2026-12-31"
+  "hash": "8363acc7f950",
+  "date": "2027-01-01"
  },
  "/bikes/honda-xl750-transalp/": {
   "hash": "4bb8a3bc6aa0",
   "date": "2026-12-31"
  },
  "/bikes/": {
-  "hash": "a6d1864cf789",
+  "hash": "a56b6e424dfe",
   "date": "2027-01-01"
  },
  "/bikes/indian-challenger/": {
@@ -135,8 +135,12 @@
   "hash": "7c42038a9b59",
   "date": "2026-12-31"
  },
+ "/bikes/kawasaki-eliminator/": {
+  "hash": "374e2720a22f",
+  "date": "2027-01-01"
+ },
  "/bikes/kawasaki-klr650/": {
-  "hash": "783278968277",
+  "hash": "26020e60358b",
   "date": "2027-01-01"
  },
  "/bikes/kawasaki-ninja-500/": {
@@ -164,7 +168,7 @@
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-vulcan-s/": {
-  "hash": "cbdcb4189643",
+  "hash": "7aebad861543",
   "date": "2027-01-01"
  },
  "/bikes/kawasaki-z500/": {
@@ -280,12 +284,12 @@
   "date": "2026-12-31"
  },
  "/compare/harley-davidson-street-bob-vs-harley-davidson-low-rider-s/": {
-  "hash": "8cb0442c6f63",
-  "date": "2026-12-31"
+  "hash": "8fed00c72bc1",
+  "date": "2027-01-01"
  },
  "/compare/harley-davidson-street-bob-vs-indian-chief/": {
-  "hash": "c1c5de2c8f02",
-  "date": "2026-12-31"
+  "hash": "4aa5a0f301b8",
+  "date": "2027-01-01"
  },
  "/compare/harley-davidson-street-glide-vs-harley-davidson-road-glide/": {
   "hash": "2c0e99289a50",
@@ -308,15 +312,15 @@
   "date": "2026-12-31"
  },
  "/compare/honda-rebel-500-vs-honda-rebel-1100/": {
-  "hash": "0614813fc5d1",
-  "date": "2026-12-31"
+  "hash": "c9312b41f6cf",
+  "date": "2027-01-01"
  },
  "/compare/honda-rebel-500-vs-kawasaki-vulcan-s/": {
-  "hash": "1dc2a405556f",
-  "date": "2026-12-31"
+  "hash": "620772406cef",
+  "date": "2027-01-01"
  },
  "/compare/": {
-  "hash": "2b9e9ecde0d7",
+  "hash": "07da9b68a1cc",
   "date": "2027-01-01"
  },
  "/compare/indian-chieftain-vs-indian-challenger/": {
@@ -324,8 +328,12 @@
   "date": "2026-12-31"
  },
  "/compare/indian-scout-bobber-vs-harley-davidson-nightster/": {
-  "hash": "39e3925ebc6e",
-  "date": "2026-12-31"
+  "hash": "9dae25c3cf53",
+  "date": "2027-01-01"
+ },
+ "/compare/kawasaki-eliminator-vs-honda-rebel-500/": {
+  "hash": "433387830e3b",
+  "date": "2027-01-01"
  },
  "/compare/kawasaki-klr650-vs-royal-enfield-himalayan-450/": {
   "hash": "b56ca2d8dcb5",
@@ -396,8 +404,8 @@
   "date": "2026-12-31"
  },
  "/cruisers/": {
-  "hash": "b31db08bca96",
-  "date": "2026-12-31"
+  "hash": "9c61310b72bc",
+  "date": "2027-01-01"
  },
  "/disclaimer/": {
   "hash": "214443600f28",
@@ -444,11 +452,11 @@
   "date": "2026-12-31"
  },
  "/honda/": {
-  "hash": "4ea4f75d22e7",
-  "date": "2026-12-31"
+  "hash": "56b61a1e6dfe",
+  "date": "2027-01-01"
  },
  "/": {
-  "hash": "72edb8ccad39",
+  "hash": "cd9d29cd97f2",
   "date": "2027-01-01"
  },
  "/indian/": {
@@ -456,7 +464,7 @@
   "date": "2026-12-31"
  },
  "/kawasaki/": {
-  "hash": "7789fb59fca2",
+  "hash": "54e2a1c7e646",
   "date": "2027-01-01"
  },
  "/ktm/": {

@@ -4872,5 +4872,59 @@
    "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
    "Horizontal back-link with adjustable preload, swingarm/5.1 in"
   ]
+ },
+ "kawasaki-eliminator": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Base MSRP $6,799 ‡ Destination Charge $650"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Base MSRP $6,799 ‡ Destination Charge $650"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Engine 4-stroke, 2-cylinder, DOHC, liquid-cooled Displacement 451cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Engine 4-stroke, 2-cylinder, DOHC, liquid-cooled Displacement 451cc"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Maximum Horsepower 51 hp¹ @ 10,000 rpm Maximum Torque 31.7 lb-ft @ 7,500 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Maximum Horsepower 51 hp¹ @ 10,000 rpm Maximum Torque 31.7 lb-ft @ 7,500 rpm"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Ground Clearance 5.9 in Seat Height 28.9 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Curb Weight 388.1 lb* Fuel Capacity 3.4 gal Wheelbase 59.8 in"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Curb Weight 388.1 lb* Fuel Capacity 3.4 gal Wheelbase 59.8 in"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Curb Weight 388.1 lb* Fuel Capacity 3.4 gal Wheelbase 59.8 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Ground Clearance 5.9 in Seat Height 28.9 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Front Suspension / Wheel Travel 41mm telescopic fork/4.7 in Rear Suspension / Wheel Travel Twin shocks/3.1 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "Front Suspension / Wheel Travel 41mm telescopic fork/4.7 in Rear Suspension / Wheel Travel Twin shocks/3.1 in"
+  ]
  }
 }

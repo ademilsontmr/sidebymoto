@@ -764,5 +764,34 @@
     "Both have ABS, traction control and a 4.3 to 5-inch color screen, and both sell the quick shifter as an extra. Yamaha estimates 57 mpg for the MT-07. Kawasaki lists no fuel economy figure, so only the tank sizes compare directly: 4 gallons and 3.7."
    ]
   ]
+ },
+ {
+  "a": "kawasaki-eliminator",
+  "b": "honda-rebel-500",
+  "summary": "Both list at $6,799. The Eliminator makes 5 more hp and weighs 25.9 lb less. The Rebel 500's seat sits 1.7 inches lower.",
+  "pickA": [
+   "Makes 51 hp, against 46",
+   "Weighs 388.1 lb ready to ride, 25.9 less",
+   "Holds 3.4 gallons, 0.4 more"
+  ],
+  "pickB": [
+   "Seat is 27.2 inches high, against 28.9",
+   "Rear wheel travel is 3.7 inches, against 3.1",
+   "Freight is $600, which is $50 less"
+  ],
+  "text": [
+   [
+    "Same sticker, different freight",
+    "The list price matches, so the gap at this stage is the delivery charge: $650 from Kawasaki and $600 from Honda.\n\nColor can change the Eliminator's figure. Ebony is $6,799 and Metallic Imperial Red is $6,999, so ask which one a quote refers to."
+   ],
+   [
+    "What your legs will notice",
+    "Honda's seat is 1.7 inches closer to the pavement, which can decide whether your feet rest flat at a red light.\n\nThe Kawasaki answers with less mass to hold up, 388.1 lb against 414, and more room under the frame: 5.9 inches of clearance against 5.4."
+   ],
+   [
+    "Engines and rear shocks",
+    "The Eliminator's 451cc twin gives 51 hp. Honda's is 20cc larger and gives 46 hp, while torque is nearly level at 31.7 and 31.9 lb-ft.\n\nOver bumps, the Rebel's rear wheel can move 0.6 inch farther, and its front 0.8 inch farther."
+   ]
+  ]
  }
 ]

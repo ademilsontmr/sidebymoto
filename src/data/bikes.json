@@ -3570,5 +3570,62 @@
    0.938,
    1.778
   ]
+ },
+ {
+  "id": "kawasaki-eliminator",
+  "make": "Kawasaki",
+  "model": "Eliminator",
+  "year": 2027,
+  "version": "ABS",
+  "group": "Cruisers",
+  "power": "gas",
+  "msrp": 6799,
+  "destination": 650,
+  "engine": "451cc liquid-cooled parallel twin",
+  "cc": 451,
+  "cylinders": 2,
+  "cooling": "Liquid",
+  "hp": 51,
+  "hpFrom": null,
+  "torque": 31.7,
+  "transmission": "6-speed",
+  "finalDrive": "Chain",
+  "seatHeight": 28.9,
+  "weight": 388.1,
+  "weightKind": "ready to ride",
+  "fuelCapacity": 3.4,
+  "mpg": null,
+  "mpgFrom": null,
+  "wheelbase": 59.8,
+  "groundClearance": 5.9,
+  "frontTravel": 4.7,
+  "rearTravel": 3.1,
+  "frontTire": "130/70-18",
+  "rearTire": "150/80-16",
+  "frontBrake": "Single 310mm disc",
+  "abs": "standard",
+  "tractionControl": null,
+  "cruise": null,
+  "quickshifter": null,
+  "display": "Digital instruments",
+  "warranty": "1 yr",
+  "notes": [
+   "Kawasaki lists it for 2027 as the Eliminator 500. The base price is $6,799 in Ebony or $6,999 in Metallic Imperial Red.",
+   "The SE ABS version lists at $7,099 and adds a waterproof USB-C outlet, a headlight cowl and fork boots."
+  ],
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10134/19a5e22d-6415-4a9c-96a5-c439a5c347e1.webp?w=1400&format=webp",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "specs": "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs",
+   "power": "https://www.kawasaki.com/en-us/motorcycle/eliminator/Cruiser/eliminator-500/2027-eliminator-500-abs"
+  },
+  "photoBox": [
+   0.102,
+   0.176,
+   0.892,
+   0.831,
+   1.498
+  ]
  }
 ]
