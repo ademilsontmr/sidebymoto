@@ -404,7 +404,7 @@
   "date": "2026-12-31"
  },
  "/cruisers/": {
-  "hash": "9c61310b72bc",
+  "hash": "975bd6d39bf3",
   "date": "2027-01-01"
  },
  "/disclaimer/": {
@@ -423,9 +423,13 @@
   "hash": "6a9d5c280d3c",
   "date": "2026-12-31"
  },
+ "/guides/how-to-store-a-motorcycle-for-winter/": {
+  "hash": "1ba730c40df4",
+  "date": "2027-01-01"
+ },
  "/guides/": {
-  "hash": "753891ff4c50",
-  "date": "2026-12-31"
+  "hash": "6e112eb0f210",
+  "date": "2027-01-01"
  },
  "/guides/motorcycle-abs/": {
   "hash": "20f992fa3e0b",
@@ -456,7 +460,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "860d12ec807c",
+  "hash": "bcb34531be60",
   "date": "2027-01-01"
  },
  "/indian/": {
@@ -476,7 +480,7 @@
   "date": "2026-12-31"
  },
  "/naked-bikes/": {
-  "hash": "e08f6847a4d1",
+  "hash": "13f9d082a179",
   "date": "2027-01-01"
  },
  "/news/2027-bmw-m-1000-rs-us-price/": {
@@ -532,8 +536,8 @@
   "date": "2026-12-31"
  },
  "/touring-bikes/": {
-  "hash": "a498214a99a4",
-  "date": "2026-12-31"
+  "hash": "e35544c44112",
+  "date": "2027-01-01"
  },
  "/triumph/": {
   "hash": "368030d56259",

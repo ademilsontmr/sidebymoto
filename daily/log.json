@@ -153,5 +153,25 @@
    "https://www.azleg.gov/ars/28/02003.htm",
    "https://www.azleg.gov/ars/28/04135.htm"
   ]
+ },
+ {
+  "t": "2027-01-01T14:09:22.735Z",
+  "date": "2027-01-01",
+  "kind": "guide",
+  "path": "/guides/how-to-store-a-motorcycle-for-winter/",
+  "title": "How to Store a Motorcycle for the Winter",
+  "new": true,
+  "changed": true,
+  "facts": 16,
+  "what": [],
+  "sources": [
+   "https://www.harley-davidson.com/us/en/content/expert-advice/motorcycle-winter-storage-tips.html",
+   "https://www.insurance.harley-davidson.com/resources/winterizing-your-ride",
+   "https://www.cycleworld.com/2013/10/24/harley-davidson-tips-for-off-season-storage/",
+   "https://honda.co.uk/engineroom/bikes/how-to-winterize-your-honda-motorcycle-honda-engine-room",
+   "https://www.michelinman.com/motorcycle/tips-and-advice/tips-to-take-care-of-motorcycle-tires/motorcycle-winter-storage",
+   "https://www.cdc.gov/carbon-monoxide/about/index.html",
+   "https://dmv.ny.gov/insurance/insurance-requirements"
+  ]
  }
 ]
