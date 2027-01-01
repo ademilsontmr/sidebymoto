@@ -12,7 +12,7 @@ import Recalls from '../../components/Recalls.astro';
 import Table from '../../components/Table.astro';
 import { recallsOf } from '../../lib/recalls.ts';
 import { bikes, byId, GROUPS, makeSlug, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
-import { name, powerNote, usd, type Bike } from '../../lib/specs.ts';
+import { name, powerNote, usd, tight, type Bike } from '../../lib/specs.ts';
 import { bikeSchema } from '../../lib/schema.ts';
 export const getStaticPaths = () => bikes.map((c) => ({ params: { id: c.id }, props: { c } }));
 const { c } = Astro.props;
@@ -33,7 +33,7 @@ const title = `${c.year} ${name(c)}: Price, Seat Height and Specs`;
 <Base title={title.length > 60 ? `${c.year} ${name(c)}: Price and Specs` : title} description={about} image={c.photo} share={c.id} schema={[bikeSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebymoto.com/bikes/${c.id}/#bike` } }} crumbs={[[t.name, t.path], [name(c), `/bikes/${c.id}/`]]}>
   <div class="wrap">
   <div class="bike-top"><figure><Photo bike={c} eager /><a class="by" href={`/${makeSlug(c.make)}/`} aria-label={`All ${c.make} motorcycles`} title={`All ${c.make} motorcycles`}><MakeLogo make={c.make} /></a><figcaption>{c.photo ? `Photo: ${c.make}.${c.photoYear && c.photoYear !== c.year ? ` ${c.photoYear} model shown.` : ''} Color and version can differ.` : 'We have no photo of this motorcycle yet.'}</figcaption></figure>
-  <div><h1 set:html={unbroken(`${c.year} ${name(c)}`)} /><p class="lead">{line}</p><Share title={`${c.year} ${name(c)}`} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {c.model} with</label><select id="rival" name="b" data-pick={`Compare the ${c.model} with`} data-keep={c.id}><optgroup label="Closest rivals">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = bikes.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickBike /></div></div>
+  <div><h1 set:html={unbroken(`${c.year} ${name(c)}`)} /><p class="lead">{tight(line)}</p><Share title={`${c.year} ${name(c)}`} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {c.model} with</label><select id="rival" name="b" data-pick={`Compare the ${c.model} with`} data-keep={c.id}><optgroup label="Closest rivals">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = bikes.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickBike /></div></div>
   {c.notes.length > 0 && <section class="block"><div class="short"><h2>Worth knowing</h2><ul>{c.notes.map((n: string) => <li>{n}</li>)}</ul></div></section>}
   <section class="block"><h2>Specs</h2><Table bikes={[c]} />{powerNote([c]) && <p class="credit">{powerNote([c])}</p>}</section>
   {text && About && <section class="block about" id="about"><h2>{text.data.title}</h2><About /></section>}
