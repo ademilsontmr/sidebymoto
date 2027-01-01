@@ -96,5 +96,23 @@
    "https://www.webbikeworld.com/honda-cbr600rr/",
    "https://hondanews.com/en-US/powersports/releases/2026-honda-cbr600rr-specifications"
   ]
+ },
+ {
+  "t": "2027-01-01T11:06:05.529Z",
+  "date": "2027-01-01",
+  "kind": "bike",
+  "path": "/bikes/kawasaki-z650/",
+  "title": "2027 Kawasaki Z650",
+  "new": true,
+  "changed": true,
+  "facts": 13,
+  "what": [
+   "S ABS, comparada com Yamaha MT-07"
+  ],
+  "sources": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2026-z650-s-abs",
+   "https://www.motorcycle.com/specs/kawasaki/standard/2027/z650/s-abs/detail.html"
+  ]
  }
 ]

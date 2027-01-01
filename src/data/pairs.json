@@ -735,5 +735,34 @@
     "The 6R weighs 432 lb ready to ride in its non-ABS form, 17.5 lb more than the 4RR. Its seat is higher too, 32.7 inches against 31.5.\n\nThe quick shifters are not the same. The one on the ZX-4RR works both ways, while the one on the ZX-6R handles upshifts only."
    ]
   ]
+ },
+ {
+  "a": "kawasaki-z650",
+  "b": "yamaha-mt-07",
+  "summary": "The Z650 costs $100 less and holds 0.3 gal more fuel. The MT-07 has 5 more hp and weighs 13.7 lb less. Both seats sit at 31.7 inches.",
+  "pickA": [
+   "Costs $100 less before freight",
+   "Holds 4 gallons, against 3.7",
+   "Has a longer wheelbase, 55.5 inches against 54.9"
+  ],
+  "pickB": [
+   "Makes 72 hp and 50.2 lb-ft, against 67 and 47.2",
+   "Weighs 403 lb ready to ride, against 416.7",
+   "Yamaha publishes a 57 mpg estimate"
+  ],
+  "text": [
+   [
+    "What each costs with freight",
+    "Kawasaki asks $7,899 plus $685 freight. Yamaha asks $7,999 plus $675. The $100 gap on the list price gets a little smaller once freight is added, because Kawasaki charges $10 more to ship."
+   ],
+   [
+    "Power and pounds",
+    "The MT-07's 689cc twin gives 72 hp and 50.2 lb-ft. The Z650's 649cc twin gives 67 hp and 47.2 lb-ft. The Yamaha is also 13.7 lb lighter with fluids and fuel aboard, which you notice most when you push it around a garage."
+   ],
+   [
+    "Screens, shifting and range",
+    "Both have ABS, traction control and a 4.3 to 5-inch color screen, and both sell the quick shifter as an extra. Yamaha estimates 57 mpg for the MT-07. Kawasaki lists no fuel economy figure, so only the tank sizes compare directly: 4 gallons and 3.7."
+   ]
+  ]
  }
 ]

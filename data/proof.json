@@ -4818,5 +4818,59 @@
    "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-4r/2027-ninja-zx-4rr-abs",
    "adjustable compression, rebound and spring preload/4.9 in"
   ]
+ },
+ "kawasaki-z650": {
+  "msrp": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Base MSRP $7,899 ‡ Destination Charge $685"
+  ],
+  "destination": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Base MSRP $7,899 ‡ Destination Charge $685"
+  ],
+  "cc": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Engine 4-stroke, 2-cylinder, DOHC, liquid-cooled Displacement 649cc"
+  ],
+  "cylinders": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Engine 4-stroke, 2-cylinder, DOHC, liquid-cooled Displacement 649cc"
+  ],
+  "hp": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Maximum Horsepower 67.0 hp¹ @ 8,000 rpm Maximum Torque 47.2 lb-ft @ 6,700 rpm"
+  ],
+  "torque": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Maximum Horsepower 67.0 hp¹ @ 8,000 rpm Maximum Torque 47.2 lb-ft @ 6,700 rpm"
+  ],
+  "seatHeight": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Ground Clearance 5.1 in Seat Height 31.7 in"
+  ],
+  "weight": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Curb Weight 416.7 lb* / 419.0 lb* 50-State Model"
+  ],
+  "fuelCapacity": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Fuel Capacity 4.0 gal Wheelbase 55.5 in"
+  ],
+  "wheelbase": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Fuel Capacity 4.0 gal Wheelbase 55.5 in"
+  ],
+  "groundClearance": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Ground Clearance 5.1 in Seat Height 31.7 in"
+  ],
+  "frontTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Front Suspension / Wheel Travel 41mm telescopic fork/4.9 in"
+  ],
+  "rearTravel": [
+   "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "Horizontal back-link with adjustable preload, swingarm/5.1 in"
+  ]
  }
 }

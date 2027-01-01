@@ -3513,5 +3513,62 @@
    0.831,
    1.504
   ]
+ },
+ {
+  "id": "kawasaki-z650",
+  "make": "Kawasaki",
+  "model": "Z650",
+  "year": 2027,
+  "version": "S ABS",
+  "group": "Naked bikes",
+  "power": "gas",
+  "msrp": 7899,
+  "destination": 685,
+  "engine": "649cc liquid-cooled parallel twin",
+  "cc": 649,
+  "cylinders": 2,
+  "cooling": "Liquid",
+  "hp": 67,
+  "hpFrom": null,
+  "torque": 47.2,
+  "transmission": "6-speed",
+  "finalDrive": "Chain",
+  "seatHeight": 31.7,
+  "weight": 416.7,
+  "weightKind": "ready to ride",
+  "fuelCapacity": 4,
+  "mpg": null,
+  "mpgFrom": null,
+  "wheelbase": 55.5,
+  "groundClearance": 5.1,
+  "frontTravel": 4.9,
+  "rearTravel": 5.1,
+  "frontTire": "120/70-17",
+  "rearTire": "160/60-17",
+  "frontBrake": "Dual 300mm discs",
+  "abs": "standard",
+  "tractionControl": "standard",
+  "cruise": null,
+  "quickshifter": "optional",
+  "display": "4.3-inch TFT",
+  "warranty": "1 yr",
+  "notes": [
+   "The 2027 base price is $7,899. The 2026 model listed at $7,699.",
+   "A quick shifter is sold as an accessory."
+  ],
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10117/18dee625-b755-4537-a552-716b5ff2ca19.png?w=1400&format=webp",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "specs": "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs",
+   "power": "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650/2027-z650-s-abs"
+  },
+  "photoBox": [
+   0.163,
+   0.049,
+   0.84,
+   0.938,
+   1.778
+  ]
  }
 ]

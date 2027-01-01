@@ -1,7 +1,7 @@
 {
  "/about/": {
-  "hash": "fd22b32d624c",
-  "date": "2026-12-31"
+  "hash": "05fc7ae7173b",
+  "date": "2027-01-01"
  },
  "/adventure-bikes/": {
   "hash": "9fe5164df0af",
@@ -116,8 +116,8 @@
   "date": "2026-12-31"
  },
  "/bikes/": {
-  "hash": "77a6c5ed2ff3",
-  "date": "2026-12-31"
+  "hash": "a6d1864cf789",
+  "date": "2027-01-01"
  },
  "/bikes/indian-challenger/": {
   "hash": "e5194d02ac4b",
@@ -136,8 +136,8 @@
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-klr650/": {
-  "hash": "45f717655a06",
-  "date": "2026-12-31"
+  "hash": "783278968277",
+  "date": "2027-01-01"
  },
  "/bikes/kawasaki-ninja-500/": {
   "hash": "4f739b3a7eb2",
@@ -164,16 +164,20 @@
   "date": "2026-12-31"
  },
  "/bikes/kawasaki-vulcan-s/": {
-  "hash": "1088b849cd91",
-  "date": "2026-12-31"
+  "hash": "cbdcb4189643",
+  "date": "2027-01-01"
  },
  "/bikes/kawasaki-z500/": {
-  "hash": "eb5d24f47f14",
-  "date": "2026-12-31"
+  "hash": "bf740754578f",
+  "date": "2027-01-01"
+ },
+ "/bikes/kawasaki-z650/": {
+  "hash": "a17a0b725f6a",
+  "date": "2027-01-01"
  },
  "/bikes/kawasaki-z900/": {
-  "hash": "d73055a8ad72",
-  "date": "2026-12-31"
+  "hash": "e089430f0e97",
+  "date": "2027-01-01"
  },
  "/bikes/ktm-390-adventure/": {
   "hash": "0f1fd66aafee",
@@ -232,8 +236,8 @@
   "date": "2026-12-31"
  },
  "/bikes/yamaha-mt-07/": {
-  "hash": "d0a1b28116d2",
-  "date": "2026-12-31"
+  "hash": "868ae5a80332",
+  "date": "2027-01-01"
  },
  "/bikes/yamaha-mt-09/": {
   "hash": "23ebe9d738b1",
@@ -268,8 +272,8 @@
   "date": "2026-12-31"
  },
  "/compare/ducati-monster-vs-ktm-990-duke/": {
-  "hash": "2cdaa7345c3a",
-  "date": "2026-12-31"
+  "hash": "0bfaa6727e04",
+  "date": "2027-01-01"
  },
  "/compare/harley-davidson-pan-america-1250-vs-bmw-r-1300-gs/": {
   "hash": "cc4366386f86",
@@ -312,8 +316,8 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "caa65beba30c",
-  "date": "2026-12-31"
+  "hash": "2b9e9ecde0d7",
+  "date": "2027-01-01"
  },
  "/compare/indian-chieftain-vs-indian-challenger/": {
   "hash": "e122e1433c3a",
@@ -352,28 +356,32 @@
   "date": "2026-12-31"
  },
  "/compare/kawasaki-z500-vs-ktm-390-duke/": {
-  "hash": "963ce57bd45d",
-  "date": "2026-12-31"
+  "hash": "679bf93d1fb4",
+  "date": "2027-01-01"
+ },
+ "/compare/kawasaki-z650-vs-yamaha-mt-07/": {
+  "hash": "9657de2fdbef",
+  "date": "2027-01-01"
  },
  "/compare/ktm-390-adventure-vs-royal-enfield-himalayan-450/": {
   "hash": "d42b0d75dc75",
   "date": "2026-12-31"
  },
  "/compare/ktm-390-duke-vs-triumph-speed-400/": {
-  "hash": "50085e9f3f61",
-  "date": "2026-12-31"
+  "hash": "bb6ff2d654c9",
+  "date": "2027-01-01"
  },
  "/compare/royal-enfield-classic-350-vs-triumph-speed-400/": {
-  "hash": "d8f2a99a9b65",
-  "date": "2026-12-31"
+  "hash": "8f2d35738a54",
+  "date": "2027-01-01"
  },
  "/compare/yamaha-mt-07-vs-honda-cb650r/": {
-  "hash": "c37ac53b741d",
-  "date": "2026-12-31"
+  "hash": "87893b5caf6b",
+  "date": "2027-01-01"
  },
  "/compare/yamaha-mt-09-vs-kawasaki-z900/": {
-  "hash": "8b559026414a",
-  "date": "2026-12-31"
+  "hash": "c5570228f17c",
+  "date": "2027-01-01"
  },
  "/compare/yamaha-tenere-700-vs-honda-xl750-transalp/": {
   "hash": "e47fec982fc6",
@@ -440,16 +448,16 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "6e2ad69a9768",
-  "date": "2026-12-31"
+  "hash": "72edb8ccad39",
+  "date": "2027-01-01"
  },
  "/indian/": {
   "hash": "2578bf81f83b",
   "date": "2026-12-31"
  },
  "/kawasaki/": {
-  "hash": "454d507b0738",
-  "date": "2026-12-31"
+  "hash": "7789fb59fca2",
+  "date": "2027-01-01"
  },
  "/ktm/": {
   "hash": "3fc7193cf759",
@@ -460,8 +468,8 @@
   "date": "2026-12-31"
  },
  "/naked-bikes/": {
-  "hash": "2dfb20f601af",
-  "date": "2026-12-31"
+  "hash": "e08f6847a4d1",
+  "date": "2027-01-01"
  },
  "/news/2027-bmw-m-1000-rs-us-price/": {
   "hash": "858100037612",
@@ -520,7 +528,7 @@
   "date": "2026-12-31"
  },
  "/yamaha/": {
-  "hash": "466d9e2dcb84",
-  "date": "2026-12-31"
+  "hash": "44cf152344dc",
+  "date": "2027-01-01"
  }
 }
