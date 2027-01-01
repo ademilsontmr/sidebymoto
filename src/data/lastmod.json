@@ -456,7 +456,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "cd9d29cd97f2",
+  "hash": "860d12ec807c",
   "date": "2027-01-01"
  },
  "/indian/": {
@@ -464,7 +464,7 @@
   "date": "2026-12-31"
  },
  "/kawasaki/": {
-  "hash": "54e2a1c7e646",
+  "hash": "796b5e04465b",
   "date": "2027-01-01"
  },
  "/ktm/": {
@@ -495,13 +495,17 @@
   "hash": "f2324bc7e32a",
   "date": "2026-12-31"
  },
+ "/news/arizona-motorcycle-endorsement-registration-renewal/": {
+  "hash": "ba92f5ba59e5",
+  "date": "2027-01-01"
+ },
  "/news/harley-davidson-street-glide-road-glide-recall/": {
   "hash": "5a78a289b5e1",
   "date": "2026-12-31"
  },
  "/news/": {
-  "hash": "b0d8344b177d",
-  "date": "2026-12-31"
+  "hash": "46ef7d8a70aa",
+  "date": "2027-01-01"
  },
  "/news/us-motorcycle-sales-2026-cruisers/": {
   "hash": "709e698007c2",
