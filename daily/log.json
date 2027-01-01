@@ -173,5 +173,24 @@
    "https://www.cdc.gov/carbon-monoxide/about/index.html",
    "https://dmv.ny.gov/insurance/insurance-requirements"
   ]
+ },
+ {
+  "t": "2027-01-01T15:05:44.068Z",
+  "date": "2027-01-01",
+  "kind": "fix",
+  "path": "/bikes/ducati-panigale-v2/",
+  "title": "2027 Ducati Panigale V2",
+  "new": false,
+  "changed": true,
+  "facts": 11,
+  "what": [
+   "A página passou a dizer de onde vem a potência de 120 hp",
+   "hpFrom: vazio → Motorcycle.com specification table"
+  ],
+  "sources": [
+   "https://www.motorcycle.com/specs/ducati/sport/2027/panigale/v2/detail.html",
+   "https://www.webbikeworld.com/ducati-panigale-v2/",
+   "https://www.totalmotorcycle.com/motorcycles/2026/2026-ducati-panigale-v2"
+  ]
  }
 ]
