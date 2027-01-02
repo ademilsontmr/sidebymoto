@@ -3627,5 +3627,62 @@
    0.831,
    1.498
   ]
+ },
+ {
+  "id": "kawasaki-ninja-1100sx",
+  "make": "Kawasaki",
+  "model": "Ninja 1100SX",
+  "year": 2027,
+  "version": "ABS",
+  "group": "Touring bikes",
+  "power": "gas",
+  "msrp": 14199,
+  "destination": 840,
+  "engine": "1,099cc liquid-cooled inline four",
+  "cc": 1099,
+  "cylinders": 4,
+  "cooling": "Liquid",
+  "hp": 134,
+  "hpFrom": null,
+  "torque": 83.2,
+  "transmission": "6-speed",
+  "finalDrive": "Chain",
+  "seatHeight": 32.3,
+  "weight": 518.2,
+  "weightKind": "ready to ride",
+  "fuelCapacity": 5,
+  "mpg": null,
+  "mpgFrom": null,
+  "wheelbase": 56.7,
+  "groundClearance": 5.3,
+  "frontTravel": 4.7,
+  "rearTravel": 5.6,
+  "frontTire": "120/70-17",
+  "rearTire": "190/50-17",
+  "frontBrake": "Dual 300mm discs",
+  "abs": "standard",
+  "tractionControl": "standard",
+  "cruise": "standard",
+  "quickshifter": "standard",
+  "display": "4.3-inch TFT",
+  "warranty": "1 yr",
+  "notes": [
+   "A grip heater set is a $465.14 accessory on this version.",
+   "The SE ABS version lists at $15,999."
+  ],
+  "photo": "https://content2.kawasaki.com/ContentStorage/KMC/Products/10112/258a5819-721b-4cbc-91e0-09e0a2184b02.webp?w=1400",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-1100sx/2027-ninja-1100sx-abs",
+   "specs": "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-1100sx/2027-ninja-1100sx-abs",
+   "power": "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-1100sx/2027-ninja-1100sx-abs"
+  },
+  "photoBox": [
+   0.105,
+   0.195,
+   0.895,
+   0.846,
+   1.504
+  ]
  }
 ]

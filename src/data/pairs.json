@@ -793,5 +793,34 @@
     "The Eliminator's 451cc twin gives 51 hp. Honda's is 20cc larger and gives 46 hp, while torque is nearly level at 31.7 and 31.9 lb-ft.\n\nOver bumps, the Rebel's rear wheel can move 0.6 inch farther, and its front 0.8 inch farther."
    ]
   ]
+ },
+ {
+  "a": "kawasaki-ninja-1100sx",
+  "b": "yamaha-tracer-9",
+  "summary": "The Ninja 1100SX has 17 more hp and a seat 1 inch lower. The Tracer 9 costs $1,600 less, weighs 35.2 lb less and has hard cases included.",
+  "pickA": [
+   "Makes 134 hp and 83.2 lb-ft, against 117 and 68.6",
+   "Seat is 32.3 inches high, against 33.3",
+   "Includes a quick shifter, an accessory on the Yamaha"
+  ],
+  "pickB": [
+   "Costs $1,600 less before freight",
+   "Weighs 483 lb ready to ride, 35.2 less",
+   "Comes with hard side cases and a 7-inch screen"
+  ],
+  "text": [
+   [
+    "Two ways to price a long trip",
+    "Kawasaki lists $14,199 and adds $840 of freight. Yamaha lists $12,599 and adds $700. Luggage widens the difference, since the Tracer 9 includes its hard side cases, while on the Ninja they're an extra that needs its own quote."
+   ],
+   [
+    "Four cylinders beside three",
+    "The Kawasaki's 1,099cc engine has 17 more hp and 14.6 lb-ft more torque, useful when you pass with a passenger aboard. It also carries 35.2 lb more, which your legs and arms handle at walking pace."
+   ],
+   [
+    "Fit, range and controls",
+    "The Ninja's seat is 1 inch lower. Each tank holds 5 gallons, but only Yamaha publishes an economy estimate, at 48 mpg. Both come with ABS, traction control and cruise control."
+   ]
+  ]
  }
 ]

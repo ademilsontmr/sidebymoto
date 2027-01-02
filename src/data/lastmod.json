@@ -1,7 +1,7 @@
 {
  "/about/": {
-  "hash": "d238ed7c8329",
-  "date": "2027-01-01"
+  "hash": "517237db20ca",
+  "date": "2027-01-02"
  },
  "/adventure-bikes/": {
   "hash": "9fe5164df0af",
@@ -116,8 +116,8 @@
   "date": "2026-12-31"
  },
  "/bikes/": {
-  "hash": "a56b6e424dfe",
-  "date": "2027-01-01"
+  "hash": "65e8f04fe473",
+  "date": "2027-01-02"
  },
  "/bikes/indian-challenger/": {
   "hash": "e5194d02ac4b",
@@ -142,6 +142,10 @@
  "/bikes/kawasaki-klr650/": {
   "hash": "26020e60358b",
   "date": "2027-01-01"
+ },
+ "/bikes/kawasaki-ninja-1100sx/": {
+  "hash": "d25edd5765bb",
+  "date": "2027-01-02"
  },
  "/bikes/kawasaki-ninja-500/": {
   "hash": "4f739b3a7eb2",
@@ -252,8 +256,8 @@
   "date": "2026-12-31"
  },
  "/bikes/yamaha-tracer-9/": {
-  "hash": "a048fe8e516e",
-  "date": "2026-12-31"
+  "hash": "9eb6f45f58bc",
+  "date": "2027-01-02"
  },
  "/bikes/yamaha-yzf-r3/": {
   "hash": "809cdb3a1df5",
@@ -292,8 +296,8 @@
   "date": "2027-01-01"
  },
  "/compare/harley-davidson-street-glide-vs-harley-davidson-road-glide/": {
-  "hash": "2c0e99289a50",
-  "date": "2026-12-31"
+  "hash": "f0b4aab2841f",
+  "date": "2027-01-02"
  },
  "/compare/honda-africa-twin-vs-bmw-f-900-gs/": {
   "hash": "b61bd3b1ccb8",
@@ -304,8 +308,8 @@
   "date": "2026-12-31"
  },
  "/compare/honda-gold-wing-vs-harley-davidson-road-glide/": {
-  "hash": "3ba21a22c252",
-  "date": "2026-12-31"
+  "hash": "9d4153bdd00c",
+  "date": "2027-01-02"
  },
  "/compare/honda-nx500-vs-kawasaki-versys-650/": {
   "hash": "f2cc96a3a70b",
@@ -320,12 +324,12 @@
   "date": "2027-01-01"
  },
  "/compare/": {
-  "hash": "07da9b68a1cc",
-  "date": "2027-01-01"
+  "hash": "ed70b93cb60d",
+  "date": "2027-01-02"
  },
  "/compare/indian-chieftain-vs-indian-challenger/": {
-  "hash": "e122e1433c3a",
-  "date": "2026-12-31"
+  "hash": "789b340778d7",
+  "date": "2027-01-02"
  },
  "/compare/indian-scout-bobber-vs-harley-davidson-nightster/": {
   "hash": "9dae25c3cf53",
@@ -338,6 +342,10 @@
  "/compare/kawasaki-klr650-vs-royal-enfield-himalayan-450/": {
   "hash": "b56ca2d8dcb5",
   "date": "2026-12-31"
+ },
+ "/compare/kawasaki-ninja-1100sx-vs-yamaha-tracer-9/": {
+  "hash": "148233f61c8f",
+  "date": "2027-01-02"
  },
  "/compare/kawasaki-ninja-500-vs-honda-cbr500r/": {
   "hash": "d10f2bde779a",
@@ -460,16 +468,16 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "bcb34531be60",
-  "date": "2027-01-01"
+  "hash": "28db6fad8b27",
+  "date": "2027-01-02"
  },
  "/indian/": {
   "hash": "2578bf81f83b",
   "date": "2026-12-31"
  },
  "/kawasaki/": {
-  "hash": "796b5e04465b",
-  "date": "2027-01-01"
+  "hash": "c07c8f3dbacf",
+  "date": "2027-01-02"
  },
  "/ktm/": {
   "hash": "3fc7193cf759",
@@ -536,15 +544,15 @@
   "date": "2026-12-31"
  },
  "/touring-bikes/": {
-  "hash": "e35544c44112",
-  "date": "2027-01-01"
+  "hash": "f78e74252b0f",
+  "date": "2027-01-02"
  },
  "/triumph/": {
   "hash": "368030d56259",
   "date": "2026-12-31"
  },
  "/yamaha/": {
-  "hash": "44cf152344dc",
-  "date": "2027-01-01"
+  "hash": "48f42f923117",
+  "date": "2027-01-02"
  }
 }

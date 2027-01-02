@@ -192,5 +192,23 @@
    "https://www.webbikeworld.com/ducati-panigale-v2/",
    "https://www.totalmotorcycle.com/motorcycles/2026/2026-ducati-panigale-v2"
   ]
+ },
+ {
+  "t": "2027-01-02T11:07:24.652Z",
+  "date": "2027-01-02",
+  "kind": "bike",
+  "path": "/bikes/kawasaki-ninja-1100sx/",
+  "title": "2027 Kawasaki Ninja 1100SX",
+  "new": true,
+  "changed": true,
+  "facts": 13,
+  "what": [
+   "ABS, comparada com Yamaha Tracer 9"
+  ],
+  "sources": [
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-1100sx/2027-ninja-1100sx-abs",
+   "https://www.motorcycle.com/specs/kawasaki/sport/2027/ninja-1100sx/abs/detail.html",
+   "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-1100sx/2027-ninja-1100sx-se-abs"
+  ]
  }
 ]
